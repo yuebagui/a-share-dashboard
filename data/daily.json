@@ -1,8 +1,8 @@
 {
   "meta": {
-    "tradeDate": "2026-11-30",
-    "phase": "盘后复盘",
-    "generatedAt": "2026-11-30 22:28:12",
+    "tradeDate": "2026-12-01",
+    "phase": "盘中快照",
+    "generatedAt": "2026-12-01 04:25:27",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -1400,10 +1400,10 @@
       ],
       "sealAmount": "3177.3万",
       "turnover": "成交 9.7亿",
-      "reason": "汽车零部方向涨停，涨停统计 2/2，首次封板 10:52:06，炸板 9 次。",
+      "reason": "汽车零部方向涨停，涨停统计 2/2，首次封板 10:52:06，炸板 8 次。",
       "firstSeal": "10:52:06",
       "lastSeal": "13:40:06",
-      "failCount": 9
+      "failCount": 8
     },
     {
       "code": "603990",
@@ -103308,7 +103308,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "强",
@@ -103471,230 +103472,189 @@
     ]
   },
   "newsBrief": {
-    "tradeDate": "2026-11-30",
-    "generatedAt": "2026-11-30 22:29:33",
+    "tradeDate": "2026-12-01",
+    "generatedAt": "2026-12-01 04:26:24",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 6 条；主题映射集中在 能源、金融、AI算力。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 7 条；主题映射集中在 金融、有色稀土、AI算力。",
     "themes": [
       {
-        "name": "能源",
-        "score": 10,
-        "isFocusBoard": false
-      },
-      {
         "name": "金融",
-        "score": 10,
-        "isFocusBoard": false
-      },
-      {
-        "name": "AI算力",
-        "score": 8,
+        "score": 11,
         "isFocusBoard": false
       },
       {
         "name": "有色稀土",
+        "score": 11,
+        "isFocusBoard": false
+      },
+      {
+        "name": "AI算力",
         "score": 6,
         "isFocusBoard": false
       },
       {
-        "name": "汽车链",
-        "score": 2,
-        "isFocusBoard": false
+        "name": "半导体",
+        "score": 5,
+        "isFocusBoard": true
       },
       {
-        "name": "医药",
+        "name": "能源",
         "score": 2,
         "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "天禄科技:关于持股5%以上股东部分股份被司法拍卖的进展公告",
-        "summary": "天禄科技(301045)：天禄科技:关于持股5%以上股东部分股份被司法拍卖的进展公告",
-        "publishedAt": "2026-11-30",
+        "title": "科蓝软件:关于公司股票被实施其他风险警示暨股票及可转债停复牌的提示性公告",
+        "summary": "科蓝软件(300663)：科蓝软件:关于公司股票被实施其他风险警示暨股票及可转债停复牌的提示性公告",
+        "publishedAt": "2026-12-01",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301045/AN202611301832210823.html",
+        "url": "https://data.eastmoney.com/notices/detail/300663/AN202611301832225456.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "天禄科技(301045)"
+          "科蓝软件(300663)"
+        ],
+        "importance": 1,
+        "noticeType": "停牌公告"
+      },
+      {
+        "title": "科蓝软件:股票交易异常波动公告",
+        "summary": "科蓝软件(300663)：科蓝软件:股票交易异常波动公告",
+        "publishedAt": "2026-12-01",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300663/AN202611301832225455.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "科蓝软件(300663)"
+        ],
+        "importance": 1,
+        "noticeType": "股票交易异常波动"
+      },
+      {
+        "title": "倍轻松:关于股东部分股份被冻结、质押的公告",
+        "summary": "倍轻松(688793)：倍轻松:关于股东部分股份被冻结、质押的公告",
+        "publishedAt": "2026-12-01",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688793/AN202611301832224824.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "倍轻松(688793)"
+        ],
+        "importance": 1,
+        "noticeType": "股份质押、冻结"
+      },
+      {
+        "title": "*ST九鼎:九鼎投资股权质押公告",
+        "summary": "*ST九鼎(600053)：*ST九鼎:九鼎投资股权质押公告",
+        "publishedAt": "2026-12-01",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600053/AN202611301832224622.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST九鼎(600053)"
+        ],
+        "importance": 1,
+        "noticeType": "股份质押、冻结"
+      },
+      {
+        "title": "*ST启环:关于公司股票存在可能因股价低于面值被终止上市的风险提示公告",
+        "summary": "*ST启环(000826)：*ST启环:关于公司股票存在可能因股价低于面值被终止上市的风险提示公告",
+        "publishedAt": "2026-12-01",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/000826/AN202611301832223137.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST启环(000826)"
+        ],
+        "importance": 1,
+        "noticeType": "终止上市风险提示"
+      },
+      {
+        "title": "*ST启环:关于股票交易异常波动的公告",
+        "summary": "*ST启环(000826)：*ST启环:关于股票交易异常波动的公告",
+        "publishedAt": "2026-12-01",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/000826/AN202611301832223141.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST启环(000826)"
+        ],
+        "importance": 1,
+        "noticeType": "股票交易异常波动"
+      },
+      {
+        "title": "国晟科技:关于涉及诉讼事项的进展公告",
+        "summary": "国晟科技(603778)：国晟科技:关于涉及诉讼事项的进展公告",
+        "publishedAt": "2026-12-01",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/603778/AN202611301832222783.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "国晟科技(603778)"
         ],
         "importance": 1,
         "noticeType": "诉讼仲裁"
       },
       {
-        "title": "博济医药:关于申请向特定对象发行股票的审核问询函回复及募集说明书等申请文件更新的提示性公告",
-        "summary": "博济医药(300404)：博济医药:关于申请向特定对象发行股票的审核问询函回复及募集说明书等申请文件更新的提示性公告",
-        "publishedAt": "2026-11-30",
+        "title": "301510固高科技投资者关系管理信息20261201",
+        "summary": "固高科技(301510)：301510固高科技投资者关系管理信息20261201",
+        "publishedAt": "2026-12-01",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300404/AN202611301832218626.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [
-          "医药"
-        ],
-        "tickers": [
-          "博济医药(300404)"
-        ],
-        "importance": 1,
-        "noticeType": "回复问询函公告"
-      },
-      {
-        "title": "*ST步森:关于累计诉讼、仲裁情况的公告",
-        "summary": "*ST步森(002569)：*ST步森:关于累计诉讼、仲裁情况的公告",
-        "publishedAt": "2026-11-30",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002569/AN202611301832168391.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "*ST步森(002569)"
-        ],
-        "importance": 1,
-        "noticeType": "诉讼仲裁"
-      },
-      {
-        "title": "邦泽创科:向不特定合格投资者公开发行股票并在北京证券交易所上市投资风险特别公告",
-        "summary": "邦泽创科(920113)：邦泽创科:向不特定合格投资者公开发行股票并在北京证券交易所上市投资风险特别公告",
-        "publishedAt": "2026-11-30",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920113/AN202611301832224941.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "邦泽创科(920113)"
-        ],
-        "importance": 1,
-        "noticeType": "首发投资风险特别公告"
-      },
-      {
-        "title": "英伟达宣布扩大国家安全及出口管制合规计划",
-        "summary": "【英伟达宣布扩大国家安全及出口管制合规计划】据报道，英伟达宣布扩大国家安全和出口管制合规计划，以加强对其技术在全球范围内的销售、部署和访问方式的监管。",
-        "publishedAt": "2026-11-30 22:14:04",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202611303943205254.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [
-          "AI算力"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "20CM两连板科蓝软件：2020年、2022年年报存在虚假记载 12月2日复牌并实施其他风险警示简称变更为“ST科蓝”",
-        "summary": "【20CM两连板科蓝软件：2020年、2022年年报存在虚假记载 12月2日复牌并实施其他风险警示简称变更为“ST科蓝”】科蓝软件(300663.SZ)公告称，公司收到证监会北京证监局《行政处罚事先告知书》，认定公司2020年、2022年年报存在虚假记载，股票交易将被实施其他风险警示。公司股票及可转债于12月1日停牌一天，12月2日复牌，股票简称由“科蓝软…",
-        "publishedAt": "2026-11-30 22:10:24",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202611303943192718.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "粤电力Ａ:000539粤电力Ａ投资者关系管理信息20261130",
-        "summary": "粤电力A(000539)：粤电力Ａ:000539粤电力Ａ投资者关系管理信息20261130",
-        "publishedAt": "2026-11-30",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000539/AN202611301832216966.html",
+        "url": "https://data.eastmoney.com/notices/detail/301510/AN202612011832228661.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
-        "themes": [
-          "能源"
-        ],
+        "themes": [],
         "tickers": [
-          "粤电力A(000539)"
+          "固高科技(301510)"
         ],
         "importance": 1,
         "noticeType": "调研活动"
       },
       {
-        "title": "同益中:2026年11月投资者关系活动记录表",
-        "summary": "同益中(688722)：同益中:2026年11月投资者关系活动记录表",
-        "publishedAt": "2026-11-30",
+        "title": "恒烁股份:关于2025年限制性股票激励计划第一个归属期归属结果的公告",
+        "summary": "恒烁股份(688416)：恒烁股份:关于2025年限制性股票激励计划第一个归属期归属结果的公告",
+        "publishedAt": "2026-12-01",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688722/AN202611301832212011.html",
+        "url": "https://data.eastmoney.com/notices/detail/688416/AN202611301832224682.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "同益中(688722)"
+          "恒烁股份(688416)"
         ],
         "importance": 1,
-        "noticeType": "调研活动"
+        "noticeType": "股权激励进展公告"
       },
       {
-        "title": "深交所并购重组审核委员会2026年第25次审议会议公告",
-        "summary": "亿道信息(001314)：深交所并购重组审核委员会2026年第25次审议会议公告",
-        "publishedAt": "2026-11-30",
+        "title": "恒坤新材:关于审议回购股份方案股东会的股权登记日前十大股东和前十大无限售条件股东持股情况的公告",
+        "summary": "恒坤新材(688727)：恒坤新材:关于审议回购股份方案股东会的股权登记日前十大股东和前十大无限售条件股东持股情况的公告",
+        "publishedAt": "2026-12-01",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/001314/AN202611301832225265.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "亿道信息(001314)"
-        ],
-        "importance": 1,
-        "noticeType": "创业板并购重组委会议公告"
-      },
-      {
-        "title": "4-2本次重大资产重组涉及的拟购买资产的评估报告及评估说明，或者估值报告(上会稿)(深圳市亿道信息股份有限公司)",
-        "summary": "亿道信息(001314)：4-2本次重大资产重组涉及的拟购买资产的评估报告及评估说明，或者估值报告(上会稿)(深圳市亿道信息股份有限公司)",
-        "publishedAt": "2026-11-30",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/001314/AN202611301832225267.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "亿道信息(001314)"
-        ],
-        "importance": 1,
-        "noticeType": "深主板并购重组资产评估报告"
-      },
-      {
-        "title": "3-2法律意见书(上会稿)(深圳市亿道信息股份有限公司)",
-        "summary": "亿道信息(001314)：3-2法律意见书(上会稿)(深圳市亿道信息股份有限公司)",
-        "publishedAt": "2026-11-30",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/001314/AN202611301832225263.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "亿道信息(001314)"
-        ],
-        "importance": 1,
-        "noticeType": "深主板并购重组法律意见书"
-      },
-      {
-        "title": "邦泽创科:向不特定合格投资者公开发行股票并在北京证券交易所上市发行公告",
-        "summary": "邦泽创科(920113)：邦泽创科:向不特定合格投资者公开发行股票并在北京证券交易所上市发行公告",
-        "publishedAt": "2026-11-30",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920113/AN202611301832224936.html",
+        "url": "https://data.eastmoney.com/notices/detail/688727/AN202611301832223672.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
@@ -103702,17 +103662,33 @@
           "金融"
         ],
         "tickers": [
-          "邦泽创科(920113)"
+          "恒坤新材(688727)"
         ],
         "importance": 1,
-        "noticeType": "网上发行公告"
+        "noticeType": "回购预案"
       },
       {
-        "title": "邦泽创科:向不特定合格投资者公开发行股票并在北京证券交易所上市网上路演公告",
-        "summary": "邦泽创科(920113)：邦泽创科:向不特定合格投资者公开发行股票并在北京证券交易所上市网上路演公告",
-        "publishedAt": "2026-11-30",
+        "title": "联泓新科:关于2027年度使用闲置自有资金进行现金管理的公告",
+        "summary": "联泓新科(003022)：联泓新科:关于2027年度使用闲置自有资金进行现金管理的公告",
+        "publishedAt": "2026-12-01",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920113/AN202611301832224946.html",
+        "url": "https://data.eastmoney.com/notices/detail/003022/AN202611301832223147.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "联泓新科(003022)"
+        ],
+        "importance": 1,
+        "noticeType": "投资理财"
+      },
+      {
+        "title": "西子洁能:关于回购公司股份方案的公告暨回购股份报告书",
+        "summary": "西子洁能(002534)：西子洁能:关于回购公司股份方案的公告暨回购股份报告书",
+        "publishedAt": "2026-12-01",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002534/AN202611301832223095.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
@@ -103720,59 +103696,31 @@
           "金融"
         ],
         "tickers": [
-          "邦泽创科(920113)"
+          "西子洁能(002534)"
         ],
         "importance": 1,
-        "noticeType": "首发网上路演公告"
+        "noticeType": "回购预案"
       },
       {
-        "title": "邦泽创科:主承销商关于战略投资者的专项核查报告",
-        "summary": "邦泽创科(920113)：邦泽创科:主承销商关于战略投资者的专项核查报告",
-        "publishedAt": "2026-11-30",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920113/AN202611301832224942.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "邦泽创科(920113)"
-        ],
-        "importance": 1,
-        "noticeType": "保荐/核查意见"
-      },
-      {
-        "title": "德国通胀放缓 但仍远高于欧洲央行2%目标",
-        "summary": "【德国通胀放缓 但仍远高于欧洲央行2%目标】德国11月通胀放缓，但仍远高于欧洲央行2%的目标，进一步支持收紧货币政策的理由。消费者价格同比上涨2.7%，低于10月的2.9%，为6月以来最小涨幅。",
-        "publishedAt": "2026-11-30 22:21:04",
+        "title": "周一（11月30日） 美联储隔夜逆回购协议（RRP）使用规模为2.42亿美元",
+        "summary": "周一（11月30日），美联储隔夜逆回购协议（RRP）使用规模为2.42亿美元。",
+        "publishedAt": "2026-12-01 02:17:17",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202611303943210718.html",
+        "url": "https://finance.eastmoney.com/a/202612013943347718.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
-        "themes": [],
+        "themes": [
+          "金融"
+        ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "投资超12亿元 北方最大蛋业基地落地天津",
-        "summary": "【投资超12亿元 北方最大蛋业基地落地天津】11月29日，天津滨海建投集团与正大集团签署合作框架协议，标志着中国北方最大的现代化、智能化蛋业全产业链项目——天津滨海正大530万羽智慧全链蛋业产业园项目正式落地滨海新区。",
-        "publishedAt": "2026-11-30 21:49:45",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202611303943173573.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "澳大利亚第三季度黄金勘探支出额(万澳元)",
-        "summary": "澳大利亚第三季度黄金勘探支出额(万澳元)；公布 60990.0，预期 nan，前值 56560.0。",
-        "publishedAt": "2026-11-30 08:30",
+        "title": "美国11月30日SPDR黄金持仓-每日更新(吨)",
+        "summary": "美国11月30日SPDR黄金持仓-每日更新(吨)；公布 nan，预期 nan，前值 1027.88。",
+        "publishedAt": "2026-12-01 06:30",
         "source": "百度财经日历",
         "url": "",
         "category": "macro",
@@ -103786,9 +103734,55 @@
         "noticeType": ""
       },
       {
-        "title": "澳大利亚第三季度石油勘探支出年率-季调后(%)",
-        "summary": "澳大利亚第三季度石油勘探支出年率-季调后(%)；公布 29.2，预期 nan，前值 76.3。",
-        "publishedAt": "2026-11-30 08:30",
+        "title": "美国11月27日COMEX黄金库存-每日更新(百盎司)",
+        "summary": "美国11月27日COMEX黄金库存-每日更新(百盎司)；公布 nan，预期 nan，前值 226129.37。",
+        "publishedAt": "2026-12-01 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国11月30日iShares黄金持仓-每日更新(吨)",
+        "summary": "美国11月30日iShares黄金持仓-每日更新(吨)；公布 nan，预期 nan，前值 459.17。",
+        "publishedAt": "2026-12-01 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国11月30日iShares白银持仓-每日更新(吨)",
+        "summary": "美国11月30日iShares白银持仓-每日更新(吨)；公布 nan，预期 nan，前值 15660.66。",
+        "publishedAt": "2026-12-01 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "日本10月失业率(%)",
+        "summary": "日本10月失业率(%)；公布 nan，预期 2.4，前值 2.4。",
+        "publishedAt": "2026-12-01 07:30",
         "source": "百度财经日历",
         "url": "",
         "category": "macro",
@@ -104042,7 +104036,7 @@
     }
   ],
   "reports": {
-    "active": "post-market",
+    "active": "noon",
     "marketLevel": "强",
     "emotionCycle": "高潮",
     "positionRule": {
@@ -104055,15 +104049,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-11-30 22:29:33",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 6 条；主题映射集中在 能源、金融、AI算力。",
+        "generatedAt": "2026-12-01 04:26:24",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 7 条；主题映射集中在 金融、有色稀土、AI算力。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为强，总仓位按75%-100%控制。",
               "主线候选：机器人概念、人形机器人、小米概念；首看 机器人概念 的前排承接和中军量能。",
-              "新闻/公告映射主题：能源、金融、AI算力；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、有色稀土、AI算力；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -104094,7 +104088,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-11-30 22:28:12",
+        "generatedAt": "2026-12-01 04:25:27",
         "summary": "上午情绪分 100，涨停 226 家，跌停 0 家，炸板 34 家，连板 146 家，最高 5 板。",
         "sections": [
           {
@@ -104133,7 +104127,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-11-30 22:28:12",
+        "generatedAt": "2026-12-01 04:25:27",
         "summary": "市场温度 强，情绪周期偏高潮。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
@@ -104159,7 +104153,7 @@
               "今日炸板 34 只，追高前先看前排封单和回封质量。",
               "概念资金最活跃为 机器人概念，若明日资金转负，相关后排股要防冲高回落。",
               "板块资金是短线情绪线索，不替代公告、财报和订单验证。",
-              "新闻/公告风险：天禄科技:关于持股5%以上股东部分股份被司法拍卖的进展公告；博济医药:关于申请向特定对象发行股票的审核问询函回复及募集说明书等申请文件更新的提示性公告。",
+              "新闻/公告风险：科蓝软件:关于公司股票被实施其他风险警示暨股票及可转债停复牌的提示性公告；科蓝软件:股票交易异常波动公告。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
