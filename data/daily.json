@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-01",
     "phase": "盘中快照",
-    "generatedAt": "2026-12-01 11:42:57",
+    "generatedAt": "2026-12-01 11:53:40",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -13,7 +13,7 @@
       "changePct": -0.63,
       "turnover": "5677亿",
       "turnoverValue": 567719473457.0,
-      "quoteTime": "2026-12-01 11:42:00",
+      "quoteTime": "2026-12-01 11:53:00",
       "source": "腾讯直连"
     },
     {
@@ -22,7 +22,7 @@
       "changePct": -1.19,
       "turnover": "6667亿",
       "turnoverValue": 666728603960.0,
-      "quoteTime": "2026-12-01 11:42:15",
+      "quoteTime": "2026-12-01 11:53:15",
       "source": "腾讯直连"
     },
     {
@@ -31,7 +31,7 @@
       "changePct": -2.29,
       "turnover": "3340亿",
       "turnoverValue": 333962802048.0,
-      "quoteTime": "2026-12-01 11:42:30",
+      "quoteTime": "2026-12-01 11:52:30",
       "source": "腾讯直连"
     },
     {
@@ -40,7 +40,7 @@
       "changePct": -3.24,
       "turnover": "695亿",
       "turnoverValue": 69502303631.0,
-      "quoteTime": "2026-12-01 11:42:00",
+      "quoteTime": "2026-12-01 11:53:00",
       "source": "腾讯直连"
     }
   ],
@@ -1018,6 +1018,13 @@
         "note": "涨跌幅 -1.43%，领涨 神宇股份 +20.00%"
       },
       {
+        "name": "元件",
+        "netInflow": -405200.0,
+        "changePct": -0.83,
+        "type": "行业",
+        "note": "涨跌幅 -0.83%，领涨 华正新材 +10.00%"
+      },
+      {
         "name": "文化传媒",
         "netInflow": -313000.0,
         "changePct": -2.71,
@@ -1032,6 +1039,13 @@
         "note": "涨跌幅 -1.69%，领涨 慧博云通 +11.99%"
       },
       {
+        "name": "软件开发",
+        "netInflow": -257300.0,
+        "changePct": -0.66,
+        "type": "行业",
+        "note": "涨跌幅 -0.66%，领涨 绿盟科技 +13.05%"
+      },
+      {
         "name": "光学光电子",
         "netInflow": -239100.0,
         "changePct": -1.18,
@@ -1044,6 +1058,13 @@
         "changePct": -1.6,
         "type": "行业",
         "note": "涨跌幅 -1.60%，领涨 新芝生物 +25.96%"
+      },
+      {
+        "name": "化学制药",
+        "netInflow": -226400.0,
+        "changePct": -0.54,
+        "type": "行业",
+        "note": "涨跌幅 -0.54%，领涨 溢多利 +20.04%"
       },
       {
         "name": "消费电子",
@@ -1065,27 +1086,6 @@
         "changePct": -2.41,
         "type": "行业",
         "note": "涨跌幅 -2.41%，领涨 南华生物 +9.99%"
-      },
-      {
-        "name": "自动化设备",
-        "netInflow": -181200.0,
-        "changePct": -2.06,
-        "type": "行业",
-        "note": "涨跌幅 -2.06%，领涨 频准激光 +11.92%"
-      },
-      {
-        "name": "汽车零部件",
-        "netInflow": -162400.0,
-        "changePct": -1.43,
-        "type": "行业",
-        "note": "涨跌幅 -1.43%，领涨 华懋科技 +10.01%"
-      },
-      {
-        "name": "通信服务",
-        "netInflow": -159400.0,
-        "changePct": -2.25,
-        "type": "行业",
-        "note": "涨跌幅 -2.25%，领涨 中嘉博创 +6.13%"
       }
     ],
     "concepts": [
@@ -1180,7 +1180,16 @@
       "name": "上证指数",
       "changePct": -0.63
     },
-    "up": [],
+    "up": [
+      {
+        "name": "化学制药",
+        "type": "行业",
+        "changePct": -0.54,
+        "excessPct": 0.09,
+        "netInflow": -226400.0,
+        "note": "涨跌幅 -0.54%，领涨 溢多利 +20.04%"
+      }
+    ],
     "down": [
       {
         "name": "文化传媒",
@@ -1197,22 +1206,6 @@
         "excessPct": -1.78,
         "netInflow": -207500.0,
         "note": "涨跌幅 -2.41%，领涨 南华生物 +9.99%"
-      },
-      {
-        "name": "通信服务",
-        "type": "行业",
-        "changePct": -2.25,
-        "excessPct": -1.62,
-        "netInflow": -159400.0,
-        "note": "涨跌幅 -2.25%，领涨 中嘉博创 +6.13%"
-      },
-      {
-        "name": "自动化设备",
-        "type": "行业",
-        "changePct": -2.06,
-        "excessPct": -1.43,
-        "netInflow": -181200.0,
-        "note": "涨跌幅 -2.06%，领涨 频准激光 +11.92%"
       },
       {
         "name": "半导体",
@@ -1245,6 +1238,22 @@
         "excessPct": -0.97,
         "netInflow": -228100.0,
         "note": "涨跌幅 -1.60%，领涨 新芝生物 +25.96%"
+      },
+      {
+        "name": "AI应用",
+        "type": "概念",
+        "changePct": -1.56,
+        "excessPct": -0.93,
+        "netInflow": -1331800.0,
+        "note": "涨跌幅 -1.56%，领涨 绿盟科技 +13.05%"
+      },
+      {
+        "name": "人工智能",
+        "type": "概念",
+        "changePct": -1.48,
+        "excessPct": -0.85,
+        "netInflow": -2219000.0,
+        "note": "涨跌幅 -1.48%，领涨 东土科技 +16.99%"
       }
     ]
   },
@@ -100462,19 +100471,14 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-01",
-    "generatedAt": "2026-12-01 11:43:23",
+    "generatedAt": "2026-12-01 11:54:08",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 6 条；主题映射集中在 有色稀土、金融、AI算力。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 12 条；主题映射集中在 有色稀土、AI算力、汽车链。",
     "themes": [
       {
         "name": "有色稀土",
-        "score": 11,
-        "isFocusBoard": false
-      },
-      {
-        "name": "金融",
-        "score": 10,
+        "score": 9,
         "isFocusBoard": false
       },
       {
@@ -100483,8 +100487,23 @@
         "isFocusBoard": false
       },
       {
-        "name": "机器人",
-        "score": 5,
+        "name": "汽车链",
+        "score": 4,
+        "isFocusBoard": false
+      },
+      {
+        "name": "军工",
+        "score": 4,
+        "isFocusBoard": false
+      },
+      {
+        "name": "金融",
+        "score": 3,
+        "isFocusBoard": false
+      },
+      {
+        "name": "能源",
+        "score": 2,
         "isFocusBoard": false
       },
       {
@@ -100493,85 +100512,187 @@
         "isFocusBoard": false
       },
       {
-        "name": "军工",
-        "score": 2,
-        "isFocusBoard": false
-      },
-      {
-        "name": "医药",
-        "score": 2,
-        "isFocusBoard": false
-      },
-      {
-        "name": "汽车链",
+        "name": "机器人",
         "score": 2,
         "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "科蓝软件:关于公司股票被实施其他风险警示暨股票及可转债停复牌的提示性公告",
-        "summary": "科蓝软件(300663)：科蓝软件:关于公司股票被实施其他风险警示暨股票及可转债停复牌的提示性公告",
+        "title": "ST三木:关于召开2026年第八次临时股东会的通知",
+        "summary": "ST三木(000632)：ST三木:关于召开2026年第八次临时股东会的通知",
         "publishedAt": "2026-12-01",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300663/AN202611301832225456.html",
+        "url": "https://data.eastmoney.com/notices/detail/000632/AN202611301832222388.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "科蓝软件(300663)"
+          "ST三木(000632)"
         ],
         "importance": 1,
-        "noticeType": "停牌公告"
+        "noticeType": "召开股东大会通知"
       },
       {
-        "title": "科蓝软件:股票交易异常波动公告",
-        "summary": "科蓝软件(300663)：科蓝软件:股票交易异常波动公告",
+        "title": "ST三木:第十一届董事会第二十二次会议决议公告",
+        "summary": "ST三木(000632)：ST三木:第十一届董事会第二十二次会议决议公告",
         "publishedAt": "2026-12-01",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300663/AN202611301832225455.html",
+        "url": "https://data.eastmoney.com/notices/detail/000632/AN202611301832222387.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "科蓝软件(300663)"
+          "ST三木(000632)"
         ],
         "importance": 1,
-        "noticeType": "股票交易异常波动"
+        "noticeType": "董事会决议公告"
       },
       {
-        "title": "倍轻松:关于股东部分股份被冻结、质押的公告",
-        "summary": "倍轻松(688793)：倍轻松:关于股东部分股份被冻结、质押的公告",
+        "title": "ST三木:公司章程修正案",
+        "summary": "ST三木(000632)：ST三木:公司章程修正案",
         "publishedAt": "2026-12-01",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688793/AN202611301832224824.html",
+        "url": "https://data.eastmoney.com/notices/detail/000632/AN202611301832222389.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "倍轻松(688793)"
+          "ST三木(000632)"
         ],
         "importance": 1,
-        "noticeType": "股份质押、冻结"
+        "noticeType": "公司章程修订"
       },
       {
-        "title": "*ST九鼎:九鼎投资股权质押公告",
-        "summary": "*ST九鼎(600053)：*ST九鼎:九鼎投资股权质押公告",
+        "title": "ST三木:对外担保管理制度",
+        "summary": "ST三木(000632)：ST三木:对外担保管理制度",
         "publishedAt": "2026-12-01",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600053/AN202611301832224622.html",
+        "url": "https://data.eastmoney.com/notices/detail/000632/AN202611301832222374.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "*ST九鼎(600053)"
+          "ST三木(000632)"
         ],
         "importance": 1,
-        "noticeType": "股份质押、冻结"
+        "noticeType": "管理办法/制度"
+      },
+      {
+        "title": "ST三木:防范大股东及关联方资金占用管理制度",
+        "summary": "ST三木(000632)：ST三木:防范大股东及关联方资金占用管理制度",
+        "publishedAt": "2026-12-01",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/000632/AN202611301832222376.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "ST三木(000632)"
+        ],
+        "importance": 1,
+        "noticeType": "管理办法/制度"
+      },
+      {
+        "title": "ST三木:投资管理制度实施细则",
+        "summary": "ST三木(000632)：ST三木:投资管理制度实施细则",
+        "publishedAt": "2026-12-01",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/000632/AN202611301832222377.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "ST三木(000632)"
+        ],
+        "importance": 1,
+        "noticeType": "议事规则/实施细则"
+      },
+      {
+        "title": "ST三木:投资管理制度",
+        "summary": "ST三木(000632)：ST三木:投资管理制度",
+        "publishedAt": "2026-12-01",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/000632/AN202611301832222375.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "ST三木(000632)"
+        ],
+        "importance": 1,
+        "noticeType": "管理办法/制度"
+      },
+      {
+        "title": "ST三木:董事会薪酬委员会工作细则",
+        "summary": "ST三木(000632)：ST三木:董事会薪酬委员会工作细则",
+        "publishedAt": "2026-12-01",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/000632/AN202611301832222379.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "ST三木(000632)"
+        ],
+        "importance": 1,
+        "noticeType": "议事规则/实施细则"
+      },
+      {
+        "title": "ST三木:内部控制制度",
+        "summary": "ST三木(000632)：ST三木:内部控制制度",
+        "publishedAt": "2026-12-01",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/000632/AN202611301832222353.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "ST三木(000632)"
+        ],
+        "importance": 1,
+        "noticeType": "内部控制报告"
+      },
+      {
+        "title": "ST创意:关于撤销其他风险警示暨股票停复牌的公告",
+        "summary": "ST创意(300366)：ST创意:关于撤销其他风险警示暨股票停复牌的公告",
+        "publishedAt": "2026-12-01",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300366/AN202611301832222255.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "ST创意(300366)"
+        ],
+        "importance": 1,
+        "noticeType": "撤销其他特别处理"
+      },
+      {
+        "title": "英国首相宣布设立人工智能内阁委员会",
+        "summary": "【英国首相宣布设立人工智能内阁委员会】英国首相伯纳姆30日宣布设立专门负责人工智能（AI）事务的内阁委员会，由他担任主席。该委员会旨在把握AI发展带来的机遇，同时管控相关风险。",
+        "publishedAt": "2026-12-01 11:50:45",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612013943937078.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "AI算力"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
       },
       {
         "title": "创业板指下跌2.29% 两市半日缩量超2400亿 房地产股活跃",
@@ -100591,14 +100712,46 @@
         "noticeType": ""
       },
       {
-        "title": "微众银行5位董事任职资格获批",
-        "summary": "【微众银行5位董事任职资格获批】深圳金融监管局批复信息显示，核准李楠深圳前海微众银行股份有限公司董事的任职资格；核准卢永仁、闵齐双、王鑫、吴育辉深圳前海微众银行股份有限公司独立董事的任职资格。",
-        "publishedAt": "2026-12-01 11:29:00",
+        "title": "中国卫通:中国卫通集团股份有限公司与关联方共同投资设立参股公司暨关联交易的公告",
+        "summary": "中国卫通(601698)：中国卫通:中国卫通集团股份有限公司与关联方共同投资设立参股公司暨关联交易的公告",
+        "publishedAt": "2026-12-01",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/601698/AN202611301832222232.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "中国卫通(601698)"
+        ],
+        "importance": 1,
+        "noticeType": "投资设立公司"
+      },
+      {
+        "title": "天润工业:关于设立创新业务子公司及实施子公司激励持股计划的公告",
+        "summary": "天润工业(002283)：天润工业:关于设立创新业务子公司及实施子公司激励持股计划的公告",
+        "publishedAt": "2026-12-01",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002283/AN202611301832222217.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "天润工业(002283)"
+        ],
+        "importance": 1,
+        "noticeType": "投资设立公司"
+      },
+      {
+        "title": "中国兵器装备集团、农银投资等成立创投合伙企业",
+        "summary": "【中国兵器装备集团、农银投资等成立创投合伙企业】企查查APP显示，近日，北方企航（陕西）创业投资合伙企业（有限合伙）成立，出资额为5亿元，经营范围包含：以自有资金从事投资活动；创业投资。企查查股权穿透显示，该合伙企业由中国兵器装备集团有限公司旗下南方工业资产管理有限责任公司、农银金融资产投资有限公司等共同持股。",
+        "publishedAt": "2026-12-01 11:42:21",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612013943932384.html",
+        "url": "https://finance.eastmoney.com/a/202612013943934784.html",
         "category": "market",
         "credibility": "公开快讯",
-        "impact": "风险",
+        "impact": "催化",
         "themes": [
           "金融"
         ],
@@ -100607,136 +100760,18 @@
         "noticeType": ""
       },
       {
-        "title": "000039中集集团投资者关系管理信息20261201",
-        "summary": "中集集团(000039)：000039中集集团投资者关系管理信息20261201",
-        "publishedAt": "2026-12-01",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000039/AN202612011832241235.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
+        "title": "阳光电源旗下氢能科技公司增资，新增合肥产投资本等为股东",
+        "summary": "【阳光电源旗下氢能科技公司增资，新增合肥产投资本等为股东】企查查APP显示，近日，阳光氢能科技有限公司发生工商变更，注册资本增加至约4.20亿元，新增合肥市国联资本股权投资基金合伙企业（有限合伙）、合肥建汇战新股权投资基金合伙企业（有限合伙）等为股东。",
+        "publishedAt": "2026-12-01 11:41:54",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612013943933679.html",
+        "category": "market",
+        "credibility": "公开快讯",
         "impact": "催化",
         "themes": [],
-        "tickers": [
-          "中集集团(000039)"
-        ],
+        "tickers": [],
         "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "000039中集集团投资者关系管理信息20261201",
-        "summary": "中集集团(000039)：000039中集集团投资者关系管理信息20261201",
-        "publishedAt": "2026-12-01",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000039/AN202612011832241260.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "中集集团(000039)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "东阳光:东阳光关于控股股东及其一致行动人增持公司股份进展暨权益变动触及1%、5%刻度的提示性公告",
-        "summary": "东阳光(600673)：东阳光:东阳光关于控股股东及其一致行动人增持公司股份进展暨权益变动触及1%、5%刻度的提示性公告",
-        "publishedAt": "2026-12-01",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600673/AN202612011832234752.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "东阳光(600673)"
-        ],
-        "importance": 1,
-        "noticeType": "权益变动报告书"
-      },
-      {
-        "title": "亿道信息:关于收到深圳证券交易所并购重组审核委员会审核公司发行股份及支付现金购买资产并募集配套资金暨关联交易事项会议安排的公告",
-        "summary": "亿道信息(001314)：亿道信息:关于收到深圳证券交易所并购重组审核委员会审核公司发行股份及支付现金购买资产并募集配套资金暨关联交易事项会议安排的公告",
-        "publishedAt": "2026-12-01",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/001314/AN202612011832234555.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "亿道信息(001314)"
-        ],
-        "importance": 1,
-        "noticeType": "关联交易"
-      },
-      {
-        "title": "交信（浙江）信息发展股份有限公司投资者关系活动记录表",
-        "summary": "信息发展(300469)：交信（浙江）信息发展股份有限公司投资者关系活动记录表",
-        "publishedAt": "2026-12-01",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300469/AN202612011832234451.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "信息发展(300469)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "301510固高科技投资者关系管理信息20261201",
-        "summary": "固高科技(301510)：301510固高科技投资者关系管理信息20261201",
-        "publishedAt": "2026-12-01",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301510/AN202612011832228661.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "固高科技(301510)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "恒烁股份:关于2025年限制性股票激励计划第一个归属期归属结果的公告",
-        "summary": "恒烁股份(688416)：恒烁股份:关于2025年限制性股票激励计划第一个归属期归属结果的公告",
-        "publishedAt": "2026-12-01",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688416/AN202611301832224682.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "恒烁股份(688416)"
-        ],
-        "importance": 1,
-        "noticeType": "股权激励进展公告"
-      },
-      {
-        "title": "恒坤新材:关于审议回购股份方案股东会的股权登记日前十大股东和前十大无限售条件股东持股情况的公告",
-        "summary": "恒坤新材(688727)：恒坤新材:关于审议回购股份方案股东会的股权登记日前十大股东和前十大无限售条件股东持股情况的公告",
-        "publishedAt": "2026-12-01",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688727/AN202611301832223672.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "恒坤新材(688727)"
-        ],
-        "importance": 1,
-        "noticeType": "回购预案"
+        "noticeType": ""
       },
       {
         "title": "安徽国控广祺股权投资基金合伙企业成立，出资额5亿",
@@ -100753,40 +100788,8 @@
         "noticeType": ""
       },
       {
-        "title": "部分腿式机器人实施出口管制 宇树科技：正在评估影响 视情况披露",
-        "summary": "【部分腿式机器人实施出口管制 宇树科技：正在评估影响 视情况披露】11月30日，商务部、海关总署发布公告，对部分腿式机器人相关物项实施出口管制。或受消息影响，宇树科技今日开盘股价一度下挫近9%。对此记者联系宇树科技方面，对方表示，目前尚在评估该政策带来的影响，若评估后认定构成重大影响，将按规定发布公告。",
-        "publishedAt": "2026-12-01 11:24:20",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612013943929030.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "机器人"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
         "title": "美国11月30日SPDR黄金持仓-每日更新(吨)",
         "summary": "美国11月30日SPDR黄金持仓-每日更新(吨)；公布 1027.88，预期 nan，前值 1027.88。",
-        "publishedAt": "2026-12-01 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国11月27日COMEX黄金库存-每日更新(百盎司)",
-        "summary": "美国11月27日COMEX黄金库存-每日更新(百盎司)；公布 225460.51，预期 nan，前值 226129.37。",
         "publishedAt": "2026-12-01 06:30",
         "source": "百度财经日历",
         "url": "",
@@ -101035,15 +101038,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-01 11:43:23",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 6 条；主题映射集中在 有色稀土、金融、AI算力。",
+        "generatedAt": "2026-12-01 11:54:08",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 12 条；主题映射集中在 有色稀土、AI算力、汽车链。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "暂无清晰主线，优先等待资金和前排共振确认。",
-              "新闻/公告映射主题：有色稀土、金融、AI算力；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：有色稀土、AI算力、汽车链；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -101074,7 +101077,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-01 11:42:57",
+        "generatedAt": "2026-12-01 11:53:40",
         "summary": "上午情绪分 94，涨停 54 家，跌停 9 家，炸板 31 家，连板 21 家，最高 5 板。",
         "sections": [
           {
@@ -101082,7 +101085,7 @@
             "items": [
               "涨停 54 家，跌停 9 家，炸板率 36%，最高连板 5 板。",
               "暂无清晰主线，优先等待资金和前排共振确认。",
-              "弱势方向：文化传媒、医疗服务、通信服务，相关后排不做反包幻想。"
+              "弱势方向：文化传媒、医疗服务、半导体，相关后排不做反包幻想。"
             ]
           },
           {
@@ -101113,7 +101116,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-01 11:42:57",
+        "generatedAt": "2026-12-01 11:53:40",
         "summary": "市场温度 中，情绪周期偏高潮。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
@@ -101139,7 +101142,7 @@
               "今日炸板 31 只，追高前先看前排封单和回封质量。",
               "今日跌停 9 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 芯片概念，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：科蓝软件:关于公司股票被实施其他风险警示暨股票及可转债停复牌的提示性公告；科蓝软件:股票交易异常波动公告。",
+              "新闻/公告风险：ST三木:关于召开2026年第八次临时股东会的通知；ST三木:第十一届董事会第二十二次会议决议公告。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
