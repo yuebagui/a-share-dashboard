@@ -1,10 +1,12 @@
 {
   "meta": {
     "tradeDate": "2026-12-01",
-    "phase": "盘中快照",
+    "phase": "盘前简报",
     "generatedAt": "2026-12-01 11:53:40",
     "source": "akshare: eastmoney/ths public data",
-    "errors": []
+    "errors": [],
+    "marketGeneratedAt": "2026-12-01 11:53:40",
+    "lastNewsAt": "2026-12-02 00:29:26"
   },
   "indices": [
     {
@@ -100470,15 +100472,25 @@
     ]
   },
   "newsBrief": {
-    "tradeDate": "2026-12-01",
-    "generatedAt": "2026-12-01 11:54:08",
+    "tradeDate": "2026-12-02",
+    "generatedAt": "2026-12-02 00:29:26",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 12 条；主题映射集中在 有色稀土、AI算力、汽车链。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 7 条，风险 11 条；主题映射集中在 金融、有色稀土、能源。",
     "themes": [
       {
+        "name": "金融",
+        "score": 12,
+        "isFocusBoard": false
+      },
+      {
         "name": "有色稀土",
-        "score": 9,
+        "score": 11,
+        "isFocusBoard": false
+      },
+      {
+        "name": "能源",
+        "score": 6,
         "isFocusBoard": false
       },
       {
@@ -100487,268 +100499,287 @@
         "isFocusBoard": false
       },
       {
-        "name": "汽车链",
-        "score": 4,
-        "isFocusBoard": false
-      },
-      {
-        "name": "军工",
-        "score": 4,
-        "isFocusBoard": false
-      },
-      {
-        "name": "金融",
+        "name": "新能源",
         "score": 3,
         "isFocusBoard": false
       },
       {
-        "name": "能源",
-        "score": 2,
+        "name": "汽车链",
+        "score": 3,
+        "isFocusBoard": false
+      },
+      {
+        "name": "医药",
+        "score": 3,
         "isFocusBoard": false
       },
       {
         "name": "半导体",
-        "score": 2,
-        "isFocusBoard": false
-      },
-      {
-        "name": "机器人",
-        "score": 2,
+        "score": 3,
         "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "ST三木:关于召开2026年第八次临时股东会的通知",
-        "summary": "ST三木(000632)：ST三木:关于召开2026年第八次临时股东会的通知",
-        "publishedAt": "2026-12-01",
+        "title": "ST荃银:关于非独立董事辞职并补选非独立董事的公告",
+        "summary": "ST荃银(300087)：ST荃银:关于非独立董事辞职并补选非独立董事的公告",
+        "publishedAt": "2026-12-02",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000632/AN202611301832222388.html",
+        "url": "https://data.eastmoney.com/notices/detail/300087/AN202612011832268820.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "ST三木(000632)"
+          "ST荃银(300087)"
+        ],
+        "importance": 1,
+        "noticeType": "高管人员任职变动"
+      },
+      {
+        "title": "ST荃银:公司章程",
+        "summary": "ST荃银(300087)：ST荃银:公司章程",
+        "publishedAt": "2026-12-02",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300087/AN202612011832268057.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "ST荃银(300087)"
+        ],
+        "importance": 1,
+        "noticeType": "公司章程"
+      },
+      {
+        "title": "ST荃银:第六届董事会第六次会议决议公告",
+        "summary": "ST荃银(300087)：ST荃银:第六届董事会第六次会议决议公告",
+        "publishedAt": "2026-12-02",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300087/AN202612011832268056.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "ST荃银(300087)"
+        ],
+        "importance": 1,
+        "noticeType": "高管人员任职变动"
+      },
+      {
+        "title": "ST荃银:关于控股子公司重新签署国有农用地转包合同的公告",
+        "summary": "ST荃银(300087)：ST荃银:关于控股子公司重新签署国有农用地转包合同的公告",
+        "publishedAt": "2026-12-02",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300087/AN202612011832268052.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "ST荃银(300087)"
+        ],
+        "importance": 1,
+        "noticeType": "重大合同"
+      },
+      {
+        "title": "ST荃银:关于召开2026年第二次临时股东会的通知",
+        "summary": "ST荃银(300087)：ST荃银:关于召开2026年第二次临时股东会的通知",
+        "publishedAt": "2026-12-02",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300087/AN202612011832268053.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "ST荃银(300087)"
         ],
         "importance": 1,
         "noticeType": "召开股东大会通知"
       },
       {
-        "title": "ST三木:第十一届董事会第二十二次会议决议公告",
-        "summary": "ST三木(000632)：ST三木:第十一届董事会第二十二次会议决议公告",
-        "publishedAt": "2026-12-01",
+        "title": "ST荃银:关于修改《公司章程》的公告",
+        "summary": "ST荃银(300087)：ST荃银:关于修改《公司章程》的公告",
+        "publishedAt": "2026-12-02",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000632/AN202611301832222387.html",
+        "url": "https://data.eastmoney.com/notices/detail/300087/AN202612011832268051.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "ST三木(000632)"
-        ],
-        "importance": 1,
-        "noticeType": "董事会决议公告"
-      },
-      {
-        "title": "ST三木:公司章程修正案",
-        "summary": "ST三木(000632)：ST三木:公司章程修正案",
-        "publishedAt": "2026-12-01",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000632/AN202611301832222389.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST三木(000632)"
+          "ST荃银(300087)"
         ],
         "importance": 1,
         "noticeType": "公司章程修订"
       },
       {
-        "title": "ST三木:对外担保管理制度",
-        "summary": "ST三木(000632)：ST三木:对外担保管理制度",
-        "publishedAt": "2026-12-01",
+        "title": "ST荃银:关于聘任公司董事会秘书的公告",
+        "summary": "ST荃银(300087)：ST荃银:关于聘任公司董事会秘书的公告",
+        "publishedAt": "2026-12-02",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000632/AN202611301832222374.html",
+        "url": "https://data.eastmoney.com/notices/detail/300087/AN202612011832268055.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "ST三木(000632)"
+          "ST荃银(300087)"
+        ],
+        "importance": 1,
+        "noticeType": "高管人员任职变动"
+      },
+      {
+        "title": "ST荃银:股权投资管理制度",
+        "summary": "ST荃银(300087)：ST荃银:股权投资管理制度",
+        "publishedAt": "2026-12-02",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300087/AN202612011832268054.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "ST荃银(300087)"
         ],
         "importance": 1,
         "noticeType": "管理办法/制度"
       },
       {
-        "title": "ST三木:防范大股东及关联方资金占用管理制度",
-        "summary": "ST三木(000632)：ST三木:防范大股东及关联方资金占用管理制度",
-        "publishedAt": "2026-12-01",
+        "title": "ST荃银:关于控股子公司重新签署国有农用地承包合同的公告",
+        "summary": "ST荃银(300087)：ST荃银:关于控股子公司重新签署国有农用地承包合同的公告",
+        "publishedAt": "2026-12-02",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000632/AN202611301832222376.html",
+        "url": "https://data.eastmoney.com/notices/detail/300087/AN202612011832268058.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "ST三木(000632)"
+          "ST荃银(300087)"
         ],
         "importance": 1,
-        "noticeType": "管理办法/制度"
+        "noticeType": "重大合同"
       },
       {
-        "title": "ST三木:投资管理制度实施细则",
-        "summary": "ST三木(000632)：ST三木:投资管理制度实施细则",
-        "publishedAt": "2026-12-01",
+        "title": "ST荃银:关于变更会计师事务所的公告",
+        "summary": "ST荃银(300087)：ST荃银:关于变更会计师事务所的公告",
+        "publishedAt": "2026-12-02",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000632/AN202611301832222377.html",
+        "url": "https://data.eastmoney.com/notices/detail/300087/AN202612011832268050.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "ST三木(000632)"
+          "ST荃银(300087)"
         ],
         "importance": 1,
-        "noticeType": "议事规则/实施细则"
+        "noticeType": "审计机构变更"
       },
       {
-        "title": "ST三木:投资管理制度",
-        "summary": "ST三木(000632)：ST三木:投资管理制度",
-        "publishedAt": "2026-12-01",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000632/AN202611301832222375.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST三木(000632)"
-        ],
-        "importance": 1,
-        "noticeType": "管理办法/制度"
-      },
-      {
-        "title": "ST三木:董事会薪酬委员会工作细则",
-        "summary": "ST三木(000632)：ST三木:董事会薪酬委员会工作细则",
-        "publishedAt": "2026-12-01",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000632/AN202611301832222379.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST三木(000632)"
-        ],
-        "importance": 1,
-        "noticeType": "议事规则/实施细则"
-      },
-      {
-        "title": "ST三木:内部控制制度",
-        "summary": "ST三木(000632)：ST三木:内部控制制度",
-        "publishedAt": "2026-12-01",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000632/AN202611301832222353.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST三木(000632)"
-        ],
-        "importance": 1,
-        "noticeType": "内部控制报告"
-      },
-      {
-        "title": "ST创意:关于撤销其他风险警示暨股票停复牌的公告",
-        "summary": "ST创意(300366)：ST创意:关于撤销其他风险警示暨股票停复牌的公告",
-        "publishedAt": "2026-12-01",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300366/AN202611301832222255.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST创意(300366)"
-        ],
-        "importance": 1,
-        "noticeType": "撤销其他特别处理"
-      },
-      {
-        "title": "英国首相宣布设立人工智能内阁委员会",
-        "summary": "【英国首相宣布设立人工智能内阁委员会】英国首相伯纳姆30日宣布设立专门负责人工智能（AI）事务的内阁委员会，由他担任主席。该委员会旨在把握AI发展带来的机遇，同时管控相关风险。",
-        "publishedAt": "2026-12-01 11:50:45",
+        "title": "文峰光电：公司披露的商业航天已有定型项目",
+        "summary": "【文峰光电：公司披露的商业航天已有定型项目】文峰光电发布投资者关系活动记录表，商业航天、低空经济是特种线缆及光电组件重要的新增量领域，如商业卫星、运载火箭、低空装备等对轻量化、耐极端环境、高可靠性等要求较高。公司在申报上市期间的问询反馈中，公司披露的商业航天已有定型项目。就商业航天、低空经济等领域具体会对公司带来怎样的增量问题，如订单状况、业绩贡献程度等，…",
+        "publishedAt": "2026-12-01 23:55:19",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612013943937078.html",
+        "url": "https://finance.eastmoney.com/a/202612013944543648.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
         "themes": [
-          "AI算力"
+          "军工",
+          "低空经济"
         ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "创业板指下跌2.29% 两市半日缩量超2400亿 房地产股活跃",
-        "summary": "【午盘播报】沪指下跌0.63%，报3651.21点；深成指下跌1.19%，报11021.22点；创业板指下跌2.29%，报2484.04点，两市半日合计成交12345亿。盘面上，房地产服务、医疗美容、MLCC、被动元件概念、房地产开发、ST股涨幅居前，渔业、数字媒体、小家电、快手概念、AI语料、电视广播表现不佳，领跌市场。全市场上涨个股有1444家，下跌个…",
-        "publishedAt": "2026-12-01 11:30:37",
+        "title": "佰维存储:关于取得金融机构股票回购专项贷款承诺函的公告",
+        "summary": "佰维存储(688525)：佰维存储:关于取得金融机构股票回购专项贷款承诺函的公告",
+        "publishedAt": "2026-12-02",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688525/AN202612011832269634.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "半导体",
+          "金融"
+        ],
+        "tickers": [
+          "佰维存储(688525)"
+        ],
+        "importance": 1,
+        "noticeType": "借贷"
+      },
+      {
+        "title": "金龙鱼:关于召开广州益海案件投资者说明会的公告",
+        "summary": "金龙鱼(300999)：金龙鱼:关于召开广州益海案件投资者说明会的公告",
+        "publishedAt": "2026-12-02",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300999/AN202612011832267878.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "金龙鱼(300999)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
+      },
+      {
+        "title": "蔚来投资长鑫科技三季度赚了8.4亿元",
+        "summary": "【蔚来投资长鑫科技三季度赚了8.4亿元】12月1日晚间，蔚来CFO曲玉在2026年三季度财报电话会上表示，公司三季度实现了10.5亿的正向投资收益，其中有8.4亿元是来自于对长鑫科技的投资，还有一些其他新兴产业链上的投资回报。",
+        "publishedAt": "2026-12-02 00:08:35",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612013943932579.html",
+        "url": "https://finance.eastmoney.com/a/202612023944551930.html",
         "category": "market",
         "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [
-          "AI算力",
-          "医药"
-        ],
+        "impact": "催化",
+        "themes": [],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "中国卫通:中国卫通集团股份有限公司与关联方共同投资设立参股公司暨关联交易的公告",
-        "summary": "中国卫通(601698)：中国卫通:中国卫通集团股份有限公司与关联方共同投资设立参股公司暨关联交易的公告",
-        "publishedAt": "2026-12-01",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/601698/AN202611301832222232.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "中国卫通(601698)"
-        ],
-        "importance": 1,
-        "noticeType": "投资设立公司"
-      },
-      {
-        "title": "天润工业:关于设立创新业务子公司及实施子公司激励持股计划的公告",
-        "summary": "天润工业(002283)：天润工业:关于设立创新业务子公司及实施子公司激励持股计划的公告",
-        "publishedAt": "2026-12-01",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002283/AN202611301832222217.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "天润工业(002283)"
-        ],
-        "importance": 1,
-        "noticeType": "投资设立公司"
-      },
-      {
-        "title": "中国兵器装备集团、农银投资等成立创投合伙企业",
-        "summary": "【中国兵器装备集团、农银投资等成立创投合伙企业】企查查APP显示，近日，北方企航（陕西）创业投资合伙企业（有限合伙）成立，出资额为5亿元，经营范围包含：以自有资金从事投资活动；创业投资。企查查股权穿透显示，该合伙企业由中国兵器装备集团有限公司旗下南方工业资产管理有限责任公司、农银金融资产投资有限公司等共同持股。",
-        "publishedAt": "2026-12-01 11:42:21",
+        "title": "国子软件：公司主营业务收入存在一定的季节性特征",
+        "summary": "【国子软件：公司主营业务收入存在一定的季节性特征】国子软件发布投资者关系活动记录表，公司主营业务收入存在一定的季节性特征，整体呈现一季度收入占比相对较低，四季度收入占比相对较高的特点。主要是由于公司客户主要为各级各类行政事业单位和学校。",
+        "publishedAt": "2026-12-01 23:55:25",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612013943934784.html",
+        "url": "https://finance.eastmoney.com/a/202612013944543985.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "中裕科技：联合同花顺开展股东回馈活动",
+        "summary": "【中裕科技：联合同花顺开展股东回馈活动】中裕科技公告，公司联合同花顺开展“上市公司股东节”股东回馈活动，活动时间为2026年12月2日至12月16日17:00。活动期间持有公司股票且可在同花顺App登录的投资者均可报名参与。奖品包括HUAWEI WATCH GT5（1名）、荣耀手表GS3i（2名）、裕见美好礼盒（100名）。",
+        "publishedAt": "2026-12-01 23:55:22",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612013944541750.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "瑞华技术：拟4500万至9000万元回购股份",
+        "summary": "【瑞华技术：拟4500万至9000万元回购股份】瑞华技术公告，公司拟以集中竞价方式回购股份，回购数量不少于300万股、不超过600万股，占总股本比例3.19%至6.38%，回购价格不超过15元/股，预计回购资金总额4500万至9000万元。回购股份拟用于实施员工持股计划或股权激励，回购期限自董事会审议通过之日起不超过6个月。",
+        "publishedAt": "2026-12-01 23:55:15",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612013944544147.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
@@ -100760,47 +100791,22 @@
         "noticeType": ""
       },
       {
-        "title": "阳光电源旗下氢能科技公司增资，新增合肥产投资本等为股东",
-        "summary": "【阳光电源旗下氢能科技公司增资，新增合肥产投资本等为股东】企查查APP显示，近日，阳光氢能科技有限公司发生工商变更，注册资本增加至约4.20亿元，新增合肥市国联资本股权投资基金合伙企业（有限合伙）、合肥建汇战新股权投资基金合伙企业（有限合伙）等为股东。",
-        "publishedAt": "2026-12-01 11:41:54",
+        "title": "硅烷科技：高纯氢气销售收入增长受多场景需求拉动",
+        "summary": "【硅烷科技：高纯氢气销售收入增长受多场景需求拉动】硅烷科技发布投资者关系活动记录表，公司高纯氢气销售收入增长，主要由下游精细化工、新材料加氢、医药中间体等工业场景客户采购需求增加以及氢燃料汽车加氢量共同拉动。下游应用场景主要有以下方面：在能源电力领域，用于发电机冷却；在医药化工领域，高纯氢作为加氢反应的原料；在交通物流领域，高纯氢是氢燃料电池的动力核心。",
+        "publishedAt": "2026-12-01 23:55:10",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612013943933679.html",
+        "url": "https://finance.eastmoney.com/a/202612013944544262.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "安徽国控广祺股权投资基金合伙企业成立，出资额5亿",
-        "summary": "【安徽国控广祺股权投资基金合伙企业成立，出资额5亿】天眼查App显示，近日，安徽国控广祺股权投资基金合伙企业（有限合伙）成立，执行事务合伙人为安徽国控资本私募基金管理有限公司、广州盈蓬私募基金管理有限公司，出资额5亿元人民币，经营范围为以私募基金从事股权投资、投资管理、资产管理等活动。",
-        "publishedAt": "2026-12-01 11:37:18",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612013943932950.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "美国11月30日SPDR黄金持仓-每日更新(吨)",
-        "summary": "美国11月30日SPDR黄金持仓-每日更新(吨)；公布 1027.88，预期 nan，前值 1027.88。",
-        "publishedAt": "2026-12-01 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
         "themes": [
-          "有色稀土"
+          "新能源",
+          "汽车链",
+          "医药",
+          "能源"
         ],
         "tickers": [],
-        "importance": 2,
+        "importance": 1,
         "noticeType": ""
       }
     ]
@@ -101025,7 +101031,7 @@
     }
   ],
   "reports": {
-    "active": "noon",
+    "active": "pre-market",
     "marketLevel": "中",
     "emotionCycle": "高潮",
     "positionRule": {
@@ -101038,15 +101044,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-01 11:54:08",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 12 条；主题映射集中在 有色稀土、AI算力、汽车链。",
+        "generatedAt": "2026-12-02 00:29:26",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 7 条，风险 11 条；主题映射集中在 金融、有色稀土、能源。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "暂无清晰主线，优先等待资金和前排共振确认。",
-              "新闻/公告映射主题：有色稀土、AI算力、汽车链；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、有色稀土、能源；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -101142,7 +101148,7 @@
               "今日炸板 31 只，追高前先看前排封单和回封质量。",
               "今日跌停 9 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 芯片概念，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：ST三木:关于召开2026年第八次临时股东会的通知；ST三木:第十一届董事会第二十二次会议决议公告。",
+              "新闻/公告风险：ST荃银:关于非独立董事辞职并补选非独立董事的公告；ST荃银:公司章程。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
