@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-02",
     "phase": "盘中快照",
-    "generatedAt": "2026-12-02 05:47:28",
+    "generatedAt": "2026-12-02 05:57:47",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -100701,13 +100701,18 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-02",
-    "generatedAt": "2026-12-02 05:47:48",
+    "generatedAt": "2026-12-02 05:58:12",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 2 条，风险 11 条；主题映射集中在 AI算力、有色稀土、能源。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 3 条，风险 11 条；主题映射集中在 AI算力、能源、有色稀土。",
     "themes": [
       {
         "name": "AI算力",
+        "score": 11,
+        "isFocusBoard": false
+      },
+      {
+        "name": "能源",
         "score": 9,
         "isFocusBoard": false
       },
@@ -100717,28 +100722,23 @@
         "isFocusBoard": false
       },
       {
-        "name": "能源",
-        "score": 7,
-        "isFocusBoard": false
-      },
-      {
         "name": "半导体",
         "score": 5,
         "isFocusBoard": false
       },
       {
-        "name": "金融",
-        "score": 3,
-        "isFocusBoard": false
-      },
-      {
         "name": "机器人",
-        "score": 2,
+        "score": 4,
         "isFocusBoard": false
       },
       {
         "name": "医药",
-        "score": 2,
+        "score": 4,
+        "isFocusBoard": false
+      },
+      {
+        "name": "金融",
+        "score": 3,
         "isFocusBoard": false
       }
     ],
@@ -100956,6 +100956,20 @@
         "noticeType": "其他"
       },
       {
+        "title": "美国利率未平仓合约显示：交易员押注美联储最快于2027年底降息",
+        "summary": "【美国利率未平仓合约显示：交易员押注美联储最快于2027年底降息】期权市场正在建立一笔巨额头寸，如果美联储最快在一年后（即2027年底）转向降息，该头寸将获得丰厚回报，尽管交易员们目前也在锁定对未来几个月加息的预期。这些大量交易集中在与担保隔夜融资利率（SOFR）挂钩的衍生品上，该利率紧密追踪央行的政策前景。",
+        "publishedAt": "2026-12-02 05:54:52",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612023944628591.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
         "title": "美国截至11月27日当周API汽油库存变动(万桶)",
         "summary": "美国截至11月27日当周API汽油库存变动(万桶)；公布 nan，预期 nan，前值 -4.7。",
         "publishedAt": "2026-12-02 05:30",
@@ -101013,20 +101027,6 @@
         "themes": [
           "有色稀土"
         ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月1日iShares白银持仓-每日更新(吨)",
-        "summary": "美国12月1日iShares白银持仓-每日更新(吨)；公布 nan，预期 nan，前值 15660.66。",
-        "publishedAt": "2026-12-02 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
         "tickers": [],
         "importance": 2,
         "noticeType": ""
@@ -101315,15 +101315,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-02 05:47:48",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 2 条，风险 11 条；主题映射集中在 AI算力、有色稀土、能源。",
+        "generatedAt": "2026-12-02 05:58:12",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 3 条，风险 11 条；主题映射集中在 AI算力、能源、有色稀土。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "暂无清晰主线，优先等待资金和前排共振确认。",
-              "新闻/公告映射主题：AI算力、有色稀土、能源；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：AI算力、能源、有色稀土；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -101354,7 +101354,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-02 05:47:28",
+        "generatedAt": "2026-12-02 05:57:47",
         "summary": "上午情绪分 86，涨停 65 家，跌停 16 家，炸板 38 家，连板 21 家，最高 5 板。",
         "sections": [
           {
@@ -101393,7 +101393,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-02 05:47:28",
+        "generatedAt": "2026-12-02 05:57:47",
         "summary": "市场温度 中，情绪周期偏高潮。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
