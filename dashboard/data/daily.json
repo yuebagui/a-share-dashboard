@@ -1,10 +1,12 @@
 {
   "meta": {
     "tradeDate": "2026-12-02",
-    "phase": "盘后复盘",
+    "phase": "盘前简报",
     "generatedAt": "2026-12-02 19:49:31",
     "source": "akshare: eastmoney/ths public data",
-    "errors": []
+    "errors": [],
+    "marketGeneratedAt": "2026-12-02 19:49:31",
+    "lastNewsAt": "2026-12-03 05:54:41"
   },
   "indices": [
     {
@@ -117169,47 +117171,218 @@
     ]
   },
   "newsBrief": {
-    "tradeDate": "2026-12-02",
-    "generatedAt": "2026-12-02 19:50:49",
+    "tradeDate": "2026-12-03",
+    "generatedAt": "2026-12-03 05:54:41",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [
       "macro-calendar: Failed to obtain Baidu cookies: Network request failed: Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
     ],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 18 条，风险 0 条；主题映射集中在 金融、有色稀土、AI算力。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 6 条；主题映射集中在 金融、AI算力、半导体。",
     "themes": [
       {
         "name": "金融",
-        "score": 25,
-        "isFocusBoard": false
-      },
-      {
-        "name": "有色稀土",
-        "score": 6,
+        "score": 12,
         "isFocusBoard": false
       },
       {
         "name": "AI算力",
-        "score": 4,
+        "score": 6,
         "isFocusBoard": false
       },
       {
-        "name": "新能源",
-        "score": 2,
-        "isFocusBoard": false
-      },
-      {
-        "name": "能源",
-        "score": 2,
-        "isFocusBoard": false
+        "name": "半导体",
+        "score": 5,
+        "isFocusBoard": true
       }
     ],
     "items": [
       {
-        "title": "智信精密:关于回购公司股份的进展公告",
-        "summary": "智信精密(301512)：智信精密:关于回购公司股份的进展公告",
-        "publishedAt": "2026-12-02",
+        "title": "有研硅:中信证券股份有限公司关于本次交易符合《关于加强证券公司在投资银行类业务中聘请第三方等廉洁从业风险防控的意见》相关规定的核查意见",
+        "summary": "有研硅(688432)：有研硅:中信证券股份有限公司关于本次交易符合《关于加强证券公司在投资银行类业务中聘请第三方等廉洁从业风险防控的意见》相关规定的核查意见",
+        "publishedAt": "2026-12-03",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301512/AN202612021832307849.html",
+        "url": "https://data.eastmoney.com/notices/detail/688432/AN202612021832310408.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "有研硅(688432)"
+        ],
+        "importance": 1,
+        "noticeType": "保荐/核查意见"
+      },
+      {
+        "title": "有研硅:有研硅董事会关于本次交易相关主体不存在《上市公司监管指引第7号——上市公司重大资产重组相关股票异常交易监管》第十二条及《监管指引第6号——重大资产重组》第三十条规定情形的说明",
+        "summary": "有研硅(688432)：有研硅:有研硅董事会关于本次交易相关主体不存在《上市公司监管指引第7号——上市公司重大资产重组相关股票异常交易监管》第十二条及《监管指引第6号——重大资产重组》第三十条规定情形的说明",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688432/AN202612021832310438.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "有研硅(688432)"
+        ],
+        "importance": 1,
+        "noticeType": "专项说明/独立意见"
+      },
+      {
+        "title": "有研硅:有研硅关于披露重组报告书暨一般风险提示性公告",
+        "summary": "有研硅(688432)：有研硅:有研硅关于披露重组报告书暨一般风险提示性公告",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688432/AN202612021832310413.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "有研硅(688432)"
+        ],
+        "importance": 1,
+        "noticeType": "其它风险提示公告"
+      },
+      {
+        "title": "有研硅:中信证券股份有限公司关于本次交易相关主体不存在上市公司监管指引第7号—上市公司重大资产重组相关股票异常交易监管第十二条及上海证券交易所上市公司自律监管指引第6号—重大资产重组第三十条的核查意见",
+        "summary": "有研硅(688432)：有研硅:中信证券股份有限公司关于本次交易相关主体不存在上市公司监管指引第7号—上市公司重大资产重组相关股票异常交易监管第十二条及上海证券交易所上市公司自律监管指引第6号—重大资产重组第三十条的核查意见",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688432/AN202612021832310401.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "有研硅(688432)"
+        ],
+        "importance": 1,
+        "noticeType": "保荐/核查意见"
+      },
+      {
+        "title": "美股收盘：道指日线七连涨 Anthropic再创收盘新高",
+        "summary": "【美股收盘：道指日线七连涨 Anthropic再创收盘新高】美股三大指数收盘涨跌不一，道指涨0.63%，标普500指数跌0.04%，纳指跌0.45%。其中，道指日线七连涨。Anthropic涨近1%，连涨五天，再创收盘新高。英伟达跌3%，结束三连涨。存储股集体下跌，西部数据、闪迪跌超4%，希捷科技跌超2%，SK海力士、美光科技跌超1%。",
+        "publishedAt": "2026-12-03 05:01:15",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612033945830598.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "半导体",
+          "AI算力"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "美国政府回应AI冲击加密技术：尚未构成广泛威胁 但后量子安全升级迫在眉睫",
+        "summary": "【美国政府回应AI冲击加密技术：尚未构成广泛威胁 但后量子安全升级迫在眉睫】人工智能(AI)技术在数学领域的突破，正引发网络安全行业对传统加密体系未来的担忧。不过，美国政府最新评估认为，近期AI技术进展尚未对加密信息构成迫在眉睫的广泛威胁，但同时敦促政府与企业加快升级数字基础设施和网络安全能力，以应对未来潜在风险。",
+        "publishedAt": "2026-12-03 04:47:46",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612033945829077.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "AI算力"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "华宇软件:2026年限制性股票激励计划激励对象名单",
+        "summary": "华宇软件(300271)：华宇软件:2026年限制性股票激励计划激励对象名单",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300271/AN202612021832310570.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "华宇软件(300271)"
+        ],
+        "importance": 1,
+        "noticeType": "股权激励对象名单"
+      },
+      {
+        "title": "华宇软件:北京华宇软件股份有限公司2026年限制性股票激励计划(草案)",
+        "summary": "华宇软件(300271)：华宇软件:北京华宇软件股份有限公司2026年限制性股票激励计划(草案)",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300271/AN202612021832310575.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "华宇软件(300271)"
+        ],
+        "importance": 1,
+        "noticeType": "股权激励计划"
+      },
+      {
+        "title": "华宇软件:北京华宇软件股份有限公司2026年限制性股票激励计划(草案)摘要",
+        "summary": "华宇软件(300271)：华宇软件:北京华宇软件股份有限公司2026年限制性股票激励计划(草案)摘要",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300271/AN202612021832310569.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "华宇软件(300271)"
+        ],
+        "importance": 1,
+        "noticeType": "股权激励计划摘要"
+      },
+      {
+        "title": "华宇软件:2026年限制性股票激励计划自查表",
+        "summary": "华宇软件(300271)：华宇软件:2026年限制性股票激励计划自查表",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300271/AN202612021832310573.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "华宇软件(300271)"
+        ],
+        "importance": 1,
+        "noticeType": "股权激励计划"
+      },
+      {
+        "title": "有研硅:有研硅董事会关于本次交易符合《上市公司重大资产重组管理办法》第十一条、第四十三条和第四十四条规定的说明",
+        "summary": "有研硅(688432)：有研硅:有研硅董事会关于本次交易符合《上市公司重大资产重组管理办法》第十一条、第四十三条和第四十四条规定的说明",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688432/AN202612021832310429.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "有研硅(688432)"
+        ],
+        "importance": 1,
+        "noticeType": "专项说明/独立意见"
+      },
+      {
+        "title": "有研硅:有研硅未来三年(2026-2028年)股东分红回报规划",
+        "summary": "有研硅(688432)：有研硅:有研硅未来三年(2026-2028年)股东分红回报规划",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688432/AN202612021832310414.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
@@ -117217,216 +117390,82 @@
           "金融"
         ],
         "tickers": [
-          "智信精密(301512)"
-        ],
-        "importance": 1,
-        "noticeType": "回购进展情况"
-      },
-      {
-        "title": "豪江智能:关于回购公司股份的进展公告",
-        "summary": "豪江智能(301320)：豪江智能:关于回购公司股份的进展公告",
-        "publishedAt": "2026-12-02",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301320/AN202612021832307788.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "豪江智能(301320)"
-        ],
-        "importance": 1,
-        "noticeType": "回购进展情况"
-      },
-      {
-        "title": "汉得信息:关于注销回购股份并减少注册资本暨通知债权人的公告",
-        "summary": "汉得信息(300170)：汉得信息:关于注销回购股份并减少注册资本暨通知债权人的公告",
-        "publishedAt": "2026-12-02",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300170/AN202612021832305838.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "汉得信息(300170)"
-        ],
-        "importance": 1,
-        "noticeType": "公司注册资本变更"
-      },
-      {
-        "title": "中电环保:300172中电环保投资者关系管理信息20261202",
-        "summary": "中电环保(300172)：中电环保:300172中电环保投资者关系管理信息20261202",
-        "publishedAt": "2026-12-02",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300172/AN202612021832299938.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "中电环保(300172)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "金洲管道:2026年12月1日投资者关系活动记录表",
-        "summary": "金洲管道(002443)：金洲管道:2026年12月1日投资者关系活动记录表",
-        "publishedAt": "2026-12-02",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002443/AN202612021832298535.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "金洲管道(002443)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "关于终止对润泽科技重大资产重组审核的决定",
-        "summary": "润泽科技(300442)：关于终止对润泽科技重大资产重组审核的决定",
-        "publishedAt": "2026-12-02",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300442/AN202612021832291658.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "润泽科技(300442)"
-        ],
-        "importance": 1,
-        "noticeType": "创业板并购重组审核终止审核通知"
-      },
-      {
-        "title": "康泰生物:2026年12月1日投资者关系活动记录表",
-        "summary": "康泰生物(300601)：康泰生物:2026年12月1日投资者关系活动记录表",
-        "publishedAt": "2026-12-02",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300601/AN202612021832308393.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "康泰生物(300601)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "丹娜生物:关于使用闲置自有资金购买理财产品的进展公告",
-        "summary": "丹娜生物(920009)：丹娜生物:关于使用闲置自有资金购买理财产品的进展公告",
-        "publishedAt": "2026-12-02",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920009/AN202612021832308405.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "丹娜生物(920009)"
-        ],
-        "importance": 1,
-        "noticeType": "投资理财"
-      },
-      {
-        "title": "乐心股份:关于与专业投资机构共同投资的公告",
-        "summary": "乐心股份(300562)：乐心股份:关于与专业投资机构共同投资的公告",
-        "publishedAt": "2026-12-02",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300562/AN202612021832308254.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "乐心股份(300562)"
-        ],
-        "importance": 1,
-        "noticeType": "投资设立公司"
-      },
-      {
-        "title": "中石科技:关于回购股份进展的公告",
-        "summary": "中石科技(300684)：中石科技:关于回购股份进展的公告",
-        "publishedAt": "2026-12-02",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300684/AN202612021832308059.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "中石科技(300684)"
-        ],
-        "importance": 1,
-        "noticeType": "回购进展情况"
-      },
-      {
-        "title": "中材科技:关于适用简化程序召开中材科技股份有限公司2024年面向专业投资者公开发行科技创新公司债券(第一期)(品种二)2026年第一次债券持有人会议的通知",
-        "summary": "中材科技(002080)：中材科技:关于适用简化程序召开中材科技股份有限公司2024年面向专业投资者公开发行科技创新公司债券(第一期)(品种二)2026年第一次债券持有人会议的通知",
-        "publishedAt": "2026-12-02",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002080/AN202612021832307624.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "中材科技(002080)"
+          "有研硅(688432)"
         ],
         "importance": 1,
         "noticeType": "其他"
       },
       {
-        "title": "中材科技:关于适用简化程序召开中材科技股份有限公司2025年面向专业投资者公开发行科技创新公司债券(第二期)(品种一)2026年第一次债券持有人会议的通知",
-        "summary": "中材科技(002080)：中材科技:关于适用简化程序召开中材科技股份有限公司2025年面向专业投资者公开发行科技创新公司债券(第二期)(品种一)2026年第一次债券持有人会议的通知",
-        "publishedAt": "2026-12-02",
+        "title": "有研硅:有研硅董事会关于本次交易是否构成重大资产重组、重组上市及关联交易的说明",
+        "summary": "有研硅(688432)：有研硅:有研硅董事会关于本次交易是否构成重大资产重组、重组上市及关联交易的说明",
+        "publishedAt": "2026-12-03",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002080/AN202612021832307516.html",
+        "url": "https://data.eastmoney.com/notices/detail/688432/AN202612021832310439.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "中材科技(002080)"
+          "有研硅(688432)"
         ],
         "importance": 1,
-        "noticeType": "其他"
+        "noticeType": "关联交易"
       },
       {
-        "title": "央企布局战略性新兴产业力度不断增强",
-        "summary": "【央企布局战略性新兴产业力度不断增强】记者从国务院国资委了解到，今年，中央企业在战略性新兴产业创新投入、推动科技成果转化等方面布局力度不断增强。数据统计，今年1至8月，中央企业战略性新兴产业投资达1.2万亿元；研发投入全年有望再超万亿元。",
-        "publishedAt": "2026-12-02 19:38:48",
+        "title": "有研硅:中信证券股份有限公司关于本次交易不构成重组上市的核查意见",
+        "summary": "有研硅(688432)：有研硅:中信证券股份有限公司关于本次交易不构成重组上市的核查意见",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688432/AN202612021832310424.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "有研硅(688432)"
+        ],
+        "importance": 1,
+        "noticeType": "保荐/核查意见"
+      },
+      {
+        "title": "德国拟斥资67亿欧元加强太空军事能力",
+        "summary": "【德国拟斥资67亿欧元加强太空军事能力】当地时间12月2日获悉，德国政府计划斥资67亿欧元研发和采购太空军事装备，填补德国联邦国防军在太空进攻能力方面的空白。相关采购方案计划于今年年底前提交德国联邦议院审批。",
+        "publishedAt": "2026-12-03 05:46:33",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612023945536221.html",
+        "url": "https://finance.eastmoney.com/a/202612033945839492.html",
         "category": "market",
         "credibility": "公开快讯",
-        "impact": "催化",
+        "impact": "中性",
         "themes": [],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "行云科技：截至2026年11月30日已耗资2.08亿元回购1%股份",
-        "summary": "【行云科技：截至2026年11月30日已耗资2.08亿元回购1%股份】行云科技(300209.SZ)公告称，截至2026年11月30日，公司通过集中竞价方式累计回购股份928.64万股，占总股本的1%，成交均价22.396元/股，累计成交总金额2.08亿元，已超过回购资金总额下限。本次回购尚未完成。",
-        "publishedAt": "2026-12-02 19:35:55",
+        "title": "据报道 特朗普考虑按通胀调整资本利得",
+        "summary": "据报道，特朗普考虑按通胀调整资本利得。",
+        "publishedAt": "2026-12-03 05:46:32",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612023945537238.html",
+        "url": "https://finance.eastmoney.com/a/202612033945839383.html",
         "category": "market",
         "credibility": "公开快讯",
-        "impact": "催化",
+        "impact": "中性",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "据报道 日本计划将公司债市场规模扩大一倍至300万亿日元 以补充银行贷款",
+        "summary": "据报道，日本计划将公司债市场规模扩大一倍至300万亿日元，以补充银行贷款。",
+        "publishedAt": "2026-12-03 05:32:24",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612033945837567.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "中性",
         "themes": [
           "金融"
         ],
@@ -117435,63 +117474,15 @@
         "noticeType": ""
       },
       {
-        "title": "薛其坤、陈卓昱领衔！铜基超导再获新突破",
-        "summary": "【薛其坤、陈卓昱领衔！铜基超导再获新突破】2日，记者从南方科技大学获悉，由薛其坤院士、南方科技大学副教授陈卓昱共同领衔的联合研究团队，在结构最简洁的无限层铜基氧化物材料中实现了电子掺杂与空穴掺杂的超导电性，绘制出双向掺杂的超导相图，并直接观测到铜氧面的关键电子结构。相关研究成果于1日发表在国际期刊《自然》上。",
-        "publishedAt": "2026-12-02 19:33:56",
+        "title": "英国警方逮捕两名涉嫌协助伊朗情报机构的人员",
+        "summary": "【英国警方逮捕两名涉嫌协助伊朗情报机构的人员】英国警方12月2日表示，已逮捕两名涉嫌协助伊朗对外情报机构的人员。英国反恐警务部门表示，一名45岁男子和一名28岁女子于12月1日依据《国家安全法》被捕，目前仍被警方拘留。",
+        "publishedAt": "2026-12-03 05:29:56",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612023945532054.html",
+        "url": "https://finance.eastmoney.com/a/202612033945837482.html",
         "category": "market",
         "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "覆铜板指数盘中大涨超6% 多家产业链上市公司回应",
-        "summary": "【覆铜板指数盘中大涨超6% 多家产业链上市公司回应】对于电子布涨价，覆铜板头部上市公司告诉记者，覆铜板有三大主材，分别是铜箔、电子布和电子树脂。今年以来，电子树脂的涨幅最小，电子布、铜箔目前的价格都处于高位。三大主材中，电子布供应最为紧张。覆铜板产品会根据电子布等原材料价格适时进行涨价。原材料涨价对于覆铜板企业来说有利有弊。一方面，涨价直接会对成本造成影响…",
-        "publishedAt": "2026-12-02 19:31:18",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612023945544943.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "股价“三连板” 黑芝麻回应市场关切：第四季度是传统旺季 根据渠道适配不同产品",
-        "summary": "【股价“三连板” 黑芝麻回应市场关切：第四季度是传统旺季 根据渠道适配不同产品】据中证金牛座，12月2日，黑芝麻股价再度涨停，实现“三连板”。对于股价连续涨停，黑芝麻方面回应记者，公司生产经营一切正常。按照公司业务情况，第四季度是传统销售旺季，公司按照订单进行正常生产。具体情况以公司公告为准。",
-        "publishedAt": "2026-12-02 19:31:12",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612023945531267.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
+        "impact": "中性",
         "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "宁德时代称12月2日回购329.8万股A股股份 耗资约7亿元",
-        "summary": "宁德时代称12月2日回购329.8万股A股股份，耗资约7亿元。",
-        "publishedAt": "2026-12-02 19:24:08",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612023945530241.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
@@ -117704,7 +117695,7 @@
     }
   ],
   "reports": {
-    "active": "post-market",
+    "active": "pre-market",
     "marketLevel": "强",
     "emotionCycle": "高潮",
     "positionRule": {
@@ -117717,15 +117708,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-02 19:50:49",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 18 条，风险 0 条；主题映射集中在 金融、有色稀土、AI算力。",
+        "generatedAt": "2026-12-03 05:54:41",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 6 条；主题映射集中在 金融、AI算力、半导体。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为强，总仓位按75%-100%控制。",
               "主线候选：信创、东数西算(算力)、智慧城市；首看 信创 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、有色稀土、AI算力；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、AI算力、半导体；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -117821,7 +117812,7 @@
               "今日炸板 29 只，追高前先看前排封单和回封质量。",
               "概念资金最活跃为 国企改革，若明日资金转负，相关后排股要防冲高回落。",
               "板块资金是短线情绪线索，不替代公告、财报和订单验证。",
-              "新闻风险暂未集中，但公告、监管和外围扰动仍需盘前复核。",
+              "新闻/公告风险：有研硅:中信证券股份有限公司关于本次交易符合《关于加强证券公司在投资银行类业务中聘请第三方等廉洁从业风险防控的意见》相关规定的核查意见；有研硅:有研硅董事会关于本次交易相关主体不存在《上市公司监管指引第7号——上市公司重大资产重组相关股票异常交易监管》第十二条及《监管指引第6号——重大资产重组》第三十条规定情形的说明。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
