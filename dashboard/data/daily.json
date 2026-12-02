@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-02",
     "phase": "盘后复盘",
-    "generatedAt": "2026-12-02 19:41:53",
+    "generatedAt": "2026-12-02 19:49:31",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -117170,9 +117170,11 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-02",
-    "generatedAt": "2026-12-02 19:43:11",
+    "generatedAt": "2026-12-02 19:50:49",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
-    "errors": [],
+    "errors": [
+      "macro-calendar: Failed to obtain Baidu cookies: Network request failed: Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+    ],
     "summary": "已抓取 18 条新闻/公告/日历事件，催化 18 条，风险 0 条；主题映射集中在 金融、有色稀土、AI算力。",
     "themes": [
       {
@@ -117182,21 +117184,21 @@
       },
       {
         "name": "有色稀土",
-        "score": 12,
+        "score": 6,
         "isFocusBoard": false
       },
       {
         "name": "AI算力",
-        "score": 7,
-        "isFocusBoard": false
-      },
-      {
-        "name": "能源",
-        "score": 5,
+        "score": 4,
         "isFocusBoard": false
       },
       {
         "name": "新能源",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "能源",
         "score": 2,
         "isFocusBoard": false
       }
@@ -117305,6 +117307,38 @@
         "noticeType": "创业板并购重组审核终止审核通知"
       },
       {
+        "title": "康泰生物:2026年12月1日投资者关系活动记录表",
+        "summary": "康泰生物(300601)：康泰生物:2026年12月1日投资者关系活动记录表",
+        "publishedAt": "2026-12-02",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300601/AN202612021832308393.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "康泰生物(300601)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "丹娜生物:关于使用闲置自有资金购买理财产品的进展公告",
+        "summary": "丹娜生物(920009)：丹娜生物:关于使用闲置自有资金购买理财产品的进展公告",
+        "publishedAt": "2026-12-02",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920009/AN202612021832308405.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "丹娜生物(920009)"
+        ],
+        "importance": 1,
+        "noticeType": "投资理财"
+      },
+      {
         "title": "乐心股份:关于与专业投资机构共同投资的公告",
         "summary": "乐心股份(300562)：乐心股份:关于与专业投资机构共同投资的公告",
         "publishedAt": "2026-12-02",
@@ -117371,38 +117405,6 @@
         "noticeType": "其他"
       },
       {
-        "title": "龙磁科技:300835龙磁科技投资者关系管理信息20261202",
-        "summary": "龙磁科技(300835)：龙磁科技:300835龙磁科技投资者关系管理信息20261202",
-        "publishedAt": "2026-12-02",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300835/AN202612021832307194.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "龙磁科技(300835)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "漫步者:002351漫步者投资者关系管理信息20261202",
-        "summary": "漫步者(002351)：漫步者:002351漫步者投资者关系管理信息20261202",
-        "publishedAt": "2026-12-02",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002351/AN202612021832307191.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "漫步者(002351)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
         "title": "央企布局战略性新兴产业力度不断增强",
         "summary": "【央企布局战略性新兴产业力度不断增强】记者从国务院国资委了解到，今年，中央企业在战略性新兴产业创新投入、推动科技成果转化等方面布局力度不断增强。数据统计，今年1至8月，中央企业战略性新兴产业投资达1.2万亿元；研发投入全年有望再超万亿元。",
         "publishedAt": "2026-12-02 19:38:48",
@@ -117449,6 +117451,22 @@
         "noticeType": ""
       },
       {
+        "title": "覆铜板指数盘中大涨超6% 多家产业链上市公司回应",
+        "summary": "【覆铜板指数盘中大涨超6% 多家产业链上市公司回应】对于电子布涨价，覆铜板头部上市公司告诉记者，覆铜板有三大主材，分别是铜箔、电子布和电子树脂。今年以来，电子树脂的涨幅最小，电子布、铜箔目前的价格都处于高位。三大主材中，电子布供应最为紧张。覆铜板产品会根据电子布等原材料价格适时进行涨价。原材料涨价对于覆铜板企业来说有利有弊。一方面，涨价直接会对成本造成影响…",
+        "publishedAt": "2026-12-02 19:31:18",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612023945544943.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
         "title": "股价“三连板” 黑芝麻回应市场关切：第四季度是传统旺季 根据渠道适配不同产品",
         "summary": "【股价“三连板” 黑芝麻回应市场关切：第四季度是传统旺季 根据渠道适配不同产品】据中证金牛座，12月2日，黑芝麻股价再度涨停，实现“三连板”。对于股价连续涨停，黑芝麻方面回应记者，公司生产经营一切正常。按照公司业务情况，第四季度是传统销售旺季，公司按照订单进行正常生产。具体情况以公司公告为准。",
         "publishedAt": "2026-12-02 19:31:12",
@@ -117468,22 +117486,6 @@
         "publishedAt": "2026-12-02 19:24:08",
         "source": "东方财富7x24",
         "url": "https://finance.eastmoney.com/a/202612023945530241.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "东阳光：控股股东提议公司6亿元—12亿元回购股份",
-        "summary": "【东阳光：控股股东提议公司6亿元—12亿元回购股份】东阳光(600673)12月2日公告，控股股东深圳市东阳光实业发展有限公司提议公司6亿元—12亿元回购股份，用于注销并减少注册资本。",
-        "publishedAt": "2026-12-02 19:11:00",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612023945503118.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
@@ -117715,7 +117717,7 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-02 19:43:11",
+        "generatedAt": "2026-12-02 19:50:49",
         "summary": "已抓取 18 条新闻/公告/日历事件，催化 18 条，风险 0 条；主题映射集中在 金融、有色稀土、AI算力。",
         "sections": [
           {
@@ -117754,7 +117756,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-02 19:41:53",
+        "generatedAt": "2026-12-02 19:49:31",
         "summary": "上午情绪分 100，涨停 85 家，跌停 0 家，炸板 29 家，连板 12 家，最高 6 板。",
         "sections": [
           {
@@ -117793,7 +117795,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-02 19:41:53",
+        "generatedAt": "2026-12-02 19:49:31",
         "summary": "市场温度 强，情绪周期偏高潮。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
