@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-03",
     "phase": "盘后复盘",
-    "generatedAt": "2026-12-03 17:15:41",
+    "generatedAt": "2026-12-03 17:27:53",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -131837,24 +131837,34 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-03",
-    "generatedAt": "2026-12-03 17:16:55",
+    "generatedAt": "2026-12-03 17:28:45",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 12 条，风险 4 条；主题映射集中在 金融、有色稀土、能源。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 13 条，风险 1 条；主题映射集中在 金融、有色稀土、能源。",
     "themes": [
       {
         "name": "金融",
-        "score": 22,
+        "score": 31,
         "isFocusBoard": false
       },
       {
         "name": "有色稀土",
-        "score": 11,
+        "score": 13,
         "isFocusBoard": false
       },
       {
         "name": "能源",
-        "score": 7,
+        "score": 5,
+        "isFocusBoard": false
+      },
+      {
+        "name": "新能源",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "汽车链",
+        "score": 2,
         "isFocusBoard": false
       },
       {
@@ -131869,40 +131879,6 @@
       }
     ],
     "items": [
-      {
-        "title": "瑞星股份:股东减持股份结果公告",
-        "summary": "瑞星股份(920717)：瑞星股份:股东减持股份结果公告",
-        "publishedAt": "2026-12-03",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920717/AN202612031832339480.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "瑞星股份(920717)"
-        ],
-        "importance": 1,
-        "noticeType": "股东/实际控制人股份减持"
-      },
-      {
-        "title": "天山股份:中信证券股份有限公司关于天山材料股份有限公司股票将被实施其他风险警示暨停复牌的临时受托管理事务报告",
-        "summary": "天山股份(000877)：天山股份:中信证券股份有限公司关于天山材料股份有限公司股票将被实施其他风险警示暨停复牌的临时受托管理事务报告",
-        "publishedAt": "2026-12-03",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000877/AN202612031832339356.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "天山股份(000877)"
-        ],
-        "importance": 1,
-        "noticeType": "复牌公告"
-      },
       {
         "title": "中证协召开风险管理专业委员会主任委员会议及全体会议",
         "summary": "【中证协召开风险管理专业委员会主任委员会议及全体会议】中国证券业协会风险管理专业委员会主任委员会议及全体会议2026年11月26日在北京召开。会议总结了委员会2026年度工作成果，并围绕2027年重点工作思路开展交流讨论。",
@@ -131920,18 +131896,126 @@
         "noticeType": ""
       },
       {
-        "title": "赛富时股价盘前下跌10.6%",
-        "summary": "【赛富时股价盘前下跌10.6%】赛富时股价盘前下跌10.6%。据财联社，此前其第四季度营收预测不及预期。",
-        "publishedAt": "2026-12-03 17:02:10",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612033946579067.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [],
+        "title": "泰恩康:关于收到公司控股股东、实际控制人、董事长提议回购公司股份的提示性公告",
+        "summary": "泰恩康(301263)：泰恩康:关于收到公司控股股东、实际控制人、董事长提议回购公司股份的提示性公告",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301263/AN202612031832340303.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "泰恩康(301263)"
+        ],
         "importance": 1,
-        "noticeType": ""
+        "noticeType": "回购预案"
+      },
+      {
+        "title": "泰恩康:关于董事、董事会秘书、副总经理计划增持公司股份的公告",
+        "summary": "泰恩康(301263)：泰恩康:关于董事、董事会秘书、副总经理计划增持公司股份的公告",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301263/AN202612031832340297.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "泰恩康(301263)"
+        ],
+        "importance": 1,
+        "noticeType": "股东/实际控制人股份增持"
+      },
+      {
+        "title": "鲁北化工:2026年第三季度业绩说明会投资者关系活动记录表",
+        "summary": "鲁北化工(600727)：鲁北化工:2026年第三季度业绩说明会投资者关系活动记录表",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600727/AN202612031832340276.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "鲁北化工(600727)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "本立科技:关于新增回购专用证券账户的公告",
+        "summary": "本立科技(301065)：本立科技:关于新增回购专用证券账户的公告",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301065/AN202612031832340252.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "本立科技(301065)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
+      },
+      {
+        "title": "本立科技:浙江本立科技股份有限公司回购股份报告书",
+        "summary": "本立科技(301065)：本立科技:浙江本立科技股份有限公司回购股份报告书",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301065/AN202612031832340261.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "本立科技(301065)"
+        ],
+        "importance": 1,
+        "noticeType": "回购报告书"
+      },
+      {
+        "title": "晶雪节能:关于回购公司股份的进展公告",
+        "summary": "晶雪节能(301010)：晶雪节能:关于回购公司股份的进展公告",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301010/AN202612031832340251.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "晶雪节能(301010)"
+        ],
+        "importance": 1,
+        "noticeType": "回购进展情况"
+      },
+      {
+        "title": "佳合科技:关于控股子公司分红的公告",
+        "summary": "佳合科技(920392)：佳合科技:关于控股子公司分红的公告",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920392/AN202612031832340180.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "佳合科技(920392)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
       },
       {
         "title": "周大生:2026年12月3日投资者关系活动记录表",
@@ -132023,113 +132107,15 @@
         "noticeType": "借贷"
       },
       {
-        "title": "三一重工:三一重工股份有限公司投资者关系活动记录表",
-        "summary": "三一重工(600031)：三一重工:三一重工股份有限公司投资者关系活动记录表",
-        "publishedAt": "2026-12-03",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600031/AN202612031832339375.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "三一重工(600031)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "翠微股份:2026年第三季度业绩说明会投资者关系活动记录表",
-        "summary": "翠微股份(603123)：翠微股份:2026年第三季度业绩说明会投资者关系活动记录表",
-        "publishedAt": "2026-12-03",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603123/AN202612031832339177.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "翠微股份(603123)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "大元泵业:浙江大元泵业股份有限公司2026年投资者关系活动记录表(2026-008)",
-        "summary": "大元泵业(603757)：大元泵业:浙江大元泵业股份有限公司2026年投资者关系活动记录表(2026-008)",
-        "publishedAt": "2026-12-03",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603757/AN202612031832339176.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "大元泵业(603757)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "仙乐健康:关于在泰国投资建设生产基地二期工程进展的公告",
-        "summary": "仙乐健康(300791)：仙乐健康:关于在泰国投资建设生产基地二期工程进展的公告",
-        "publishedAt": "2026-12-03",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300791/AN202612031832339011.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "仙乐健康(300791)"
-        ],
-        "importance": 1,
-        "noticeType": "对外项目投资"
-      },
-      {
-        "title": "依顿电子:2026年12月1日投资者关系活动记录表",
-        "summary": "依顿电子(603328)：依顿电子:2026年12月1日投资者关系活动记录表",
-        "publishedAt": "2026-12-03",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603328/AN202612031832338681.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "依顿电子(603328)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "央行：12月4日将开展8000亿元买断式逆回购操作",
-        "summary": "【央行：12月4日将开展8000亿元买断式逆回购操作】2026年12月4日，中国人民银行将以固定数量、利率招标、多重价位中标方式开展8000亿元买断式逆回购操作，期限为3个月（91天），到期日为2027年3月5日（遇节假日顺延）。",
-        "publishedAt": "2026-12-03 17:01:51",
+        "title": "今创集团：拟2.19亿元收购常赛电气42.5%股权",
+        "summary": "【今创集团：拟2.19亿元收购常赛电气42.5%股权】今创集团(603680.SH)公告称，公司拟以现金2.19亿元收购关联方今创投资持有的常赛电气42.5%股权。本次交易构成关联交易，不构成重大资产重组。交易完成后，公司将成为常赛电气并列第一大股东，不纳入合并报表范围。",
+        "publishedAt": "2026-12-03 17:11:00",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612033946577822.html",
+        "url": "https://finance.eastmoney.com/a/202612033946591670.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "学大教育：拟回购5000万至1亿元股份并变更部分回购用途",
-        "summary": "【学大教育：拟回购5000万至1亿元股份并变更部分回购用途】学大教育(000526.SZ)公告称，公司董事会审议通过回购方案，拟使用自有资金或自筹资金以集中竞价方式回购股份，回购金额不低于5000万元且不超过1亿元，回购价格不超过43.50元/股，期限为3个月内。同时，公司拟将已回购股份中的23万股用途由“员工持股计划或股权激励”变更为“注销并减少注册资本…",
-        "publishedAt": "2026-12-03 17:01:43",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612033946579145.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
+        "themes": [],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
@@ -132162,6 +132148,36 @@
         "themes": [
           "有色稀土"
         ],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月2日SPDR黄金持仓-每日更新(吨)",
+        "summary": "美国12月2日SPDR黄金持仓-每日更新(吨)；公布 1029.87，预期 nan，前值 1031.58。",
+        "publishedAt": "2026-12-03 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月2日iShares白银持仓-每日更新(吨)",
+        "summary": "美国12月2日iShares白银持仓-每日更新(吨)；公布 15642.51，预期 nan，前值 15704.16。",
+        "publishedAt": "2026-12-03 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
         "tickers": [],
         "importance": 2,
         "noticeType": ""
@@ -132373,8 +132389,8 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-03 17:16:55",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 12 条，风险 4 条；主题映射集中在 金融、有色稀土、能源。",
+        "generatedAt": "2026-12-03 17:28:45",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 13 条，风险 1 条；主题映射集中在 金融、有色稀土、能源。",
         "sections": [
           {
             "title": "今日先看",
@@ -132412,7 +132428,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-03 17:15:41",
+        "generatedAt": "2026-12-03 17:27:53",
         "summary": "上午情绪分 93，涨停 88 家，跌停 15 家，炸板 27 家，连板 14 家，最高 6 板。",
         "sections": [
           {
@@ -132451,7 +132467,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-03 17:15:41",
+        "generatedAt": "2026-12-03 17:27:53",
         "summary": "市场温度 中，情绪周期偏高潮。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
@@ -132477,7 +132493,7 @@
               "今日炸板 27 只，追高前先看前排封单和回封质量。",
               "今日跌停 15 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 芯片概念，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：瑞星股份:股东减持股份结果公告；天山股份:中信证券股份有限公司关于天山材料股份有限公司股票将被实施其他风险警示暨停复牌的临时受托管理事务报告。",
+              "新闻/公告风险：中证协召开风险管理专业委员会主任委员会议及全体会议。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
