@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-03",
     "phase": "盘后复盘",
-    "generatedAt": "2026-12-03 18:02:07",
+    "generatedAt": "2026-12-03 23:45:19",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -131837,165 +131837,84 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-03",
-    "generatedAt": "2026-12-03 18:03:15",
+    "generatedAt": "2026-12-03 23:47:35",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 6 条；主题映射集中在 金融、有色稀土、AI算力。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 14 条，风险 2 条；主题映射集中在 金融、有色稀土、能源。",
     "themes": [
       {
         "name": "金融",
-        "score": 16,
+        "score": 9,
         "isFocusBoard": false
       },
       {
         "name": "有色稀土",
-        "score": 15,
-        "isFocusBoard": false
-      },
-      {
-        "name": "AI算力",
-        "score": 6,
-        "isFocusBoard": false
-      },
-      {
-        "name": "医药",
-        "score": 4,
-        "isFocusBoard": false
-      },
-      {
-        "name": "新能源",
-        "score": 2,
+        "score": 9,
         "isFocusBoard": false
       },
       {
         "name": "能源",
+        "score": 7,
+        "isFocusBoard": false
+      },
+      {
+        "name": "半导体",
+        "score": 4,
+        "isFocusBoard": false
+      },
+      {
+        "name": "AI算力",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "汽车链",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "低空经济",
         "score": 2,
         "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "亿纬锂能:关于美国专利诉讼相关事项声明的公告",
-        "summary": "亿纬锂能(300014)：亿纬锂能:关于美国专利诉讼相关事项声明的公告",
+        "title": "关于上海剑桥科技股份有限公司购买股权资产相关事项的问询函",
+        "summary": "剑桥科技(603083)：关于上海剑桥科技股份有限公司购买股权资产相关事项的问询函",
         "publishedAt": "2026-12-03",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300014/AN202612031832343333.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [
-          "亿纬锂能(300014)"
-        ],
-        "importance": 1,
-        "noticeType": "诉讼仲裁"
-      },
-      {
-        "title": "生物谷:关于持股5%以上股东部分股份被司法拍卖的进展公告",
-        "summary": "生物谷(920266)：生物谷:关于持股5%以上股东部分股份被司法拍卖的进展公告",
-        "publishedAt": "2026-12-03",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920266/AN202612031832343248.html",
+        "url": "https://data.eastmoney.com/notices/detail/603083/AN202612031832349558.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "生物谷(920266)"
+          "剑桥科技(603083)"
         ],
         "importance": 1,
-        "noticeType": "诉讼仲裁"
+        "noticeType": "问询函"
       },
       {
-        "title": "昆仑万维:关于控股股东股票质押式回购交易购回的公告",
-        "summary": "昆仑万维(300418)：昆仑万维:关于控股股东股票质押式回购交易购回的公告",
-        "publishedAt": "2026-12-03",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300418/AN202612031832343114.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "昆仑万维(300418)"
-        ],
-        "importance": 1,
-        "noticeType": "股份质押、冻结"
-      },
-      {
-        "title": "信邦智能:关于持股5%以上股东股份质押的公告",
-        "summary": "信邦智能(301112)：信邦智能:关于持股5%以上股东股份质押的公告",
-        "publishedAt": "2026-12-03",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301112/AN202612031832342822.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "信邦智能(301112)"
-        ],
-        "importance": 1,
-        "noticeType": "股份质押、冻结"
-      },
-      {
-        "title": "比特币因对人工智能加密安全的担忧下跌逾12%",
-        "summary": "【比特币因对人工智能加密安全的担忧下跌逾12%】比特币因对人工智能加密安全的担忧下跌逾12%，一度逼近5.2万美元。",
-        "publishedAt": "2026-12-03 17:55:43",
+        "title": "国内部分商品期货夜盘收盘 主力合约多数下跌",
+        "summary": "【国内部分商品期货夜盘收盘 主力合约多数下跌】截至23:00，国内部分商品期货夜盘收盘，主力合约多数下跌。跌幅方面，燃油跌超2%，棕榈油、纯苯、低硫燃油、沥青、纸浆等跌超1%；涨幅方面，焦炭涨超2%，铁矿石、LPG、豆一、甲醇、热卷等小幅上涨。",
+        "publishedAt": "2026-12-03 23:00:34",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612033946625293.html",
+        "url": "https://finance.eastmoney.com/a/202612033946909380.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
-        "themes": [
-          "AI算力"
-        ],
+        "themes": [],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "黄仁勋：放慢AI发展更危险",
-        "summary": "【黄仁勋：放慢AI发展更危险】当地时间12月2日，英伟达首席执行官黄仁勋意外现身公司正在华盛顿特区举办的GTC大会（GPU技术大会）活动现场，这是他经历辞职、复职风波后首次公开亮相公司大型活动，并就AI产业发展趋势发声。黄仁勋在简短的临时发言中清晰传递了他的核心主张：AI安全与能力并非此消彼长，放慢AI发展反而风险更高。他说要加快技术开发，同时重视安全以及…",
-        "publishedAt": "2026-12-03 17:43:39",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612033946616441.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [
-          "AI算力"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "300328宜安科技投资者关系管理信息20261203",
-        "summary": "宜安科技(300328)：300328宜安科技投资者关系管理信息20261203",
+        "title": "银禧科技:关于取得金融机构股票回购专项贷款承诺函暨回购股份进展的公告",
+        "summary": "银禧科技(300221)：银禧科技:关于取得金融机构股票回购专项贷款承诺函暨回购股份进展的公告",
         "publishedAt": "2026-12-03",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300328/AN202612031832342970.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "宜安科技(300328)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "凯格精机:关于回购公司股份的进展公告",
-        "summary": "凯格精机(301338)：凯格精机:关于回购公司股份的进展公告",
-        "publishedAt": "2026-12-03",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301338/AN202612031832343141.html",
+        "url": "https://data.eastmoney.com/notices/detail/300221/AN202612031832343143.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
@@ -132003,123 +131922,215 @@
           "金融"
         ],
         "tickers": [
-          "凯格精机(301338)"
+          "银禧科技(300221)"
+        ],
+        "importance": 1,
+        "noticeType": "借贷"
+      },
+      {
+        "title": "先进数通:关于回购公司股份的进展公告",
+        "summary": "先进数通(300541)：先进数通:关于回购公司股份的进展公告",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300541/AN202612031832339529.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "先进数通(300541)"
         ],
         "importance": 1,
         "noticeType": "回购进展情况"
       },
       {
-        "title": "上海环境:上海环境集团股份有限公司投资者关系活动记录表(2026-01)",
-        "summary": "上海环境(601200)：上海环境:上海环境集团股份有限公司投资者关系活动记录表(2026-01)",
+        "title": "深交所并购重组审核委员会2026年第24次审议会议结果公告",
+        "summary": "春晖智控(300943)：深交所并购重组审核委员会2026年第24次审议会议结果公告",
         "publishedAt": "2026-12-03",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/601200/AN202612031832343015.html",
+        "url": "https://data.eastmoney.com/notices/detail/300943/AN202612031832350551.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "上海环境(601200)"
+          "春晖智控(300943)"
+        ],
+        "importance": 1,
+        "noticeType": "创业板并购重组委会议结果公告"
+      },
+      {
+        "title": "4-2本次重大资产重组涉及的拟购买资产的评估报告及评估说明，或者估值报告(申报稿)(安徽蓝盾光电子股份有限公司)",
+        "summary": "蓝盾光电(300862)：4-2本次重大资产重组涉及的拟购买资产的评估报告及评估说明，或者估值报告(申报稿)(安徽蓝盾光电子股份有限公司)",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300862/AN202612031832350485.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "蓝盾光电(300862)"
+        ],
+        "importance": 1,
+        "noticeType": "创业板重大资产重组资产评估报告申报稿"
+      },
+      {
+        "title": "3-2法律意见书(申报稿)(安徽蓝盾光电子股份有限公司)",
+        "summary": "蓝盾光电(300862)：3-2法律意见书(申报稿)(安徽蓝盾光电子股份有限公司)",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300862/AN202612031832350491.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "蓝盾光电(300862)"
+        ],
+        "importance": 1,
+        "noticeType": "创业板重大资产重组法律意见书申报稿"
+      },
+      {
+        "title": "2-1重大资产重组报告书(申报稿)(安徽蓝盾光电子股份有限公司)",
+        "summary": "蓝盾光电(300862)：2-1重大资产重组报告书(申报稿)(安徽蓝盾光电子股份有限公司)",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300862/AN202612031832350488.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "蓝盾光电(300862)"
+        ],
+        "importance": 1,
+        "noticeType": "创业板重大资产重组报告书申报稿"
+      },
+      {
+        "title": "4-1本次重大资产重组涉及的拟购买资产最近两年及一期的财务报告和审计报告(确实无法提供的，应当说明原因及相关资产的财务状况和经营成果)(申报稿)(安徽蓝盾光电子股份有限公司)",
+        "summary": "蓝盾光电(300862)：4-1本次重大资产重组涉及的拟购买资产最近两年及一期的财务报告和审计报告(确实无法提供的，应当说明原因及相关资产的财务状况和经营成果)(申报稿)(安徽蓝盾光电子股份有限公司)",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300862/AN202612031832350493.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "蓝盾光电(300862)"
+        ],
+        "importance": 1,
+        "noticeType": "创业板重大资产重组审计报告申报稿"
+      },
+      {
+        "title": "3-1独立财务顾问报告(申报稿)(安徽蓝盾光电子股份有限公司)",
+        "summary": "蓝盾光电(300862)：3-1独立财务顾问报告(申报稿)(安徽蓝盾光电子股份有限公司)",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300862/AN202612031832350492.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "蓝盾光电(300862)"
+        ],
+        "importance": 1,
+        "noticeType": "创业板重大资产重组独立财务顾问报告申报稿"
+      },
+      {
+        "title": "博盈特焊:2026年12月3日投资者关系活动记录表",
+        "summary": "博盈特焊(301468)：博盈特焊:2026年12月3日投资者关系活动记录表",
+        "publishedAt": "2026-12-03",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301468/AN202612031832349682.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "博盈特焊(301468)"
         ],
         "importance": 1,
         "noticeType": "调研活动"
       },
       {
-        "title": "长沙银行:长沙银行股份有限公司投资者关系活动记录表(2026年11月)",
-        "summary": "长沙银行(601577)：长沙银行:长沙银行股份有限公司投资者关系活动记录表(2026年11月)",
+        "title": "建投能源:河北建投能源投资股份有限公司2026年面向专业投资者公开发行科技创新公司债券(第二期)票面利率公告",
+        "summary": "建投能源(000600)：建投能源:河北建投能源投资股份有限公司2026年面向专业投资者公开发行科技创新公司债券(第二期)票面利率公告",
         "publishedAt": "2026-12-03",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/601577/AN202612031832342896.html",
+        "url": "https://data.eastmoney.com/notices/detail/000600/AN202612031832349568.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [
-          "金融"
+          "能源"
         ],
         "tickers": [
-          "长沙银行(601577)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "菜百股份:2026年12月3日北京菜市口百货股份有限公司投资者关系活动记录表",
-        "summary": "菜百股份(605599)：菜百股份:2026年12月3日北京菜市口百货股份有限公司投资者关系活动记录表",
-        "publishedAt": "2026-12-03",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/605599/AN202612031832342201.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "菜百股份(605599)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "江丰电子:关于中证中小投资者服务中心有限责任公司公开征集表决权的公告",
-        "summary": "江丰电子(300666)：江丰电子:关于中证中小投资者服务中心有限责任公司公开征集表决权的公告",
-        "publishedAt": "2026-12-03",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300666/AN202612031832342954.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "江丰电子(300666)"
+          "建投能源(000600)"
         ],
         "importance": 1,
         "noticeType": "其他"
       },
       {
-        "title": "山西证券:2024年面向专业投资者公开发行公司债券(第四期)2026年付息公告",
-        "summary": "山西证券(002500)：山西证券:2024年面向专业投资者公开发行公司债券(第四期)2026年付息公告",
+        "title": "山东路桥:山东高速路桥集团股份有限公司2026年面向专业投资者公开发行可续期公司债券(第二期)票面利率公告",
+        "summary": "山东路桥(000498)：山东路桥:山东高速路桥集团股份有限公司2026年面向专业投资者公开发行可续期公司债券(第二期)票面利率公告",
         "publishedAt": "2026-12-03",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002500/AN202612031832342661.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "山西证券(002500)"
-        ],
-        "importance": 1,
-        "noticeType": "其他"
-      },
-      {
-        "title": "健信超导:投资者关系活动记录表(2026年11月)",
-        "summary": "健信超导(688805)：健信超导:投资者关系活动记录表(2026年11月)",
-        "publishedAt": "2026-12-03",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688805/AN202612031832342555.html",
+        "url": "https://data.eastmoney.com/notices/detail/000498/AN202612031832349101.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "健信超导(688805)"
+          "山东路桥(000498)"
         ],
         "importance": 1,
-        "noticeType": "调研活动"
+        "noticeType": "其他"
       },
       {
-        "title": "宏英智能：拟5000万元-6000万元回购公司股份 回购价不超54.39元/股",
-        "summary": "【宏英智能：拟5000万元-6000万元回购公司股份 回购价不超54.39元/股】宏英智能12月3日公告，拟以集中竞价交易方式回购公司股份，回购总金额不低于5000万元且不超过6000万元。回购价格不超过54.39元/股。回购股份将用于实施股权激励或员工持股计划。回购期限为自董事会审议通过回购股份方案之日起12个月内。",
-        "publishedAt": "2026-12-03 17:46:24",
+        "title": "美国税务服务公司H&R Block宣布推出规模达150亿美元的新股票回购计划",
+        "summary": "美国税务服务公司H&R Block宣布推出规模达150亿美元的新股票回购计划，并将2027财年调整后摊薄每股收益指引上调至6.08至6.28美元，市场预期为6.12美元。",
+        "publishedAt": "2026-12-03 23:17:14",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612033946616942.html",
+        "url": "https://finance.eastmoney.com/a/202612033946922429.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
           "金融"
         ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "美国11月服务业增速创九个月最快新订单增长加速",
+        "summary": "【美国11月服务业增速创九个月最快新订单增长加速】受新订单和商业活动回升推动，美国11月服务业以九个月来最快速度扩张。供应管理学会(ISM)周四公布的数据显示，11月服务业指数上升1.3点，至55.8。这高于调查中所有经济学家的预测。",
+        "publishedAt": "2026-12-03 23:13:58",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612033946919459.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "美国10月耐用品订单终值环比增长0.2% 预估为0.2%",
+        "summary": "美国10月耐用品订单终值环比增长0.2%，预估为0.2%。美国10月份工厂订单增长1.0%，预估为0.4%。",
+        "publishedAt": "2026-12-03 23:01:25",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612033946912910.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
@@ -132143,22 +132154,6 @@
       {
         "title": "美国12月1日COMEX黄金库存-每日更新(百盎司)",
         "summary": "美国12月1日COMEX黄金库存-每日更新(百盎司)；公布 224652.55，预期 nan，前值 224817.49。",
-        "publishedAt": "2026-12-03 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月2日SPDR黄金持仓-每日更新(吨)",
-        "summary": "美国12月2日SPDR黄金持仓-每日更新(吨)；公布 1029.87，预期 nan，前值 1031.58。",
         "publishedAt": "2026-12-03 06:30",
         "source": "百度财经日历",
         "url": "",
@@ -132379,15 +132374,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-03 18:03:15",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 6 条；主题映射集中在 金融、有色稀土、AI算力。",
+        "generatedAt": "2026-12-03 23:47:35",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 14 条，风险 2 条；主题映射集中在 金融、有色稀土、能源。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "主线候选：软件开发、贵金属、IT服务；首看 软件开发 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、有色稀土、AI算力；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、有色稀土、能源；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -132418,7 +132413,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-03 18:02:07",
+        "generatedAt": "2026-12-03 23:45:19",
         "summary": "上午情绪分 93，涨停 88 家，跌停 15 家，炸板 27 家，连板 14 家，最高 6 板。",
         "sections": [
           {
@@ -132457,7 +132452,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-03 18:02:07",
+        "generatedAt": "2026-12-03 23:45:19",
         "summary": "市场温度 中，情绪周期偏高潮。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
@@ -132483,7 +132478,7 @@
               "今日炸板 27 只，追高前先看前排封单和回封质量。",
               "今日跌停 15 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 芯片概念，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：亿纬锂能:关于美国专利诉讼相关事项声明的公告；生物谷:关于持股5%以上股东部分股份被司法拍卖的进展公告。",
+              "新闻/公告风险：关于上海剑桥科技股份有限公司购买股权资产相关事项的问询函；国内部分商品期货夜盘收盘 主力合约多数下跌。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
