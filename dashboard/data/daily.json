@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-04",
     "phase": "盘后复盘",
-    "generatedAt": "2026-12-05 00:46:42",
+    "generatedAt": "2026-12-05 05:26:22",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -80423,14 +80423,14 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-04",
-    "generatedAt": "2026-12-05 00:47:09",
+    "generatedAt": "2026-12-05 05:26:46",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 4 条；主题映射集中在 有色稀土、AI算力、金融。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 4 条；主题映射集中在 有色稀土、AI算力、金融。",
     "themes": [
       {
         "name": "有色稀土",
-        "score": 14,
+        "score": 12,
         "isFocusBoard": false
       },
       {
@@ -80440,12 +80440,12 @@
       },
       {
         "name": "金融",
-        "score": 5,
+        "score": 7,
         "isFocusBoard": false
       },
       {
-        "name": "军工",
-        "score": 4,
+        "name": "能源",
+        "score": 7,
         "isFocusBoard": false
       },
       {
@@ -80454,8 +80454,18 @@
         "isFocusBoard": false
       },
       {
-        "name": "能源",
-        "score": 3,
+        "name": "半导体",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "汽车链",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "机器人",
+        "score": 2,
         "isFocusBoard": false
       }
     ],
@@ -80658,20 +80668,6 @@
         "noticeType": "股权激励计划"
       },
       {
-        "title": "欧盟委员会将52亿欧元的欧盟碳排放交易收入用于清洁转型投资",
-        "summary": "欧盟委员会将52亿欧元的欧盟碳排放交易收入用于清洁转型投资。",
-        "publishedAt": "2026-12-05 00:06:49",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612053948132937.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
         "title": "美国截至12月2日美联储资产负债表(万亿美元)",
         "summary": "美国截至12月2日美联储资产负债表(万亿美元)；公布 6.79，预期 nan，前值 6.79。",
         "publishedAt": "2026-12-04 05:30",
@@ -80735,6 +80731,22 @@
         "title": "美国12月3日SPDR黄金持仓-每日更新(吨)",
         "summary": "美国12月3日SPDR黄金持仓-每日更新(吨)；公布 1032.72，预期 nan，前值 1029.87。",
         "publishedAt": "2026-12-04 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "中国12月4日上期所每日仓单变动-铜(吨)",
+        "summary": "中国12月4日上期所每日仓单变动-铜(吨)；公布 0.0，预期 nan，前值 0.0。",
+        "publishedAt": "2026-12-04 15:10",
         "source": "百度财经日历",
         "url": "",
         "category": "macro",
@@ -80954,8 +80966,8 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-05 00:47:09",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 4 条；主题映射集中在 有色稀土、AI算力、金融。",
+        "generatedAt": "2026-12-05 05:26:46",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 4 条；主题映射集中在 有色稀土、AI算力、金融。",
         "sections": [
           {
             "title": "今日先看",
@@ -80993,7 +81005,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-05 00:46:42",
+        "generatedAt": "2026-12-05 05:26:22",
         "summary": "上午情绪分 0，涨停 37 家，跌停 57 家，炸板 27 家，连板 10 家，最高 3 板。",
         "sections": [
           {
@@ -81032,7 +81044,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-05 00:46:42",
+        "generatedAt": "2026-12-05 05:26:22",
         "summary": "市场温度 冰，情绪周期偏退潮/冰点。亏钱效应占优，先防守再进攻",
         "sections": [
           {
