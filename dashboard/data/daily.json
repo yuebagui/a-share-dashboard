@@ -1,10 +1,12 @@
 {
   "meta": {
     "tradeDate": "2026-12-03",
-    "phase": "盘后复盘",
+    "phase": "盘前简报",
     "generatedAt": "2026-12-03 23:53:31",
     "source": "akshare: eastmoney/ths public data",
-    "errors": []
+    "errors": [],
+    "marketGeneratedAt": "2026-12-03 23:53:31",
+    "lastNewsAt": "2026-12-04 09:22:05"
   },
   "indices": [
     {
@@ -131836,20 +131838,20 @@
     ]
   },
   "newsBrief": {
-    "tradeDate": "2026-12-03",
-    "generatedAt": "2026-12-03 23:55:42",
+    "tradeDate": "2026-12-04",
+    "generatedAt": "2026-12-04 09:22:05",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 14 条，风险 2 条；主题映射集中在 金融、有色稀土、半导体。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 9 条；主题映射集中在 有色稀土、金融、半导体。",
     "themes": [
       {
-        "name": "金融",
-        "score": 9,
+        "name": "有色稀土",
+        "score": 15,
         "isFocusBoard": false
       },
       {
-        "name": "有色稀土",
-        "score": 9,
+        "name": "金融",
+        "score": 8,
         "isFocusBoard": false
       },
       {
@@ -131858,58 +131860,179 @@
         "isFocusBoard": false
       },
       {
-        "name": "能源",
-        "score": 5,
+        "name": "AI算力",
+        "score": 4,
         "isFocusBoard": false
       },
       {
-        "name": "AI算力",
-        "score": 2,
+        "name": "能源",
+        "score": 3,
         "isFocusBoard": false
       },
       {
         "name": "汽车链",
         "score": 2,
         "isFocusBoard": false
+      },
+      {
+        "name": "军工",
+        "score": 2,
+        "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "关于上海剑桥科技股份有限公司购买股权资产相关事项的问询函",
-        "summary": "剑桥科技(603083)：关于上海剑桥科技股份有限公司购买股权资产相关事项的问询函",
-        "publishedAt": "2026-12-03",
+        "title": "*ST华幸:华夏幸福基业股份有限公司重整计划(草案)",
+        "summary": "*ST华幸(600340)：*ST华幸:华夏幸福基业股份有限公司重整计划(草案)",
+        "publishedAt": "2026-12-04",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603083/AN202612031832349558.html",
+        "url": "https://data.eastmoney.com/notices/detail/600340/AN202612031832350276.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
+        "tickers": [
+          "*ST华幸(600340)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
+      },
+      {
+        "title": "*ST华幸:华夏幸福基业股份有限公司股票交易异常波动的公告",
+        "summary": "*ST华幸(600340)：*ST华幸:华夏幸福基业股份有限公司股票交易异常波动的公告",
+        "publishedAt": "2026-12-04",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600340/AN202612031832350274.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST华幸(600340)"
+        ],
+        "importance": 1,
+        "noticeType": "股票交易异常波动"
+      },
+      {
+        "title": "*ST华幸:廊坊京御房地产开发有限公司等六家公司重整计划(草案)",
+        "summary": "*ST华幸(600340)：*ST华幸:廊坊京御房地产开发有限公司等六家公司重整计划(草案)",
+        "publishedAt": "2026-12-04",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600340/AN202612031832350275.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST华幸(600340)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
+      },
+      {
+        "title": "剑桥科技:关于收到上海证券交易所《关于购买股权资产事项的问询函》的公告",
+        "summary": "剑桥科技(603083)：剑桥科技:关于收到上海证券交易所《关于购买股权资产事项的问询函》的公告",
+        "publishedAt": "2026-12-04",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/603083/AN202612031832349823.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
         "tickers": [
           "剑桥科技(603083)"
         ],
         "importance": 1,
-        "noticeType": "问询函"
+        "noticeType": "收到问询函公告"
       },
       {
-        "title": "国内部分商品期货夜盘收盘 主力合约多数下跌",
-        "summary": "【国内部分商品期货夜盘收盘 主力合约多数下跌】截至23:00，国内部分商品期货夜盘收盘，主力合约多数下跌。跌幅方面，燃油跌超2%，棕榈油、纯苯、低硫燃油、沥青、纸浆等跌超1%；涨幅方面，焦炭涨超2%，铁矿石、LPG、豆一、甲醇、热卷等小幅上涨。",
-        "publishedAt": "2026-12-03 23:00:34",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612033946909380.html",
-        "category": "market",
-        "credibility": "公开快讯",
+        "title": "ST洲际:洲际油气股份有限公司第十四届董事会第十六次会议决议公告",
+        "summary": "ST洲际(600759)：ST洲际:洲际油气股份有限公司第十四届董事会第十六次会议决议公告",
+        "publishedAt": "2026-12-04",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600759/AN202612031832349520.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
-        "tickers": [],
+        "tickers": [
+          "ST洲际(600759)"
+        ],
         "importance": 1,
-        "noticeType": ""
+        "noticeType": "董事会决议公告"
       },
       {
-        "title": "银禧科技:关于取得金融机构股票回购专项贷款承诺函暨回购股份进展的公告",
-        "summary": "银禧科技(300221)：银禧科技:关于取得金融机构股票回购专项贷款承诺函暨回购股份进展的公告",
-        "publishedAt": "2026-12-03",
+        "title": "ST洲际:洲际油气股份有限公司关于续聘会计师事务所的公告",
+        "summary": "ST洲际(600759)：ST洲际:洲际油气股份有限公司关于续聘会计师事务所的公告",
+        "publishedAt": "2026-12-04",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300221/AN202612031832343143.html",
+        "url": "https://data.eastmoney.com/notices/detail/600759/AN202612031832349517.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "ST洲际(600759)"
+        ],
+        "importance": 1,
+        "noticeType": "审计机构变更"
+      },
+      {
+        "title": "ST洲际:洲际油气股份有限公司关于召开2026年第四次临时股东会的通知",
+        "summary": "ST洲际(600759)：ST洲际:洲际油气股份有限公司关于召开2026年第四次临时股东会的通知",
+        "publishedAt": "2026-12-04",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600759/AN202612031832349518.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "ST洲际(600759)"
+        ],
+        "importance": 1,
+        "noticeType": "召开股东大会通知"
+      },
+      {
+        "title": "*ST宝馨:关于公司控股股东所持公司部分股份司法拍卖流拍的公告",
+        "summary": "*ST宝馨(002514)：*ST宝馨:关于公司控股股东所持公司部分股份司法拍卖流拍的公告",
+        "publishedAt": "2026-12-04",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002514/AN202612031832349378.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST宝馨(002514)"
+        ],
+        "importance": 1,
+        "noticeType": "诉讼仲裁"
+      },
+      {
+        "title": "神州数码:股票交易异常波动公告",
+        "summary": "神州数码(000034)：神州数码:股票交易异常波动公告",
+        "publishedAt": "2026-12-04",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/000034/AN202612031832349008.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "神州数码(000034)"
+        ],
+        "importance": 1,
+        "noticeType": "股票交易异常波动"
+      },
+      {
+        "title": "春晖智控:关于公司发行股份及支付现金购买资产暨关联交易事项获得深圳证券交易所并购重组审核委员会审核通过的公告",
+        "summary": "春晖智控(300943)：春晖智控:关于公司发行股份及支付现金购买资产暨关联交易事项获得深圳证券交易所并购重组审核委员会审核通过的公告",
+        "publishedAt": "2026-12-04",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300943/AN202612041832359867.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
@@ -131917,17 +132040,17 @@
           "金融"
         ],
         "tickers": [
-          "银禧科技(300221)"
+          "春晖智控(300943)"
         ],
         "importance": 1,
-        "noticeType": "借贷"
+        "noticeType": "增发获准公告"
       },
       {
-        "title": "先进数通:关于回购公司股份的进展公告",
-        "summary": "先进数通(300541)：先进数通:关于回购公司股份的进展公告",
-        "publishedAt": "2026-12-03",
+        "title": "燕东微:关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+        "summary": "燕东微(688172)：燕东微:关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+        "publishedAt": "2026-12-04",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300541/AN202612031832339529.html",
+        "url": "https://data.eastmoney.com/notices/detail/688172/AN202612031832349379.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
@@ -131935,221 +132058,103 @@
           "金融"
         ],
         "tickers": [
-          "先进数通(300541)"
+          "燕东微(688172)"
         ],
         "importance": 1,
         "noticeType": "回购进展情况"
       },
       {
-        "title": "深交所并购重组审核委员会2026年第24次审议会议结果公告",
-        "summary": "春晖智控(300943)：深交所并购重组审核委员会2026年第24次审议会议结果公告",
-        "publishedAt": "2026-12-03",
+        "title": "四通股份:四通股份关于筹划重大资产重组暨关联交易的提示性公告",
+        "summary": "四通股份(603838)：四通股份:四通股份关于筹划重大资产重组暨关联交易的提示性公告",
+        "publishedAt": "2026-12-04",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300943/AN202612031832350551.html",
+        "url": "https://data.eastmoney.com/notices/detail/603838/AN202612031832349296.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "春晖智控(300943)"
+          "四通股份(603838)"
         ],
         "importance": 1,
-        "noticeType": "创业板并购重组委会议结果公告"
+        "noticeType": "重组进展公告"
       },
       {
-        "title": "4-2本次重大资产重组涉及的拟购买资产的评估报告及评估说明，或者估值报告(申报稿)(安徽蓝盾光电子股份有限公司)",
-        "summary": "蓝盾光电(300862)：4-2本次重大资产重组涉及的拟购买资产的评估报告及评估说明，或者估值报告(申报稿)(安徽蓝盾光电子股份有限公司)",
-        "publishedAt": "2026-12-03",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300862/AN202612031832350485.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "蓝盾光电(300862)"
-        ],
-        "importance": 1,
-        "noticeType": "创业板重大资产重组资产评估报告申报稿"
-      },
-      {
-        "title": "3-2法律意见书(申报稿)(安徽蓝盾光电子股份有限公司)",
-        "summary": "蓝盾光电(300862)：3-2法律意见书(申报稿)(安徽蓝盾光电子股份有限公司)",
-        "publishedAt": "2026-12-03",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300862/AN202612031832350491.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "蓝盾光电(300862)"
-        ],
-        "importance": 1,
-        "noticeType": "创业板重大资产重组法律意见书申报稿"
-      },
-      {
-        "title": "2-1重大资产重组报告书(申报稿)(安徽蓝盾光电子股份有限公司)",
-        "summary": "蓝盾光电(300862)：2-1重大资产重组报告书(申报稿)(安徽蓝盾光电子股份有限公司)",
-        "publishedAt": "2026-12-03",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300862/AN202612031832350488.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "蓝盾光电(300862)"
-        ],
-        "importance": 1,
-        "noticeType": "创业板重大资产重组报告书申报稿"
-      },
-      {
-        "title": "4-1本次重大资产重组涉及的拟购买资产最近两年及一期的财务报告和审计报告(确实无法提供的，应当说明原因及相关资产的财务状况和经营成果)(申报稿)(安徽蓝盾光电子股份有限公司)",
-        "summary": "蓝盾光电(300862)：4-1本次重大资产重组涉及的拟购买资产最近两年及一期的财务报告和审计报告(确实无法提供的，应当说明原因及相关资产的财务状况和经营成果)(申报稿)(安徽蓝盾光电子股份有限公司)",
-        "publishedAt": "2026-12-03",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300862/AN202612031832350493.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "蓝盾光电(300862)"
-        ],
-        "importance": 1,
-        "noticeType": "创业板重大资产重组审计报告申报稿"
-      },
-      {
-        "title": "3-1独立财务顾问报告(申报稿)(安徽蓝盾光电子股份有限公司)",
-        "summary": "蓝盾光电(300862)：3-1独立财务顾问报告(申报稿)(安徽蓝盾光电子股份有限公司)",
-        "publishedAt": "2026-12-03",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300862/AN202612031832350492.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "蓝盾光电(300862)"
-        ],
-        "importance": 1,
-        "noticeType": "创业板重大资产重组独立财务顾问报告申报稿"
-      },
-      {
-        "title": "博盈特焊:2026年12月3日投资者关系活动记录表",
-        "summary": "博盈特焊(301468)：博盈特焊:2026年12月3日投资者关系活动记录表",
-        "publishedAt": "2026-12-03",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301468/AN202612031832349682.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "博盈特焊(301468)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "建投能源:河北建投能源投资股份有限公司2026年面向专业投资者公开发行科技创新公司债券(第二期)票面利率公告",
-        "summary": "建投能源(000600)：建投能源:河北建投能源投资股份有限公司2026年面向专业投资者公开发行科技创新公司债券(第二期)票面利率公告",
-        "publishedAt": "2026-12-03",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000600/AN202612031832349568.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "能源"
-        ],
-        "tickers": [
-          "建投能源(000600)"
-        ],
-        "importance": 1,
-        "noticeType": "其他"
-      },
-      {
-        "title": "山东路桥:山东高速路桥集团股份有限公司2026年面向专业投资者公开发行可续期公司债券(第二期)票面利率公告",
-        "summary": "山东路桥(000498)：山东路桥:山东高速路桥集团股份有限公司2026年面向专业投资者公开发行可续期公司债券(第二期)票面利率公告",
-        "publishedAt": "2026-12-03",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000498/AN202612031832349101.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "山东路桥(000498)"
-        ],
-        "importance": 1,
-        "noticeType": "其他"
-      },
-      {
-        "title": "美国税务服务公司H&R Block宣布推出规模达150亿美元的新股票回购计划",
-        "summary": "美国税务服务公司H&R Block宣布推出规模达150亿美元的新股票回购计划，并将2027财年调整后摊薄每股收益指引上调至6.08至6.28美元，市场预期为6.12美元。",
-        "publishedAt": "2026-12-03 23:17:14",
+        "title": "今起中东部大范围雨雪上线 南方“先暖后冷”前后温差极大",
+        "summary": "【今起中东部大范围雨雪上线 南方“先暖后冷”前后温差极大】据中国天气网，今天（4日）开始，中东部地区的天气将迎来转折，雨雪天气将明显增多增强，同时南方地区将经历“欲抑先扬”的气温走势。明后两天，南方部分地区的最高气温有望突破12月极值，6日后中东部地区大部将先后降温6℃至8℃，部分地区降温或超14℃，前后冷暖反差极大。",
+        "publishedAt": "2026-12-04 09:19:36",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612033946922429.html",
+        "url": "https://finance.eastmoney.com/a/202612043947440054.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "欧洲央行行长：欧洲需通过多维度提升欧元国际影响力",
+        "summary": "【欧洲央行行长：欧洲需通过多维度提升欧元国际影响力】当地时间12月3日，欧洲央行行长拉加德在德国柏林表示，近年来国际货币体系中信任受到严重侵蚀，面对国际贸易和地缘政治环境变化，欧洲需要维护政策的可预测性，增强欧元的国际地位。她同时强调，欧洲央行的独立性是国际社会信任欧元的重要基础。",
+        "publishedAt": "2026-12-04 09:09:26",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612043947376536.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "现货黄金突破3750美元/盎司 日内涨0.47%",
+        "summary": "【现货黄金突破3750美元/盎司 日内涨0.47%】12月4日，现货黄金突破3750美元/盎司，日内涨0.47%。",
+        "publishedAt": "2026-12-04 09:06:40",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612043947362286.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
-          "金融"
+          "有色稀土"
         ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "美国11月服务业增速创九个月最快新订单增长加速",
-        "summary": "【美国11月服务业增速创九个月最快新订单增长加速】受新订单和商业活动回升推动，美国11月服务业以九个月来最快速度扩张。供应管理学会(ISM)周四公布的数据显示，11月服务业指数上升1.3点，至55.8。这高于调查中所有经济学家的预测。",
-        "publishedAt": "2026-12-03 23:13:58",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612033946919459.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "美国10月耐用品订单终值环比增长0.2% 预估为0.2%",
-        "summary": "美国10月耐用品订单终值环比增长0.2%，预估为0.2%。美国10月份工厂订单增长1.0%，预估为0.4%。",
-        "publishedAt": "2026-12-03 23:01:25",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612033946912910.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月2日iShares黄金持仓-每日更新(吨)",
-        "summary": "美国12月2日iShares黄金持仓-每日更新(吨)；公布 459.34，预期 nan，前值 458.59。",
-        "publishedAt": "2026-12-03 06:30",
+        "title": "美国截至12月2日美联储资产负债表(万亿美元)",
+        "summary": "美国截至12月2日美联储资产负债表(万亿美元)；公布 6.79，预期 nan，前值 6.79。",
+        "publishedAt": "2026-12-04 05:30",
         "source": "百度财经日历",
         "url": "",
         "category": "macro",
         "credibility": "财经日历",
         "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
+        "themes": [],
         "tickers": [],
         "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "美国12月1日COMEX黄金库存-每日更新(百盎司)",
-        "summary": "美国12月1日COMEX黄金库存-每日更新(百盎司)；公布 224652.55，预期 nan，前值 224817.49。",
-        "publishedAt": "2026-12-03 06:30",
+        "title": "美国12月3日iShares白银持仓-每日更新(吨)",
+        "summary": "美国12月3日iShares白银持仓-每日更新(吨)；公布 nan，预期 nan，前值 15642.51。",
+        "publishedAt": "2026-12-04 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月2日COMEX黄金库存-每日更新(百盎司)",
+        "summary": "美国12月2日COMEX黄金库存-每日更新(百盎司)；公布 224472.81，预期 nan，前值 224652.55。",
+        "publishedAt": "2026-12-04 06:30",
         "source": "百度财经日历",
         "url": "",
         "category": "macro",
@@ -132356,7 +132361,7 @@
     }
   ],
   "reports": {
-    "active": "post-market",
+    "active": "pre-market",
     "marketLevel": "中",
     "emotionCycle": "高潮",
     "positionRule": {
@@ -132369,15 +132374,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-03 23:55:42",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 14 条，风险 2 条；主题映射集中在 金融、有色稀土、半导体。",
+        "generatedAt": "2026-12-04 09:22:05",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 9 条；主题映射集中在 有色稀土、金融、半导体。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "主线候选：软件开发、贵金属、IT服务；首看 软件开发 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、有色稀土、半导体；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：有色稀土、金融、半导体；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -132473,7 +132478,7 @@
               "今日炸板 27 只，追高前先看前排封单和回封质量。",
               "今日跌停 15 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 芯片概念，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：关于上海剑桥科技股份有限公司购买股权资产相关事项的问询函；国内部分商品期货夜盘收盘 主力合约多数下跌。",
+              "新闻/公告风险：*ST华幸:华夏幸福基业股份有限公司重整计划(草案)；*ST华幸:华夏幸福基业股份有限公司股票交易异常波动的公告。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
