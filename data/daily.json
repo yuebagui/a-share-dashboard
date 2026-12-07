@@ -1,8 +1,8 @@
 {
   "meta": {
-    "tradeDate": "2026-12-07",
-    "phase": "盘后复盘",
-    "generatedAt": "2026-12-07 22:13:44",
+    "tradeDate": "2026-12-08",
+    "phase": "盘中快照",
+    "generatedAt": "2026-12-08 05:37:18",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -1445,7 +1445,7 @@
       "tags": [
         "化学制品"
       ],
-      "reason": "连续跌停 1，封单 1042.5万，开板 5 次"
+      "reason": "连续跌停 1，封单 1042.5万，开板 4 次"
     },
     {
       "code": "000716",
@@ -84850,7 +84850,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "冰",
@@ -85020,39 +85021,41 @@
     ]
   },
   "newsBrief": {
-    "tradeDate": "2026-12-07",
-    "generatedAt": "2026-12-07 22:14:19",
+    "tradeDate": "2026-12-08",
+    "generatedAt": "2026-12-08 05:37:56",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
-    "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 8 条；主题映射集中在 金融、AI算力、有色稀土。",
+    "errors": [
+      "macro-calendar: cannot convert float NaN to integer"
+    ],
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 5 条；主题映射集中在 金融、有色稀土、AI算力。",
     "themes": [
       {
         "name": "金融",
-        "score": 20,
-        "isFocusBoard": false
-      },
-      {
-        "name": "AI算力",
-        "score": 11,
+        "score": 22,
         "isFocusBoard": false
       },
       {
         "name": "有色稀土",
-        "score": 6,
+        "score": 15,
         "isFocusBoard": false
       },
       {
-        "name": "半导体",
-        "score": 5,
+        "name": "AI算力",
+        "score": 4,
         "isFocusBoard": false
       },
       {
         "name": "能源",
-        "score": 3,
+        "score": 4,
         "isFocusBoard": false
       },
       {
-        "name": "新能源",
+        "name": "半导体",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "汽车链",
         "score": 2,
         "isFocusBoard": false
       },
@@ -85064,43 +85067,27 @@
     ],
     "items": [
       {
-        "title": "美晨科技:董事会关于本次交易相关主体不存在《上市公司监管指引第7号——上市公司重大资产重组相关股票异常交易监管》第十二条规定的不得参与上市公司重大资产重组情形的说明",
-        "summary": "美晨科技(300237)：美晨科技:董事会关于本次交易相关主体不存在《上市公司监管指引第7号——上市公司重大资产重组相关股票异常交易监管》第十二条规定的不得参与上市公司重大资产重组情形的说明",
-        "publishedAt": "2026-12-07",
+        "title": "ST东时:关于股票交易异常波动公告",
+        "summary": "ST东时(603377)：ST东时:关于股票交易异常波动公告",
+        "publishedAt": "2026-12-08",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300237/AN202612071832456754.html",
+        "url": "https://data.eastmoney.com/notices/detail/603377/AN202612071832458398.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "美晨科技(300237)"
+          "ST东时(603377)"
         ],
         "importance": 1,
-        "noticeType": "专项说明/独立意见"
+        "noticeType": "股票交易异常波动"
       },
       {
-        "title": "美晨科技:董事会关于本次交易符合《上市公司监管指引第9号——上市公司筹划和实施重大资产重组的监管要求》第四条相关规定的说明",
-        "summary": "美晨科技(300237)：美晨科技:董事会关于本次交易符合《上市公司监管指引第9号——上市公司筹划和实施重大资产重组的监管要求》第四条相关规定的说明",
-        "publishedAt": "2026-12-07",
+        "title": "日联科技:国泰海通证券股份有限公司关于日联科技集团股份有限公司发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函回复之核查意见",
+        "summary": "日联科技(688531)：日联科技:国泰海通证券股份有限公司关于日联科技集团股份有限公司发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函回复之核查意见",
+        "publishedAt": "2026-12-08",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300237/AN202612071832456730.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "美晨科技(300237)"
-        ],
-        "importance": 1,
-        "noticeType": "专项说明/独立意见"
-      },
-      {
-        "title": "美晨科技:中泰证券股份有限公司关于本次交易相关主体不存在《上市公司监管指引第7号——上市公司重大资产重组相关股票异常交易监管》第十二条情况的核查意见",
-        "summary": "美晨科技(300237)：美晨科技:中泰证券股份有限公司关于本次交易相关主体不存在《上市公司监管指引第7号——上市公司重大资产重组相关股票异常交易监管》第十二条情况的核查意见",
-        "publishedAt": "2026-12-07",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300237/AN202612071832456751.html",
+        "url": "https://data.eastmoney.com/notices/detail/688531/AN202612071832457149.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
@@ -85108,195 +85095,160 @@
           "金融"
         ],
         "tickers": [
-          "美晨科技(300237)"
-        ],
-        "importance": 1,
-        "noticeType": "保荐/核查意见"
-      },
-      {
-        "title": "Array向Verizon出售全部C波段频谱许可 交易金额15亿美元",
-        "summary": "【Array向Verizon出售全部C波段频谱许可 交易金额15亿美元】12月7日，Array Digital Infrastructure宣布，已与美国电信运营商Verizon达成协议，将其持有的全部C波段频谱许可出售给Verizon，交易金额为15亿美元，买方将以现金支付。此次出售涉及16亿MHz POPs的C波段频谱，交易仍需获得相关监管批准并满足其…",
-        "publishedAt": "2026-12-07 22:07:02",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612073949237559.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "美股三大股指期货延续跌势 纳斯达克100指数期货跌1.3%",
-        "summary": "【美股三大股指期货延续跌势 纳斯达克100指数期货跌1.3%】美股三大股指期货延续跌势，纳斯达克100指数期货跌幅达1.3%，标普500指数期货下跌0.5%。",
-        "publishedAt": "2026-12-07 21:53:01",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612073949219078.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "昔日10倍牛股国晟科技将被ST 年内股价跌超70%！什么情况？",
-        "summary": "【昔日10倍牛股国晟科技将被ST 年内股价跌超70%！什么情况？】12月7日晚间，国晟科技（603778.SH，股价5.03元）披露公告称，因光伏业务板块主要子公司停产满3个月未恢复生产，上海证券交易所将对公司股票实施其他风险警示。公司股票于12月8日停牌一天，12月9日起复牌并实施其他风险警示。",
-        "publishedAt": "2026-12-07 21:52:04",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612073949219484.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [
-          "新能源",
-          "金融"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "全通教育：全课云AI平台尚未形成商业收入",
-        "summary": "【全通教育：全课云AI平台尚未形成商业收入】全通教育(300359)12月7日在互动平台表示，公司连续十几年为运营商中国移动建设运营省级“和教育”平台，承建全国电子学生证平台，公司具备千万级用户大平台应用的开发与运营能力。除公司落地的AI校园安全、AI体育、AI校园生活、膳安通学校食堂智慧监管系统等场景的产品外，正在自研全课云AI平台，该平台现处于学校试点…",
-        "publishedAt": "2026-12-07 21:24:00",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612073949182990.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [
-          "AI算力"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "德意志银行：量子计算并非比特币面临的唯一风险",
-        "summary": "【德意志银行：量子计算并非比特币面临的唯一风险】德意志银行分析师MarionLaboure在研究报告中指出，量子计算并非比特币面临的唯一风险。报告认为，当前比特币抛售背后还有多重压力，美联储收紧货币政策、ETF资金创纪录流出以及AI领域带来的竞争压力，都在驱使比特币持续下跌。",
-        "publishedAt": "2026-12-07 21:23:54",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612073949182442.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [
-          "AI算力",
-          "金融"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "兴业证券:兴业证券股份有限公司投资者关系活动记录表(2026年第三季度业绩说明会)",
-        "summary": "兴业证券(601377)：兴业证券:兴业证券股份有限公司投资者关系活动记录表(2026年第三季度业绩说明会)",
-        "publishedAt": "2026-12-07",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/601377/AN202612071832451651.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "兴业证券(601377)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "开特股份:回购股份注销完成暨股份变动公告",
-        "summary": "开特股份(920978)：开特股份:回购股份注销完成暨股份变动公告",
-        "publishedAt": "2026-12-07",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920978/AN202612071832448690.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "开特股份(920978)"
-        ],
-        "importance": 1,
-        "noticeType": "股本变动"
-      },
-      {
-        "title": "斯菱智驱:2026年12月2日-12月4日投资者关系活动记录表",
-        "summary": "斯菱智驱(301550)：斯菱智驱:2026年12月2日-12月4日投资者关系活动记录表",
-        "publishedAt": "2026-12-07",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301550/AN202612071832442842.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "斯菱智驱(301550)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "美晨科技:关于重大资产出售报告书(草案)与重组预案差异情况对比说明",
-        "summary": "美晨科技(300237)：美晨科技:关于重大资产出售报告书(草案)与重组预案差异情况对比说明",
-        "publishedAt": "2026-12-07",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300237/AN202612071832456771.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "美晨科技(300237)"
+          "日联科技(688531)"
         ],
         "importance": 1,
         "noticeType": "其他"
       },
       {
-        "title": "美晨科技:重大资产重组交易对方作出的声明与承诺",
-        "summary": "美晨科技(300237)：美晨科技:重大资产重组交易对方作出的声明与承诺",
-        "publishedAt": "2026-12-07",
+        "title": "日联科技:日联科技集团股份有限公司关于发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函回复(修订稿)",
+        "summary": "日联科技(688531)：日联科技:日联科技集团股份有限公司关于发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函回复(修订稿)",
+        "publishedAt": "2026-12-08",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300237/AN202612071832456766.html",
+        "url": "https://data.eastmoney.com/notices/detail/688531/AN202612071832457142.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
-        "impact": "催化",
+        "impact": "风险",
         "themes": [],
         "tickers": [
-          "美晨科技(300237)"
+          "日联科技(688531)"
         ],
         "importance": 1,
-        "noticeType": "重组进展公告"
+        "noticeType": "其他"
       },
       {
-        "title": "美晨科技:山东康桥律师事务所关于山东美晨科技集团股份有限公司本次重大资产重组前发生业绩异常或重组存在拟置出资产情形的专项核查意见",
-        "summary": "美晨科技(300237)：美晨科技:山东康桥律师事务所关于山东美晨科技集团股份有限公司本次重大资产重组前发生业绩异常或重组存在拟置出资产情形的专项核查意见",
-        "publishedAt": "2026-12-07",
+        "title": "交大思诺:董事会关于本次交易相关主体不存在《上市公司监管指引第7号——上市公司重大资产重组相关股票异常交易监管》第十二条和《深圳证券交易所上市公司自律监管指引第8号——重大资产重组》第三十条不得参与任何上市公司重大资产重组情形的说明",
+        "summary": "交大思诺(300851)：交大思诺:董事会关于本次交易相关主体不存在《上市公司监管指引第7号——上市公司重大资产重组相关股票异常交易监管》第十二条和《深圳证券交易所上市公司自律监管指引第8号——重大资产重组》第三十条不得参与任何上市公司重大资产重组情形的说明",
+        "publishedAt": "2026-12-08",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300237/AN202612071832456759.html",
+        "url": "https://data.eastmoney.com/notices/detail/300851/AN202612071832456660.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "交大思诺(300851)"
+        ],
+        "importance": 1,
+        "noticeType": "专项说明/独立意见"
+      },
+      {
+        "title": "美国银行建议逢低买入美元 预计美联储将连续加息三次",
+        "summary": "【美国银行建议逢低买入美元 预计美联储将连续加息三次】美国银行策略师建议逢低买入美元，因为投资者仍不愿押注这一全球储备货币进一步上涨。该行预计美联储将连续加息三次，并认为美元强势将持续至2027年下半年。该行表示，当美联储结束加息周期、人工智能投资放缓以及能源价格下跌时，美元涨势可能逆转。",
+        "publishedAt": "2026-12-08 05:34:42",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612083949342657.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "AI算力",
+          "金融",
+          "能源"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "厦门钨业:中信证券股份有限公司关于厦门钨业股份有限公司部分募投项目调整实施地点、调整内部投资结构并延期的核查意见",
+        "summary": "厦门钨业(600549)：厦门钨业:中信证券股份有限公司关于厦门钨业股份有限公司部分募投项目调整实施地点、调整内部投资结构并延期的核查意见",
+        "publishedAt": "2026-12-08",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600549/AN202612071832458405.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
-        "themes": [],
+        "themes": [
+          "有色稀土",
+          "金融"
+        ],
         "tickers": [
-          "美晨科技(300237)"
+          "厦门钨业(600549)"
         ],
         "importance": 1,
         "noticeType": "保荐/核查意见"
       },
       {
-        "title": "美晨科技:中泰证券股份有限公司关于本次交易不构成上市公司重大资产重组管理办法第十三条规定的重组上市情形的核查意见",
-        "summary": "美晨科技(300237)：美晨科技:中泰证券股份有限公司关于本次交易不构成上市公司重大资产重组管理办法第十三条规定的重组上市情形的核查意见",
-        "publishedAt": "2026-12-07",
+        "title": "厦门钨业:厦门钨业2026年限制性股票激励计划(草案修订稿)",
+        "summary": "厦门钨业(600549)：厦门钨业:厦门钨业2026年限制性股票激励计划(草案修订稿)",
+        "publishedAt": "2026-12-08",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300237/AN202612071832456738.html",
+        "url": "https://data.eastmoney.com/notices/detail/600549/AN202612071832458421.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [
+          "厦门钨业(600549)"
+        ],
+        "importance": 1,
+        "noticeType": "股权激励计划"
+      },
+      {
+        "title": "厦门钨业:厦门钨业2026年限制性股票激励计划(草案修订稿)摘要公告",
+        "summary": "厦门钨业(600549)：厦门钨业:厦门钨业2026年限制性股票激励计划(草案修订稿)摘要公告",
+        "publishedAt": "2026-12-08",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600549/AN202612071832458423.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [
+          "厦门钨业(600549)"
+        ],
+        "importance": 1,
+        "noticeType": "股权激励计划摘要"
+      },
+      {
+        "title": "厦门钨业:厦门钨业关于部分募投项目调整实施地点、调整内部投资结构并延期的公告",
+        "summary": "厦门钨业(600549)：厦门钨业:厦门钨业关于部分募投项目调整实施地点、调整内部投资结构并延期的公告",
+        "publishedAt": "2026-12-08",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600549/AN202612071832458422.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [
+          "厦门钨业(600549)"
+        ],
+        "importance": 1,
+        "noticeType": "变更募集资金投资项目"
+      },
+      {
+        "title": "厦门钨业:厦门钨业2026年限制性股票激励计划授予激励对象名单(修订稿)",
+        "summary": "厦门钨业(600549)：厦门钨业:厦门钨业2026年限制性股票激励计划授予激励对象名单(修订稿)",
+        "publishedAt": "2026-12-08",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600549/AN202612071832458408.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [
+          "厦门钨业(600549)"
+        ],
+        "importance": 1,
+        "noticeType": "股权激励对象名单"
+      },
+      {
+        "title": "陕西旅游:关于以集中竞价交易方式回购股份方案的公告",
+        "summary": "陕西旅游(603402)：陕西旅游:关于以集中竞价交易方式回购股份方案的公告",
+        "publishedAt": "2026-12-08",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/603402/AN202612071832456780.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
@@ -85304,52 +85256,116 @@
           "金融"
         ],
         "tickers": [
-          "美晨科技(300237)"
+          "陕西旅游(603402)"
+        ],
+        "importance": 1,
+        "noticeType": "回购预案"
+      },
+      {
+        "title": "交大思诺:国信证券股份有限公司关于本次交易不构成《上市公司重大资产重组管理办法》第十二条规定的重大资产重组以及第十三条规定的重组上市情形的核查意见",
+        "summary": "交大思诺(300851)：交大思诺:国信证券股份有限公司关于本次交易不构成《上市公司重大资产重组管理办法》第十二条规定的重大资产重组以及第十三条规定的重组上市情形的核查意见",
+        "publishedAt": "2026-12-08",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300851/AN202612071832456632.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "交大思诺(300851)"
         ],
         "importance": 1,
         "noticeType": "保荐/核查意见"
       },
       {
-        "title": "美晨科技:重大资产重组交易标的及全体董事、高级管理人员作出的声明与承诺",
-        "summary": "美晨科技(300237)：美晨科技:重大资产重组交易标的及全体董事、高级管理人员作出的声明与承诺",
-        "publishedAt": "2026-12-07",
+        "title": "交大思诺:北京交大思诺科技股份有限公司未来三年(2026年-2028年)股东分红回报规划",
+        "summary": "交大思诺(300851)：交大思诺:北京交大思诺科技股份有限公司未来三年(2026年-2028年)股东分红回报规划",
+        "publishedAt": "2026-12-08",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300237/AN202612071832456729.html",
+        "url": "https://data.eastmoney.com/notices/detail/300851/AN202612071832456670.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
-        "themes": [],
+        "themes": [
+          "金融"
+        ],
         "tickers": [
-          "美晨科技(300237)"
+          "交大思诺(300851)"
         ],
         "importance": 1,
-        "noticeType": "重组进展公告"
+        "noticeType": "其他"
       },
       {
-        "title": "美晨科技:关于豁免子公司部分债务及筹划重大资产重组的提示性的公告",
-        "summary": "美晨科技(300237)：美晨科技:关于豁免子公司部分债务及筹划重大资产重组的提示性的公告",
-        "publishedAt": "2026-12-07",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300237/AN202612071832456772.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "美晨科技(300237)"
-        ],
-        "importance": 1,
-        "noticeType": "重组进展公告"
-      },
-      {
-        "title": "中金公司李求索：市场具备震荡修复的基础",
-        "summary": "【中金公司李求索：市场具备震荡修复的基础】中金公司研究部国内策略首席分析师李求索在最新解读中称，12月7日召开的中共中央政治局会议，结合近期重要会议及多项政策部署，释放了明显的资本市场维稳决心，有助于继续提振投资者信心。随着稳市工具从流动性支持向中长期资金入市制度深化，叠加融资保证金下调正式实施等，市场具备震荡修复的基础。",
-        "publishedAt": "2026-12-07 22:03:17",
+        "title": "胡塞武装称沙特空袭也门多地致6人死亡",
+        "summary": "【胡塞武装称沙特空袭也门多地致6人死亡】萨那消息：也门胡塞武装控制的马西拉电视台7日报道说，沙特阿拉伯战机当天对也门多地发动空袭，造成至少6人死亡。报道说，也门首都萨那南部哈达区一处市场当天遭到空袭，造成2名餐馆工作人员死亡，另有多人受伤。",
+        "publishedAt": "2026-12-08 05:35:14",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612073949237096.html",
+        "url": "https://finance.eastmoney.com/a/202612083949342819.html",
         "category": "market",
         "credibility": "公开快讯",
-        "impact": "催化",
+        "impact": "中性",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "富时A50期指连续夜盘收跌0.06% 报12653点",
+        "summary": "富时A50期指连续夜盘收跌0.06%，报12653点。",
+        "publishedAt": "2026-12-08 05:20:47",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612083949340484.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "中性",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "美股收盘：三大指数集体收跌、费城半导体指数跌近4% 特斯拉大跌超10%、英伟达近4个交易日累跌16%",
+        "summary": "【美股收盘：三大指数集体收跌、费城半导体指数跌近4% 特斯拉大跌超10%、英伟达近4个交易日累跌16%】美股三大指数集体收跌，纳指跌1.49%，标普500指数跌1.02%，道指跌0.67%。费城半导体指数跌3.96%。英伟达跌超5%，连跌4个交易日，累跌16.3%。Anthropic跌约8%，终结7连涨。特斯拉跌超10%，SpaceX跌近3%，消息面上，特…",
+        "publishedAt": "2026-12-08 05:01:55",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612083949338216.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "中性",
+        "themes": [
+          "半导体",
+          "AI算力",
+          "汽车链"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "美国参议院民主党领袖舒默称 民主党人将制定新的税法",
+        "summary": "美国参议院民主党领袖舒默称，民主党人将制定新的税法。",
+        "publishedAt": "2026-12-08 04:55:24",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612083949337358.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "中性",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "沙特首都利雅得传出爆炸声",
+        "summary": "【沙特首都利雅得传出爆炸声】当地时间7日晚，沙特首都利雅得传出爆炸声。此前，当地居民收到经由手机程序发布的防空警报。",
+        "publishedAt": "2026-12-08 04:41:14",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612083949333950.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "中性",
         "themes": [],
         "tickers": [],
         "importance": 1,
@@ -85521,7 +85537,7 @@
     }
   ],
   "reports": {
-    "active": "post-market",
+    "active": "noon",
     "marketLevel": "冰",
     "emotionCycle": "退潮/冰点",
     "positionRule": {
@@ -85534,15 +85550,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-07 22:14:19",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 8 条；主题映射集中在 金融、AI算力、有色稀土。",
+        "generatedAt": "2026-12-08 05:37:56",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 5 条；主题映射集中在 金融、有色稀土、AI算力。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为冰，总仓位按0%-25%控制。",
               "主线候选：白酒、饮料制造；首看 白酒 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、AI算力、有色稀土；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、有色稀土、AI算力；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -85573,7 +85589,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-07 22:13:44",
+        "generatedAt": "2026-12-08 05:37:18",
         "summary": "上午情绪分 3，涨停 51 家，跌停 42 家，炸板 23 家，连板 10 家，最高 4 板。",
         "sections": [
           {
@@ -85612,7 +85628,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-07 22:13:44",
+        "generatedAt": "2026-12-08 05:37:18",
         "summary": "市场温度 冰，情绪周期偏退潮/冰点。亏钱效应占优，先防守再进攻",
         "sections": [
           {
@@ -85638,7 +85654,7 @@
               "今日炸板 23 只，追高前先看前排封单和回封质量。",
               "今日跌停 42 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 芯片概念，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：美晨科技:董事会关于本次交易相关主体不存在《上市公司监管指引第7号——上市公司重大资产重组相关股票异常交易监管》第十二条规定的不得参与上市公司重大资产重组情形的说明；美晨科技:董事会关于本次交易符合《上市公司监管指引第9号——上市公司筹划和实施重大资产重组的监管要求》第四条相关规定的说明。",
+              "新闻/公告风险：ST东时:关于股票交易异常波动公告；日联科技:国泰海通证券股份有限公司关于日联科技集团股份有限公司发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函回复之核查意见。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
