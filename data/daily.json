@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-09",
     "phase": "盘中快照",
-    "generatedAt": "2026-12-09 04:09:53",
+    "generatedAt": "2026-12-09 07:59:13",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -125514,7 +125514,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "强",
@@ -125678,28 +125679,48 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-09",
-    "generatedAt": "2026-12-09 04:10:42",
+    "generatedAt": "2026-12-09 07:59:59",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 6 条；主题映射集中在 能源、金融、有色稀土。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 4 条；主题映射集中在 能源、金融、AI算力。",
     "themes": [
       {
         "name": "能源",
-        "score": 13,
+        "score": 16,
         "isFocusBoard": false
       },
       {
         "name": "金融",
-        "score": 7,
+        "score": 16,
+        "isFocusBoard": false
+      },
+      {
+        "name": "AI算力",
+        "score": 15,
+        "isFocusBoard": false
+      },
+      {
+        "name": "军工",
+        "score": 10,
+        "isFocusBoard": true
+      },
+      {
+        "name": "半导体",
+        "score": 5,
         "isFocusBoard": false
       },
       {
         "name": "有色稀土",
-        "score": 3,
+        "score": 5,
         "isFocusBoard": false
       },
       {
-        "name": "半导体",
+        "name": "汽车链",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "医药",
         "score": 2,
         "isFocusBoard": false
       }
@@ -125772,36 +125793,58 @@
         "noticeType": "处罚"
       },
       {
-        "title": "厦门港务:《厦门港务发展股份有限公司关于与福建省港口集团财务有限公司开展金融业务的风险处置预案》",
-        "summary": "厦门港务(000905)：厦门港务:《厦门港务发展股份有限公司关于与福建省港口集团财务有限公司开展金融业务的风险处置预案》",
+        "title": "慧博云通:关于发行股份购买资产并募集配套资金暨关联交易事项获得深圳证券交易所并购重组审核委员会审核通过的公告",
+        "summary": "慧博云通(301316)：慧博云通:关于发行股份购买资产并募集配套资金暨关联交易事项获得深圳证券交易所并购重组审核委员会审核通过的公告",
         "publishedAt": "2026-12-09",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000905/AN202612081832492378.html",
+        "url": "https://data.eastmoney.com/notices/detail/301316/AN202612091832501400.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
-        "impact": "风险",
+        "impact": "催化",
         "themes": [
           "金融"
         ],
         "tickers": [
-          "厦门港务(000905)"
+          "慧博云通(301316)"
         ],
         "importance": 1,
-        "noticeType": "其他"
+        "noticeType": "增发获准公告"
       },
       {
-        "title": "据报道，美国监管机构维持对花旗集团的整改令 令其业务转型计划受挫",
-        "summary": "据报道，美国监管机构维持对花旗集团的整改令，令其业务转型计划受挫。",
-        "publishedAt": "2026-12-09 03:30:12",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612093950461225.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [],
+        "title": "关于邦迪智能科技(上海)股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
+        "summary": "邦迪智能(A26251)：关于邦迪智能科技(上海)股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/A26251/AN202612091832495338.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "邦迪智能(A26251)"
+        ],
         "importance": 1,
-        "noticeType": ""
+        "noticeType": "辅导工作总结报告"
+      },
+      {
+        "title": "关于福建富兰光学股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
+        "summary": "富兰光学(A26252)：关于福建富兰光学股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/A26252/AN202612091832495339.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "富兰光学(A26252)"
+        ],
+        "importance": 1,
+        "noticeType": "辅导工作总结报告"
       },
       {
         "title": "五矿资本:五矿资本股份有限公司关于子公司拟与专业机构合作设立投资基金暨关联交易的公告",
@@ -125884,47 +125927,50 @@
         "noticeType": "股权激励计划"
       },
       {
-        "title": "广东鸿图:关于参与投资设立创新基金暨关联交易的公告",
-        "summary": "广东鸿图(002101)：广东鸿图:关于参与投资设立创新基金暨关联交易的公告",
-        "publishedAt": "2026-12-09",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002101/AN202612081832492558.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "广东鸿图(002101)"
-        ],
-        "importance": 1,
-        "noticeType": "投资设立公司"
-      },
-      {
-        "title": "厦门港务:厦门港务发展股份有限公司关于部分募投项目实施主体股权结构变更的公告",
-        "summary": "厦门港务(000905)：厦门港务:厦门港务发展股份有限公司关于部分募投项目实施主体股权结构变更的公告",
-        "publishedAt": "2026-12-09",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000905/AN202612081832492394.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "厦门港务(000905)"
-        ],
-        "importance": 1,
-        "noticeType": "变更募集资金投资项目"
-      },
-      {
-        "title": "周二（12月8日） 美联储隔夜逆回购协议（RRP）使用规模为4.81亿美元",
-        "summary": "周二（12月8日），美联储隔夜逆回购协议（RRP）使用规模为4.81亿美元。",
-        "publishedAt": "2026-12-09 02:22:23",
+        "title": "中金2027年美元展望：强美元或逐步退坡",
+        "summary": "【中金2027年美元展望：强美元或逐步退坡】中金公司研报指出，2027年美元指数仍受到美国相对利率和增长优势支撑，但这一优势可能逐步收窄，美元中枢面临下移压力。美国就业市场仍有韧性，核心服务通胀回落偏慢，AI投资继续支撑经济增长，美联储维持限制性利率的时间可能长于此前预期。但随着核心通胀逐步回落，额外加息预期存在回撤空间，高融资成本对住房、企业投资和居民消…",
+        "publishedAt": "2026-12-09 07:55:10",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612093950457694.html",
+        "url": "https://finance.eastmoney.com/a/202612093950630167.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
+          "AI算力",
+          "能源"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "印度公司将与加拿大公司共同投资 在渥太华附近建设一座价值50亿加元的数据中心",
+        "summary": "【印度公司将与加拿大公司共同投资 在渥太华附近建设一座价值50亿加元的数据中心】印度公司将与加拿大公司共同投资，在渥太华附近建设一座价值50亿加元的数据中心。",
+        "publishedAt": "2026-12-09 07:49:41",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612093950599188.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [
+          "AI算力"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "华泰证券：AI资产反弹中分化 关注国产算力与网络安全",
+        "summary": "【华泰证券：AI资产反弹中分化 关注国产算力与网络安全】华泰证券研报表示，过去两周，全球AI资产反弹，但上周五OpenAI ARR不及预期、英伟达治理问题再次扰动市场。配置上，反弹高斜率阶段或告一段落，行情持续性仍取决于产业和流动性预期变化，关注美国通胀数据、FOMC会议和重点科技公司财报：第一，优先关注超跌且逻辑强化的半导体设备等国产算力，国产先进制程与…",
+        "publishedAt": "2026-12-09 07:48:51",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612093950594742.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [
+          "半导体",
+          "AI算力",
           "金融"
         ],
         "tickers": [],
@@ -125966,20 +126012,6 @@
       {
         "title": "美国12月8日10年期国债竞拍-高收益率(%)",
         "summary": "美国12月8日10年期国债竞拍-高收益率(%)；公布 4.98，预期 nan，前值 5.02。",
-        "publishedAt": "2026-12-09 02:00",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月8日10年期国债竞拍-总金额(亿美元)",
-        "summary": "美国12月8日10年期国债竞拍-总金额(亿美元)；公布 390.0，预期 nan，前值 420.0。",
         "publishedAt": "2026-12-09 02:00",
         "source": "百度财经日历",
         "url": "",
@@ -126184,15 +126216,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-09 04:10:42",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 6 条；主题映射集中在 能源、金融、有色稀土。",
+        "generatedAt": "2026-12-09 07:59:59",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 4 条；主题映射集中在 能源、金融、AI算力。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为强，总仓位按75%-100%控制。",
               "主线候选：芯片概念、人工智能、机器人概念；首看 芯片概念 的前排承接和中军量能。",
-              "新闻/公告映射主题：能源、金融、有色稀土；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：能源、金融、AI算力；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -126223,7 +126255,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-09 04:09:53",
+        "generatedAt": "2026-12-09 07:59:13",
         "summary": "上午情绪分 100，涨停 108 家，跌停 4 家，炸板 25 家，连板 13 家，最高 4 板。",
         "sections": [
           {
@@ -126262,7 +126294,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-09 04:09:53",
+        "generatedAt": "2026-12-09 07:59:13",
         "summary": "市场温度 强，情绪周期偏发酵。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
