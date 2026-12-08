@@ -1,8 +1,8 @@
 {
   "meta": {
-    "tradeDate": "2026-12-08",
-    "phase": "盘后复盘",
-    "generatedAt": "2026-12-08 22:55:35",
+    "tradeDate": "2026-12-09",
+    "phase": "盘中快照",
+    "generatedAt": "2026-12-09 04:09:53",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -124498,7 +124498,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "强",
@@ -124661,63 +124662,124 @@
     ]
   },
   "newsBrief": {
-    "tradeDate": "2026-12-08",
-    "generatedAt": "2026-12-08 22:56:47",
+    "tradeDate": "2026-12-09",
+    "generatedAt": "2026-12-09 04:10:42",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
-    "errors": [
-      "notices: (\"Connection broken: BrokenPipeError(32, 'Broken pipe')\", BrokenPipeError(32, 'Broken pipe'))",
-      "macro-calendar: cannot convert float NaN to integer"
-    ],
-    "summary": "已抓取 16 条新闻/公告/日历事件，催化 0 条，风险 5 条；主题映射集中在 汽车链、AI算力、半导体。",
+    "errors": [],
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 6 条；主题映射集中在 能源、金融、有色稀土。",
     "themes": [
       {
-        "name": "汽车链",
-        "score": 10,
-        "isFocusBoard": false
-      },
-      {
-        "name": "AI算力",
-        "score": 8,
-        "isFocusBoard": false
-      },
-      {
-        "name": "半导体",
-        "score": 6,
+        "name": "能源",
+        "score": 13,
         "isFocusBoard": false
       },
       {
         "name": "金融",
-        "score": 2,
+        "score": 7,
         "isFocusBoard": false
       },
       {
         "name": "有色稀土",
-        "score": 2,
+        "score": 3,
         "isFocusBoard": false
       },
       {
-        "name": "新能源",
-        "score": 2,
-        "isFocusBoard": false
-      },
-      {
-        "name": "能源",
-        "score": 2,
-        "isFocusBoard": false
-      },
-      {
-        "name": "医药",
+        "name": "半导体",
         "score": 2,
         "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "米兰上市的Stellantis股价下跌4.6% 创该集团成立以来最低水平",
-        "summary": "米兰上市的Stellantis股价下跌4.6%，报每股2.99欧元，跌破3欧元关口，创该集团成立以来最低水平。",
-        "publishedAt": "2026-12-08 22:53:29",
+        "title": "亚泰集团:吉林亚泰(集团)股份有限公司关于累计诉讼、仲裁的补充公告",
+        "summary": "亚泰集团(600881)：亚泰集团:吉林亚泰(集团)股份有限公司关于累计诉讼、仲裁的补充公告",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600881/AN202612081832494368.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "亚泰集团(600881)"
+        ],
+        "importance": 1,
+        "noticeType": "诉讼仲裁"
+      },
+      {
+        "title": "ST百利:关于债务豁免事项的公告",
+        "summary": "ST百利(603959)：ST百利:关于债务豁免事项的公告",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/603959/AN202612081832492947.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "ST百利(603959)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
+      },
+      {
+        "title": "保龄宝:股票交易异常波动公告",
+        "summary": "保龄宝(002286)：保龄宝:股票交易异常波动公告",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002286/AN202612081832492567.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "保龄宝(002286)"
+        ],
+        "importance": 1,
+        "noticeType": "股票交易异常波动"
+      },
+      {
+        "title": "保龄宝:关于最近五年被证券监管部门和交易所采取监管措施或处罚情况的公告",
+        "summary": "保龄宝(002286)：保龄宝:关于最近五年被证券监管部门和交易所采取监管措施或处罚情况的公告",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002286/AN202612081832492579.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "保龄宝(002286)"
+        ],
+        "importance": 1,
+        "noticeType": "处罚"
+      },
+      {
+        "title": "厦门港务:《厦门港务发展股份有限公司关于与福建省港口集团财务有限公司开展金融业务的风险处置预案》",
+        "summary": "厦门港务(000905)：厦门港务:《厦门港务发展股份有限公司关于与福建省港口集团财务有限公司开展金融业务的风险处置预案》",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/000905/AN202612081832492378.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "厦门港务(000905)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
+      },
+      {
+        "title": "据报道，美国监管机构维持对花旗集团的整改令 令其业务转型计划受挫",
+        "summary": "据报道，美国监管机构维持对花旗集团的整改令，令其业务转型计划受挫。",
+        "publishedAt": "2026-12-09 03:30:12",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612083950423862.html",
+        "url": "https://finance.eastmoney.com/a/202612093950461225.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
@@ -124727,94 +124789,126 @@
         "noticeType": ""
       },
       {
-        "title": "美股高开高走 纳指涨幅扩大至1%",
-        "summary": "【美股高开高走 纳指涨幅扩大至1%】美股涨幅扩大，道琼斯指数涨0.33%，标普500指数涨0.65%，纳斯达克综合指数涨1.09%。苹果股价上涨1.01%，谷歌-A股价上涨0.63%，微软股价上涨3.54%，英伟达股价上涨0.79%，亚马逊股价上涨2.37%，台积电股价上涨1.48%，Meta股价上涨2.8%，博通股价上涨1.06%，特斯拉股价下跌2.54…",
-        "publishedAt": "2026-12-08 22:51:32",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612083950423210.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [
-          "半导体",
-          "AI算力",
-          "汽车链"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "Cogent Biosciences股价下跌31.5%",
-        "summary": "Cogent Biosciences股价盘初下跌31.5%。",
-        "publishedAt": "2026-12-08 22:38:37",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612083950415019.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
+        "title": "五矿资本:五矿资本股份有限公司关于子公司拟与专业机构合作设立投资基金暨关联交易的公告",
+        "summary": "五矿资本(600390)：五矿资本:五矿资本股份有限公司关于子公司拟与专业机构合作设立投资基金暨关联交易的公告",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600390/AN202612081832493504.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
         "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "特斯拉股价下跌2.8% 上一交易日跌幅超过10%",
-        "summary": "12月8日，特斯拉股价下跌2.8%，上一交易日跌幅超过10%。",
-        "publishedAt": "2026-12-08 22:33:35",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612083950411746.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [
-          "汽车链"
+        "tickers": [
+          "五矿资本(600390)"
         ],
-        "tickers": [],
         "importance": 1,
-        "noticeType": ""
+        "noticeType": "投资设立公司"
       },
       {
-        "title": "美股纳指高开0.3% 芯片股小幅反弹",
-        "summary": "【美股纳指高开0.3% 芯片股小幅反弹】美股三大指数集体高开，道琼斯指数涨0.30%，标普500指数涨0.25%，纳斯达克综合指数涨0.31%。芯片股反弹，海力士涨超2%，拉姆研究、美光科技、AMD、ARM、英特尔、应用材料涨超1%。美股“科技七巨头”多数上涨，苹果股价上涨0.11%，谷歌-C股价上涨0.57%，微软股价上涨1.42%，英伟达股价上涨0.5…",
-        "publishedAt": "2026-12-08 22:30:21",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612083950407644.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [
-          "半导体",
-          "AI算力",
-          "汽车链"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "微软股价上涨3.1%，报472.915美元/股，总市值报3.51万亿美元",
-        "summary": "12月8日盘初，微软股价上涨3.1%，报472.915美元/股，总市值报3.51万亿美元。",
-        "publishedAt": "2026-12-08 22:44:46",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612083950419515.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
+        "title": "传音控股:传音控股2026年A股限制性股票激励计划(草案)摘要",
+        "summary": "传音控股(688036)：传音控股:传音控股2026年A股限制性股票激励计划(草案)摘要",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688036/AN202612081832492515.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
         "themes": [],
-        "tickers": [],
+        "tickers": [
+          "传音控股(688036)"
+        ],
         "importance": 1,
-        "noticeType": ""
+        "noticeType": "股权激励计划摘要"
       },
       {
-        "title": "美国银行全球研究将贝莱德目标价从1313美元上调至1446美元",
-        "summary": "美国银行全球研究将贝莱德目标价从1313美元上调至1446美元。",
-        "publishedAt": "2026-12-08 22:43:56",
+        "title": "传音控股:传音控股2026年A股限制性股票激励计划首次授予激励对象名单",
+        "summary": "传音控股(688036)：传音控股:传音控股2026年A股限制性股票激励计划首次授予激励对象名单",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688036/AN202612081832492514.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "传音控股(688036)"
+        ],
+        "importance": 1,
+        "noticeType": "股权激励对象名单"
+      },
+      {
+        "title": "保龄宝:关于本次向特定对象发行A股股票不存在直接或通过利益相关方向参与认购的投资者提供财务资助或补偿的公告",
+        "summary": "保龄宝(002286)：保龄宝:关于本次向特定对象发行A股股票不存在直接或通过利益相关方向参与认购的投资者提供财务资助或补偿的公告",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002286/AN202612081832492574.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "保龄宝(002286)"
+        ],
+        "importance": 1,
+        "noticeType": "获得补贴（资助）"
+      },
+      {
+        "title": "传音控股:传音控股2026年A股限制性股票激励计划(草案)",
+        "summary": "传音控股(688036)：传音控股:传音控股2026年A股限制性股票激励计划(草案)",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688036/AN202612081832492509.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "传音控股(688036)"
+        ],
+        "importance": 1,
+        "noticeType": "股权激励计划"
+      },
+      {
+        "title": "广东鸿图:关于参与投资设立创新基金暨关联交易的公告",
+        "summary": "广东鸿图(002101)：广东鸿图:关于参与投资设立创新基金暨关联交易的公告",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002101/AN202612081832492558.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "广东鸿图(002101)"
+        ],
+        "importance": 1,
+        "noticeType": "投资设立公司"
+      },
+      {
+        "title": "厦门港务:厦门港务发展股份有限公司关于部分募投项目实施主体股权结构变更的公告",
+        "summary": "厦门港务(000905)：厦门港务:厦门港务发展股份有限公司关于部分募投项目实施主体股权结构变更的公告",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/000905/AN202612081832492394.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "厦门港务(000905)"
+        ],
+        "importance": 1,
+        "noticeType": "变更募集资金投资项目"
+      },
+      {
+        "title": "周二（12月8日） 美联储隔夜逆回购协议（RRP）使用规模为4.81亿美元",
+        "summary": "周二（12月8日），美联储隔夜逆回购协议（RRP）使用规模为4.81亿美元。",
+        "publishedAt": "2026-12-09 02:22:23",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612083950419177.html",
+        "url": "https://finance.eastmoney.com/a/202612093950457694.html",
         "category": "market",
         "credibility": "公开快讯",
-        "impact": "中性",
+        "impact": "催化",
         "themes": [
           "金融"
         ],
@@ -124823,145 +124917,63 @@
         "noticeType": ""
       },
       {
-        "title": "美国财政部长贝森特表示：伊朗目前没有石油在海上运输或等待出售 并称伊朗的收入已“大幅崩塌”",
-        "summary": "美国财政部长贝森特表示，伊朗目前没有石油在海上运输或等待出售，并称伊朗的收入已“大幅崩塌”。",
-        "publishedAt": "2026-12-08 22:42:53",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612083950419375.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "航发控制：大股东拟向一致行动人转让不超2630万股",
-        "summary": "【航发控制：大股东拟向一致行动人转让不超2630万股】航发控制(000738.SZ)公告称，公司持股5%以上股东中国航发南方工业有限公司拟向其一致行动人中国航发资产管理有限公司转让公司股份不超过2630万股，占公司总股本的1.9997%。",
-        "publishedAt": "2026-12-08 22:36:30",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612083950412332.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "南非黄金生产商金田撤回了此前提出的收购澳大利亚黄金矿业公司Northern Star的改进版报价",
-        "summary": "南非黄金生产商金田撤回了此前提出的收购澳大利亚黄金矿业公司Northern Star的改进版报价。",
-        "publishedAt": "2026-12-08 22:34:50",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612083950412149.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
+        "title": "美国12月EIA月报预估-当年布伦特原油价格(美元/桶)",
+        "summary": "美国12月EIA月报预估-当年布伦特原油价格(美元/桶)；公布 96.44，预期 nan，前值 97.44。",
+        "publishedAt": "2026-12-09 01:00",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "11月乘用车零售销量榜新能源车包揽九席 仅一款燃油车挤进前十",
-        "summary": "【11月乘用车零售销量榜新能源车包揽九席 仅一款燃油车挤进前十】“11月，全国乘用车市场总量持续承压，‘燃油加速萎缩、新能源韧性领跑’成为市场主线。”12月8日，中国汽车流通协会乘联分会负责人崔东树表示，11月，我国新能源乘用车零售渗透率超过70%，成为中国车市的绝对主力。",
-        "publishedAt": "2026-12-08 22:32:19",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612083950301275.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [
-          "新能源",
-          "汽车链",
           "能源"
         ],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "美股存储板块盘初普涨 美光涨1.29%",
-        "summary": "【美股存储板块盘初普涨，美光涨1.29%】12月8日，美股存储板块盘初普涨，美光涨1.29%，闪迪涨1.33%，SK海力士涨2.59%，西部数据涨0.79%，希捷科技涨0.15%。",
-        "publishedAt": "2026-12-08 22:31:37",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612083950406981.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
+        "title": "美国12月EIA月报预估-当年WTI原油价格(美元/桶)",
+        "summary": "美国12月EIA月报预估-当年WTI原油价格(美元/桶)；公布 87.0，预期 nan，前值 88.29。",
+        "publishedAt": "2026-12-09 01:00",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [
-          "半导体"
+          "能源"
         ],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "全球AI代码工具市场规模预计2030年达220.6亿美元 年复合增长率为23.6%",
-        "summary": "【全球AI代码工具市场规模预计2030年达220.6亿美元 年复合增长率为23.6%】The Business Research Company发布报告称，全球人工智能代码工具市场规模预计将从2026年的94.5亿美元增至2030年的220.6亿美元，2026年至2030年复合年增长率为23.6%。报告称，生成式AI技术发展、AI代码工具与DevOps及持…",
-        "publishedAt": "2026-12-08 22:27:05",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612083950404048.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [
-          "AI算力"
-        ],
+        "title": "美国12月8日10年期国债竞拍-高收益率(%)",
+        "summary": "美国12月8日10年期国债竞拍-高收益率(%)；公布 4.98，预期 nan，前值 5.02。",
+        "publishedAt": "2026-12-09 02:00",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "朱忠明会见国际汽车运动联合会主席苏拉耶姆",
-        "summary": "【朱忠明会见国际汽车运动联合会主席苏拉耶姆】据上海发布消息，上海市市长朱忠明今天（12月8日）会见了国际汽车运动联合会主席苏拉耶姆一行。",
-        "publishedAt": "2026-12-08 22:20:40",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612083950394843.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [
-          "汽车链"
-        ],
+        "title": "美国12月8日10年期国债竞拍-总金额(亿美元)",
+        "summary": "美国12月8日10年期国债竞拍-总金额(亿美元)；公布 390.0，预期 nan，前值 420.0。",
+        "publishedAt": "2026-12-09 02:00",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
         "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "全球数据中心变压器市场规模预计2031年达107亿美元 年复合增长率为13.9%",
-        "summary": "【全球数据中心变压器市场规模预计2031年达107亿美元 年复合增长率为13.9%】MarketsandMarkets发布报告称，全球数据中心变压器市场规模预计将从2026年的55.9亿美元增至2031年的107.2亿美元，2026年至2031年复合年增长率为13.9%。",
-        "publishedAt": "2026-12-08 22:18:35",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612083950395734.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [
-          "AI算力"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "全球医药服务外包市场规模预计2032年达1522亿美元 年复合增长率为7.82%",
-        "summary": "【全球医药服务外包市场规模预计2032年达1522亿美元 年复合增长率为7.82%】360 iResearch发布报告称，全球医药服务外包市场规模预计将从2026年的954.7亿美元增至2032年的1521.6亿美元，2026年至2032年复合年增长率为7.82%。",
-        "publishedAt": "2026-12-08 22:17:50",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612083950395167.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [
-          "医药"
-        ],
-        "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       }
     ]
@@ -125144,7 +125156,7 @@
     }
   ],
   "reports": {
-    "active": "post-market",
+    "active": "noon",
     "marketLevel": "强",
     "emotionCycle": "发酵",
     "positionRule": {
@@ -125157,15 +125169,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-08 22:56:47",
-        "summary": "已抓取 16 条新闻/公告/日历事件，催化 0 条，风险 5 条；主题映射集中在 汽车链、AI算力、半导体。",
+        "generatedAt": "2026-12-09 04:10:42",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 6 条；主题映射集中在 能源、金融、有色稀土。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为强，总仓位按75%-100%控制。",
               "主线候选：芯片概念、人工智能、机器人概念；首看 芯片概念 的前排承接和中军量能。",
-              "新闻/公告映射主题：汽车链、AI算力、半导体；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：能源、金融、有色稀土；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -125196,7 +125208,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-08 22:55:35",
+        "generatedAt": "2026-12-09 04:09:53",
         "summary": "上午情绪分 100，涨停 108 家，跌停 4 家，炸板 25 家，连板 13 家，最高 4 板。",
         "sections": [
           {
@@ -125235,7 +125247,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-08 22:55:35",
+        "generatedAt": "2026-12-09 04:09:53",
         "summary": "市场温度 强，情绪周期偏发酵。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
@@ -125261,7 +125273,7 @@
               "今日炸板 25 只，追高前先看前排封单和回封质量。",
               "今日跌停 4 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 人工智能，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：米兰上市的Stellantis股价下跌4.6% 创该集团成立以来最低水平；美股高开高走 纳指涨幅扩大至1%。",
+              "新闻/公告风险：亚泰集团:吉林亚泰(集团)股份有限公司关于累计诉讼、仲裁的补充公告；ST百利:关于债务豁免事项的公告。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
