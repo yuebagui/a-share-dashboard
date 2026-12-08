@@ -1,10 +1,12 @@
 {
   "meta": {
     "tradeDate": "2026-12-08",
-    "phase": "盘中快照",
+    "phase": "盘前简报",
     "generatedAt": "2026-12-08 10:59:57",
     "source": "akshare: eastmoney/ths public data",
-    "errors": []
+    "errors": [],
+    "marketGeneratedAt": "2026-12-08 10:59:57",
+    "lastNewsAt": "2026-12-08 19:10:13"
   },
   "indices": [
     {
@@ -85021,152 +85023,115 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-08",
-    "generatedAt": "2026-12-08 11:01:47",
+    "generatedAt": "2026-12-08 19:10:13",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [
       "macro-calendar: cannot convert float NaN to integer"
     ],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 4 条；主题映射集中在 有色稀土、金融、AI算力。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 16 条，风险 2 条；主题映射集中在 金融、半导体、能源。",
     "themes": [
       {
-        "name": "有色稀土",
-        "score": 23,
+        "name": "金融",
+        "score": 12,
         "isFocusBoard": false
       },
       {
-        "name": "金融",
-        "score": 11,
+        "name": "半导体",
+        "score": 10,
+        "isFocusBoard": false
+      },
+      {
+        "name": "能源",
+        "score": 5,
         "isFocusBoard": false
       },
       {
         "name": "AI算力",
-        "score": 6,
+        "score": 5,
         "isFocusBoard": false
       },
       {
-        "name": "军工",
-        "score": 4,
+        "name": "新能源",
+        "score": 3,
         "isFocusBoard": false
       },
       {
-        "name": "机器人",
-        "score": 2,
-        "isFocusBoard": false
-      },
-      {
-        "name": "汽车链",
-        "score": 2,
-        "isFocusBoard": false
-      },
-      {
-        "name": "医药",
+        "name": "有色稀土",
         "score": 2,
         "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "ST东时:关于股票交易异常波动公告",
-        "summary": "ST东时(603377)：ST东时:关于股票交易异常波动公告",
+        "title": "ST惠伦:关于公司董事辞职的公告",
+        "summary": "ST惠伦(300460)：ST惠伦:关于公司董事辞职的公告",
         "publishedAt": "2026-12-08",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603377/AN202612071832458398.html",
+        "url": "https://data.eastmoney.com/notices/detail/300460/AN202612081832487785.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "ST东时(603377)"
+          "ST惠伦(300460)"
         ],
         "importance": 1,
-        "noticeType": "股票交易异常波动"
+        "noticeType": "高管人员任职变动"
       },
       {
-        "title": "日联科技:国泰海通证券股份有限公司关于日联科技集团股份有限公司发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函回复之核查意见",
-        "summary": "日联科技(688531)：日联科技:国泰海通证券股份有限公司关于日联科技集团股份有限公司发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函回复之核查意见",
+        "title": "ST银江:关于收到再审民事裁定书暨诉讼进展的公告",
+        "summary": "ST银江(300020)：ST银江:关于收到再审民事裁定书暨诉讼进展的公告",
         "publishedAt": "2026-12-08",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688531/AN202612071832457149.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "日联科技(688531)"
-        ],
-        "importance": 1,
-        "noticeType": "其他"
-      },
-      {
-        "title": "日联科技:日联科技集团股份有限公司关于发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函回复(修订稿)",
-        "summary": "日联科技(688531)：日联科技:日联科技集团股份有限公司关于发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函回复(修订稿)",
-        "publishedAt": "2026-12-08",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688531/AN202612071832457142.html",
+        "url": "https://data.eastmoney.com/notices/detail/300020/AN202612081832487587.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "日联科技(688531)"
+          "ST银江(300020)"
         ],
         "importance": 1,
-        "noticeType": "其他"
+        "noticeType": "诉讼仲裁"
       },
       {
-        "title": "房地产板块震荡拉升 光明地产涨停",
-        "summary": "【房地产板块震荡拉升 光明地产涨停】房地产板块震荡拉升，光明地产涨停，此前荣丰控股涨停，粤宏远A、合肥城建、滨江集团、特发服务、上海临港跟涨。消息面上，中共中央政治局12月7日召开会议，会议指出，推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场。统筹发展和安全，有序化解存量风险，有效防范增量风险。",
-        "publishedAt": "2026-12-08 10:48:09",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612083949867579.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "天顺风能:关于签订海工订单的自愿性公告",
-        "summary": "天顺风能(002531)：天顺风能:关于签订海工订单的自愿性公告",
+        "title": "宏裕包材:关于使用闲置自有资金购买理财产品的进展公告",
+        "summary": "宏裕包材(920274)：宏裕包材:关于使用闲置自有资金购买理财产品的进展公告",
         "publishedAt": "2026-12-08",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002531/AN202612081832465823.html",
+        "url": "https://data.eastmoney.com/notices/detail/920274/AN202612081832488065.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "天顺风能(002531)"
+          "宏裕包材(920274)"
         ],
         "importance": 1,
-        "noticeType": "签订协议"
+        "noticeType": "投资理财"
       },
       {
-        "title": "天海防务:关于通过司法途径处理控股股东重整业绩承诺事项的进展公告",
-        "summary": "天海防务(300008)：天海防务:关于通过司法途径处理控股股东重整业绩承诺事项的进展公告",
+        "title": "广信科技:股东首次增持股份暨增持计划实施进展公告",
+        "summary": "广信科技(920037)：广信科技:股东首次增持股份暨增持计划实施进展公告",
         "publishedAt": "2026-12-08",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300008/AN202612081832465802.html",
+        "url": "https://data.eastmoney.com/notices/detail/920037/AN202612081832488004.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "天海防务(300008)"
+          "广信科技(920037)"
         ],
         "importance": 1,
-        "noticeType": "重组进展公告"
+        "noticeType": "股东/实际控制人股份增持"
       },
       {
-        "title": "亿道信息:关于发行股份及支付现金购买资产并募集配套资金暨关联交易事项获得深圳证券交易所并购重组审核委员会审核通过的公告",
-        "summary": "亿道信息(001314)：亿道信息:关于发行股份及支付现金购买资产并募集配套资金暨关联交易事项获得深圳证券交易所并购重组审核委员会审核通过的公告",
+        "title": "花园生物:关于回购公司股份方案的公告",
+        "summary": "花园生物(300401)：花园生物:关于回购公司股份方案的公告",
         "publishedAt": "2026-12-08",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/001314/AN202612081832465646.html",
+        "url": "https://data.eastmoney.com/notices/detail/300401/AN202612081832487869.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
@@ -85174,197 +85139,216 @@
           "金融"
         ],
         "tickers": [
-          "亿道信息(001314)"
-        ],
-        "importance": 1,
-        "noticeType": "增发获准公告"
-      },
-      {
-        "title": "厦门钨业:中信证券股份有限公司关于厦门钨业股份有限公司部分募投项目调整实施地点、调整内部投资结构并延期的核查意见",
-        "summary": "厦门钨业(600549)：厦门钨业:中信证券股份有限公司关于厦门钨业股份有限公司部分募投项目调整实施地点、调整内部投资结构并延期的核查意见",
-        "publishedAt": "2026-12-08",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600549/AN202612071832458405.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "有色稀土",
-          "金融"
-        ],
-        "tickers": [
-          "厦门钨业(600549)"
-        ],
-        "importance": 1,
-        "noticeType": "保荐/核查意见"
-      },
-      {
-        "title": "厦门钨业:厦门钨业2026年限制性股票激励计划(草案修订稿)",
-        "summary": "厦门钨业(600549)：厦门钨业:厦门钨业2026年限制性股票激励计划(草案修订稿)",
-        "publishedAt": "2026-12-08",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600549/AN202612071832458421.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [
-          "厦门钨业(600549)"
-        ],
-        "importance": 1,
-        "noticeType": "股权激励计划"
-      },
-      {
-        "title": "厦门钨业:厦门钨业2026年限制性股票激励计划(草案修订稿)摘要公告",
-        "summary": "厦门钨业(600549)：厦门钨业:厦门钨业2026年限制性股票激励计划(草案修订稿)摘要公告",
-        "publishedAt": "2026-12-08",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600549/AN202612071832458423.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [
-          "厦门钨业(600549)"
-        ],
-        "importance": 1,
-        "noticeType": "股权激励计划摘要"
-      },
-      {
-        "title": "厦门钨业:厦门钨业关于部分募投项目调整实施地点、调整内部投资结构并延期的公告",
-        "summary": "厦门钨业(600549)：厦门钨业:厦门钨业关于部分募投项目调整实施地点、调整内部投资结构并延期的公告",
-        "publishedAt": "2026-12-08",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600549/AN202612071832458422.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [
-          "厦门钨业(600549)"
-        ],
-        "importance": 1,
-        "noticeType": "变更募集资金投资项目"
-      },
-      {
-        "title": "厦门钨业:厦门钨业2026年限制性股票激励计划授予激励对象名单(修订稿)",
-        "summary": "厦门钨业(600549)：厦门钨业:厦门钨业2026年限制性股票激励计划授予激励对象名单(修订稿)",
-        "publishedAt": "2026-12-08",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600549/AN202612071832458408.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [
-          "厦门钨业(600549)"
-        ],
-        "importance": 1,
-        "noticeType": "股权激励对象名单"
-      },
-      {
-        "title": "陕西旅游:关于以集中竞价交易方式回购股份方案的公告",
-        "summary": "陕西旅游(603402)：陕西旅游:关于以集中竞价交易方式回购股份方案的公告",
-        "publishedAt": "2026-12-08",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603402/AN202612071832456780.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "陕西旅游(603402)"
+          "花园生物(300401)"
         ],
         "importance": 1,
         "noticeType": "回购预案"
       },
       {
-        "title": "珠海航展开幕提振军工板块 军工ETF易方达涨2.02%",
-        "summary": "【珠海航展开幕提振军工板块 军工ETF易方达涨2.02%】截至2026年12月8日10时37分，军工ETF易方达（512560）早盘低开高走，开盘后快速回踩0.59元低点，随后震荡上行，最新价报0.606元，涨2.02%；今开0.593元，较昨收0.594元上涨0.012元，盘中最高触及0.608元，最低下探0.59元，日内波动幅度约3.03%，成交额约1…",
-        "publishedAt": "2026-12-08 10:56:39",
+        "title": "华骐环保:关于持股5%以上股东增持股份比例触及1%整数倍的公告",
+        "summary": "华骐环保(300929)：华骐环保:关于持股5%以上股东增持股份比例触及1%整数倍的公告",
+        "publishedAt": "2026-12-08",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300929/AN202612081832487871.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "华骐环保(300929)"
+        ],
+        "importance": 1,
+        "noticeType": "股东/实际控制人股份增持"
+      },
+      {
+        "title": "天健集团:关于延长深圳市天健(集团)股份有限公司2026年面向专业投资者公开发行可续期公司债券(第二期)簿记建档时间的公告",
+        "summary": "天健集团(000090)：天健集团:关于延长深圳市天健(集团)股份有限公司2026年面向专业投资者公开发行可续期公司债券(第二期)簿记建档时间的公告",
+        "publishedAt": "2026-12-08",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/000090/AN202612081832487787.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "天健集团(000090)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
+      },
+      {
+        "title": "豪江智能:关于首次回购公司股份的公告",
+        "summary": "豪江智能(301320)：豪江智能:关于首次回购公司股份的公告",
+        "publishedAt": "2026-12-08",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301320/AN202612081832487792.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "豪江智能(301320)"
+        ],
+        "importance": 1,
+        "noticeType": "回购实施公告"
+      },
+      {
+        "title": "美畅股份:关于回购公司股份方案的公告",
+        "summary": "美畅股份(300861)：美畅股份:关于回购公司股份方案的公告",
+        "publishedAt": "2026-12-08",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300861/AN202612081832487678.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "美畅股份(300861)"
+        ],
+        "importance": 1,
+        "noticeType": "回购预案"
+      },
+      {
+        "title": "台基股份:关于与专业投资机构共同投资暨关联交易的公告",
+        "summary": "台基股份(300046)：台基股份:关于与专业投资机构共同投资暨关联交易的公告",
+        "publishedAt": "2026-12-08",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300046/AN202612081832487656.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "台基股份(300046)"
+        ],
+        "importance": 1,
+        "noticeType": "投资设立公司"
+      },
+      {
+        "title": "美畅股份:回购股份报告书",
+        "summary": "美畅股份(300861)：美畅股份:回购股份报告书",
+        "publishedAt": "2026-12-08",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300861/AN202612081832487657.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "美畅股份(300861)"
+        ],
+        "importance": 1,
+        "noticeType": "回购报告书"
+      },
+      {
+        "title": "千岸科技:关于使用闲置自有资金购买理财产品的公告",
+        "summary": "千岸科技(920065)：千岸科技:关于使用闲置自有资金购买理财产品的公告",
+        "publishedAt": "2026-12-08",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920065/AN202612081832487498.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "千岸科技(920065)"
+        ],
+        "importance": 1,
+        "noticeType": "投资理财"
+      },
+      {
+        "title": "商务部副部长兼中华人民共和国国际贸易谈判副代表凌激与欧委会贸易和经济安全总司副总司长雷东内开展经贸磋商",
+        "summary": "【商务部副部长兼中华人民共和国国际贸易谈判副代表凌激与欧委会贸易和经济安全总司副总司长雷东内开展经贸磋商】12月7—8日，商务部副部长兼中华人民共和国国际贸易谈判副代表凌激带领中方团队，与欧委会贸易和经济安全总司副总司长雷东内带领的欧方团队在京开展了经贸磋商，为明年中欧贸易投资磋商机制第三次例会作准备。",
+        "publishedAt": "2026-12-08 19:04:54",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612083949870119.html",
+        "url": "https://finance.eastmoney.com/a/202612083950191020.html",
         "category": "market",
         "credibility": "公开快讯",
-        "impact": "中性",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "世界铂金投资协会：预计2026年铂供应过剩约15吨 预计明年转为短缺",
+        "summary": "【世界铂金投资协会：预计2026年铂供应过剩约15吨 预计明年转为短缺】21财经12月8日电，世界铂金投资协会亚太区总经理邓伟斌表示，2026年第三季度全球铂总供应同比下降6%，至53吨，主要受南非矿企年度检修的影响；总需求同比下降17%，至56吨，主要为首饰、投资需求走弱，预计2026年全球铂市场供应过剩约15吨。",
+        "publishedAt": "2026-12-08 19:04:00",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612083950192330.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "鲁信创投：拟9443万元向关联方转让泰华智慧14.07%股份",
+        "summary": "【鲁信创投：拟9443万元向关联方转让泰华智慧14.07%股份】鲁信创投(600783.SH)公告称，公司及全资子公司山东高新投拟向控股股东鲁信集团全资子公司鲁信新能源协议转让所持泰华智慧合计1695.60万股股份(占比14.07%)，交易金额合计9443.02万元。本次交易预计实现税前投资收益约9279.87万元。",
+        "publishedAt": "2026-12-08 19:00:32",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612083950188755.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
         "themes": [
-          "军工"
+          "新能源",
+          "能源"
         ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "铜价大涨近4% 工业有色ETF易方达涨2.65%",
-        "summary": "【铜价大涨近4% 工业有色ETF易方达涨2.65%】截至2026年12月8日10时36分，工业有色ETF易方达（159032）上涨2.65%，报0.659元，较昨收0.642元上涨0.017元。该ETF今日以0.640元低开，盘中最高触及0.661元，最低下探0.634元，区间振幅约4.21%，成交额约381.9万元，量能处于温和水平。早盘价格在低开后快速…",
-        "publishedAt": "2026-12-08 10:55:55",
+        "title": "速达股份：流体连接件产品暂时没有向半导体配套管路方向拓展的规划",
+        "summary": "【速达股份：流体连接件产品暂时没有向半导体配套管路方向拓展的规划】速达股份12月8日在投资者见面会上表示，公司流体连接件产品目前暂时没有向半导体配套管路方向拓展的规划；澳洲公司已经成立，经营团队正在组建、完善，煤机备件业务正在按计划有序推进。",
+        "publishedAt": "2026-12-08 18:51:54",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612083949869093.html",
+        "url": "https://finance.eastmoney.com/a/202612083950185264.html",
         "category": "market",
         "credibility": "公开快讯",
-        "impact": "中性",
+        "impact": "催化",
         "themes": [
-          "有色稀土"
+          "半导体"
         ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "有色板块早盘大涨 有色ETF易方达（560470）+3.05%",
-        "summary": "【有色板块早盘大涨 有色ETF易方达（560470）+3.05%】截至2026年12月8日10时36分，有色ETF易方达（560470）上涨3.05%，报0.675元；该ETF今开0.655元、昨收0.655元，盘中最高触及0.676元、最低下探0.652元，成交额约415.4万元，盘初震荡走高后最新价逼近日内高点。",
-        "publishedAt": "2026-12-08 10:55:09",
+        "title": "中科飞测：科创半导体ETF华夏12月1日至12月7日增持353.06万股 持股比例增至6%",
+        "summary": "【中科飞测：科创半导体ETF华夏12月1日至12月7日增持353.06万股 持股比例增至6%】中科飞测(688361.SH)公告称，公司于2026年12月8日收到华夏基金管理有限公司出具的《股份权益变动情况告知函》。华夏基金旗下科创半导体ETF华夏于2026年12月1日至12月7日通过集中竞价方式增持公司股份合计353.06万股，增持比例1%，变动后持股数…",
+        "publishedAt": "2026-12-08 18:50:55",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612083949868847.html",
+        "url": "https://finance.eastmoney.com/a/202612083950184887.html",
         "category": "market",
         "credibility": "公开快讯",
-        "impact": "中性",
+        "impact": "催化",
         "themes": [
-          "有色稀土"
+          "半导体"
         ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "英伟达、微软与OpenAI组建新联盟，推动AI智能体数据互通",
-        "summary": "【英伟达、微软与OpenAI组建新联盟，推动AI智能体数据互通】英伟达、微软和OpenAI正在组建一个新联盟，旨在推动不同人工智能智能体（AI Agent）之间的数据交换，使用户能够在不同智能体之间共享数据，从而降低相关技术的采用和管理难度。",
-        "publishedAt": "2026-12-08 10:50:54",
+        "title": "福龙马：无人环卫产品目前仍处于示范运营和小规模商业化阶段 销售占比较小",
+        "summary": "【福龙马：无人环卫产品目前仍处于示范运营和小规模商业化阶段 销售占比较小】福龙马(603686)12月8日在互动平台表示，公司无人环卫产品目前仍处于示范运营和小规模商业化阶段，销售占比较小，规模化应用尚需持续推进，受技术迭代、市场接受度、政策落地进度、行业竞争等因素影响，商业化推进存在不确定性。",
+        "publishedAt": "2026-12-08 18:48:00",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612083949867739.html",
+        "url": "https://finance.eastmoney.com/a/202612083950184627.html",
         "category": "market",
         "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [
-          "AI算力"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "极佳视界同日发布两款世界动作模型",
-        "summary": "【极佳视界同日发布两款世界动作模型】12月8日，极佳视界（GigaAI）发布两款世界动作模型（World Action Model，WAM）：通用具身大脑GigaBrain系列的新一代模型GigaBrain-0.8-WAM，以及面向机器人灵巧操作的GigaWorld-Policy-0.6。",
-        "publishedAt": "2026-12-08 10:50:00",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612083949867684.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [
-          "AI算力",
-          "机器人"
-        ],
+        "impact": "催化",
+        "themes": [],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
@@ -85465,7 +85449,7 @@
     }
   ],
   "reports": {
-    "active": "noon",
+    "active": "pre-market",
     "marketLevel": "中",
     "emotionCycle": "发酵",
     "positionRule": {
@@ -85478,15 +85462,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-08 11:01:47",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 4 条；主题映射集中在 有色稀土、金融、AI算力。",
+        "generatedAt": "2026-12-08 19:10:13",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 16 条，风险 2 条；主题映射集中在 金融、半导体、能源。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "主线候选：国企改革、贵金属、人工智能；首看 国企改革 的前排承接和中军量能。",
-              "新闻/公告映射主题：有色稀土、金融、AI算力；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、半导体、能源；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -85582,7 +85566,7 @@
               "今日炸板 13 只，追高前先看前排封单和回封质量。",
               "今日跌停 8 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 国企改革，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：ST东时:关于股票交易异常波动公告；日联科技:国泰海通证券股份有限公司关于日联科技集团股份有限公司发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函回复之核查意见。",
+              "新闻/公告风险：ST惠伦:关于公司董事辞职的公告；ST银江:关于收到再审民事裁定书暨诉讼进展的公告。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
