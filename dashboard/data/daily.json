@@ -1,10 +1,12 @@
 {
   "meta": {
     "tradeDate": "2026-12-09",
-    "phase": "盘中快照",
+    "phase": "盘前简报",
     "generatedAt": "2026-12-09 08:07:13",
     "source": "akshare: eastmoney/ths public data",
-    "errors": []
+    "errors": [],
+    "marketGeneratedAt": "2026-12-09 08:07:13",
+    "lastNewsAt": "2026-12-09 19:53:05"
   },
   "indices": [
     {
@@ -125679,125 +125681,94 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-09",
-    "generatedAt": "2026-12-09 08:07:58",
+    "generatedAt": "2026-12-09 19:53:05",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 6 条；主题映射集中在 金融、半导体、AI算力。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 14 条，风险 4 条；主题映射集中在 金融、AI算力、能源。",
     "themes": [
       {
         "name": "金融",
-        "score": 16,
+        "score": 13,
         "isFocusBoard": false
       },
       {
-        "name": "半导体",
-        "score": 16,
-        "isFocusBoard": true
-      },
-      {
         "name": "AI算力",
-        "score": 15,
+        "score": 9,
         "isFocusBoard": false
       },
       {
         "name": "能源",
-        "score": 14,
+        "score": 9,
         "isFocusBoard": false
       },
       {
         "name": "汽车链",
-        "score": 8,
+        "score": 6,
         "isFocusBoard": false
       },
       {
         "name": "有色稀土",
-        "score": 3,
-        "isFocusBoard": false
-      },
-      {
-        "name": "医药",
-        "score": 2,
-        "isFocusBoard": false
-      },
-      {
-        "name": "机器人",
-        "score": 2,
+        "score": 5,
         "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "亚泰集团:吉林亚泰(集团)股份有限公司关于累计诉讼、仲裁的补充公告",
-        "summary": "亚泰集团(600881)：亚泰集团:吉林亚泰(集团)股份有限公司关于累计诉讼、仲裁的补充公告",
+        "title": "ST豆神:关于全资孙公司签订算力服务合同的公告",
+        "summary": "ST豆神(300010)：ST豆神:关于全资孙公司签订算力服务合同的公告",
         "publishedAt": "2026-12-09",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600881/AN202612081832494368.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "亚泰集团(600881)"
-        ],
-        "importance": 1,
-        "noticeType": "诉讼仲裁"
-      },
-      {
-        "title": "ST百利:关于债务豁免事项的公告",
-        "summary": "ST百利(603959)：ST百利:关于债务豁免事项的公告",
-        "publishedAt": "2026-12-09",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603959/AN202612081832492947.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST百利(603959)"
-        ],
-        "importance": 1,
-        "noticeType": "其他"
-      },
-      {
-        "title": "保龄宝:股票交易异常波动公告",
-        "summary": "保龄宝(002286)：保龄宝:股票交易异常波动公告",
-        "publishedAt": "2026-12-09",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002286/AN202612081832492567.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "保龄宝(002286)"
-        ],
-        "importance": 1,
-        "noticeType": "股票交易异常波动"
-      },
-      {
-        "title": "保龄宝:关于最近五年被证券监管部门和交易所采取监管措施或处罚情况的公告",
-        "summary": "保龄宝(002286)：保龄宝:关于最近五年被证券监管部门和交易所采取监管措施或处罚情况的公告",
-        "publishedAt": "2026-12-09",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002286/AN202612081832492579.html",
+        "url": "https://data.eastmoney.com/notices/detail/300010/AN202612091832532302.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [
-          "金融"
+          "AI算力"
         ],
         "tickers": [
-          "保龄宝(002286)"
+          "ST豆神(300010)"
         ],
         "importance": 1,
-        "noticeType": "处罚"
+        "noticeType": "重大合同"
       },
       {
-        "title": "韩国KOSPI指数开盘下跌1.63%报5241.31点 日经225指数低开0.76%报59556.19点",
-        "summary": "【韩国KOSPI指数开盘下跌1.63%报5241.31点 日经225指数低开0.76%报59556.19点】韩国KOSPI指数开盘下跌1.63%报5241.31点；日经225指数低开0.76%报59556.19点。",
-        "publishedAt": "2026-12-09 08:00:58",
+        "title": "荣盛石化：拟使用不超45亿元自有资金进行投资理财",
+        "summary": "【荣盛石化：拟使用不超45亿元自有资金进行投资理财】荣盛石化(002493.SZ)公告称，公司董事会审议通过议案，同意公司及子公司拟使用不超过45亿元自有资金进行投资理财，主要投资于安全性高、流动性好、风险较低的金融产品。额度使用期限为自董事会审议通过之日起12个月内，可滚动循环使用。本次投资理财事项无需提交股东会审议，不构成关联交易。",
+        "publishedAt": "2026-12-09 19:48:17",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612093950685181.html",
+        "url": "https://finance.eastmoney.com/a/202612093951301436.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "上交所召开市场专家座谈会：会同有关方面抓紧研究出台更多增量政策",
+        "summary": "【上交所召开市场专家座谈会：会同有关方面抓紧研究出台更多增量政策】12月9日，上交所召开市场专家座谈会，与证券公司、基金公司、保险公司、外资机构及专家学者代表深入交流，就当前资本市场形势充分听取意见建议。上交所相关负责人表示，将认真贯彻党的二十届五中全会精神和中共中央政治局会议精神，积极落实国务院常务会议要求，按照中国证监会统一部署，坚持以防风险、强监管、…",
+        "publishedAt": "2026-12-09 19:24:08",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612093951280112.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "*ST亿晶：股票收盘价首次低于1元 面临终止上市风险",
+        "summary": "【*ST亿晶：股票收盘价首次低于1元 面临终止上市风险】*ST亿晶(600537.SH)公告称，公司股票于2026年12月9日收盘价为0.90元/股，首次低于1元。根据相关规定，若连续20个交易日收盘价均低于1元，公司股票可能被终止上市。",
+        "publishedAt": "2026-12-09 19:14:09",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612093951275530.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
@@ -125807,16 +125778,212 @@
         "noticeType": ""
       },
       {
-        "title": "花旗下调韩国股市Kospi指数目标 指盈利增长不确定性加剧",
-        "summary": "【花旗下调韩国股市Kospi指数目标 指盈利增长不确定性加剧】花旗预计韩国股市Kospi指数2027年将达到7500点，低于此前设定的今年达到10000点的目标，理由是明年及以后盈利增长面临的“不确定性加剧”。花旗分析师在报告中表示，鉴于盈利前景具有吸引力以及供应短缺局面持续，仍较其他板块更看好存储芯片板块，认为近期存储芯片价格下跌并不意味着半导体行业上行…",
-        "publishedAt": "2026-12-09 07:58:03",
+        "title": "周大生:2026年12月9日投资者关系活动记录表",
+        "summary": "周大生(002867)：周大生:2026年12月9日投资者关系活动记录表",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002867/AN202612091832527486.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "周大生(002867)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "盛邦安全:远江盛邦安全科技集团股份有限公司2026年12月8日投资者关系活动记录表",
+        "summary": "盛邦安全(688651)：盛邦安全:远江盛邦安全科技集团股份有限公司2026年12月8日投资者关系活动记录表",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688651/AN202612091832524615.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "盛邦安全(688651)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "上声电子:2026-005投资者关系活动记录表26-12-08",
+        "summary": "上声电子(688533)：上声电子:2026-005投资者关系活动记录表26-12-08",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688533/AN202612091832523640.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "上声电子(688533)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "康力电梯:2026年12月8日投资者关系活动记录表",
+        "summary": "康力电梯(002367)：康力电梯:2026年12月8日投资者关系活动记录表",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002367/AN202612091832516333.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "康力电梯(002367)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "光大同创:北京市中伦(上海)律师事务所关于中证中小投资者服务中心有限责任公司公开征集深圳光大同创新材料股份有限公司表决权的法律意见书",
+        "summary": "光大同创(301387)：光大同创:北京市中伦(上海)律师事务所关于中证中小投资者服务中心有限责任公司公开征集深圳光大同创新材料股份有限公司表决权的法律意见书",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301387/AN202612091832532260.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "光大同创(301387)"
+        ],
+        "importance": 1,
+        "noticeType": "法律意见书"
+      },
+      {
+        "title": "杰锋动力:投资者关系活动记录表",
+        "summary": "杰锋动力(920269)：杰锋动力:投资者关系活动记录表",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920269/AN202612091832532089.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "杰锋动力(920269)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "莫森泰克:关于调整募集资金投资项目拟投入募集资金金额的公告",
+        "summary": "莫森泰克(920162)：莫森泰克:关于调整募集资金投资项目拟投入募集资金金额的公告",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920162/AN202612091832531730.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "莫森泰克(920162)"
+        ],
+        "importance": 1,
+        "noticeType": "变更募集资金投资项目"
+      },
+      {
+        "title": "莫森泰克:国投证券股份有限公司关于芜湖莫森泰克汽车科技股份有限公司调整募集资金投资项目拟投入募集资金金额的核查意见",
+        "summary": "莫森泰克(920162)：莫森泰克:国投证券股份有限公司关于芜湖莫森泰克汽车科技股份有限公司调整募集资金投资项目拟投入募集资金金额的核查意见",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920162/AN202612091832531738.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "汽车链",
+          "金融"
+        ],
+        "tickers": [
+          "莫森泰克(920162)"
+        ],
+        "importance": 1,
+        "noticeType": "保荐/核查意见"
+      },
+      {
+        "title": "莫森泰克:关于控股股东首次增持股份暨增持股份计划实施进展公告",
+        "summary": "莫森泰克(920162)：莫森泰克:关于控股股东首次增持股份暨增持股份计划实施进展公告",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920162/AN202612091832531733.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "莫森泰克(920162)"
+        ],
+        "importance": 1,
+        "noticeType": "股东/实际控制人股份增持"
+      },
+      {
+        "title": "莫森泰克:关于芜湖莫森泰克汽车科技股份有限公司以自筹资金预先投入募集资金投资项目和支付发行费用的鉴证报告",
+        "summary": "莫森泰克(920162)：莫森泰克:关于芜湖莫森泰克汽车科技股份有限公司以自筹资金预先投入募集资金投资项目和支付发行费用的鉴证报告",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920162/AN202612091832531739.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "汽车链"
+        ],
+        "tickers": [
+          "莫森泰克(920162)"
+        ],
+        "importance": 1,
+        "noticeType": "保荐/核查意见"
+      },
+      {
+        "title": "莫森泰克:关于使用闲置募集资金进行现金管理公告",
+        "summary": "莫森泰克(920162)：莫森泰克:关于使用闲置募集资金进行现金管理公告",
+        "publishedAt": "2026-12-09",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920162/AN202612091832531731.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "莫森泰克(920162)"
+        ],
+        "importance": 1,
+        "noticeType": "投资理财"
+      },
+      {
+        "title": "9天5板神州信息：没有“抗量子密码”“后量子密码”等领域的在手订单、技术储备、人才储备、战略合作或技术研发",
+        "summary": "【9天5板神州信息：没有“抗量子密码”“后量子密码”等领域的在手订单、技术储备、人才储备、战略合作或技术研发】神州信息(000555.SZ)公告称，目前，公司聚焦于金融科技业务，主要为银行客户提供软件技术开发及解决方案服务。公司关注到近期市场及公共传媒对“抗量子密码”“后量子密码（PQC）”等概念关注度较高，经公司核查，截至本公告披露日，公司没有上述领域的…",
+        "publishedAt": "2026-12-09 19:46:28",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612093950659068.html",
+        "url": "https://finance.eastmoney.com/a/202612093951300914.html",
         "category": "market",
         "credibility": "公开快讯",
-        "impact": "风险",
+        "impact": "催化",
         "themes": [
-          "半导体",
+          "金融"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "润泽科技：拟出资5.15亿元参与投资产业基金",
+        "summary": "【润泽科技：拟出资5.15亿元参与投资产业基金】润泽科技(300442.SZ)公告称，为抢抓算力产业发展机遇，依托专业机构投研能力及产业资源优势，深度布局算力产业链上下游，公司拟作为有限合伙人以自有资金认缴出资5.15亿元，参与投资深圳市红土星舰二号私募股权投资基金合伙企业，占基金首次募集时认缴出资总额的23.83%。该基金目标认缴出资总额30.95亿元，…",
+        "publishedAt": "2026-12-09 19:20:16",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612093951279913.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [
           "AI算力"
         ],
         "tickers": [],
@@ -125824,204 +125991,19 @@
         "noticeType": ""
       },
       {
-        "title": "慧博云通:关于发行股份购买资产并募集配套资金暨关联交易事项获得深圳证券交易所并购重组审核委员会审核通过的公告",
-        "summary": "慧博云通(301316)：慧博云通:关于发行股份购买资产并募集配套资金暨关联交易事项获得深圳证券交易所并购重组审核委员会审核通过的公告",
-        "publishedAt": "2026-12-09",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301316/AN202612091832501400.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "慧博云通(301316)"
-        ],
-        "importance": 1,
-        "noticeType": "增发获准公告"
-      },
-      {
-        "title": "关于邦迪智能科技(上海)股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
-        "summary": "邦迪智能(A26251)：关于邦迪智能科技(上海)股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
-        "publishedAt": "2026-12-09",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/A26251/AN202612091832495338.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "邦迪智能(A26251)"
-        ],
-        "importance": 1,
-        "noticeType": "辅导工作总结报告"
-      },
-      {
-        "title": "关于福建富兰光学股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
-        "summary": "富兰光学(A26252)：关于福建富兰光学股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
-        "publishedAt": "2026-12-09",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/A26252/AN202612091832495339.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "富兰光学(A26252)"
-        ],
-        "importance": 1,
-        "noticeType": "辅导工作总结报告"
-      },
-      {
-        "title": "五矿资本:五矿资本股份有限公司关于子公司拟与专业机构合作设立投资基金暨关联交易的公告",
-        "summary": "五矿资本(600390)：五矿资本:五矿资本股份有限公司关于子公司拟与专业机构合作设立投资基金暨关联交易的公告",
-        "publishedAt": "2026-12-09",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600390/AN202612081832493504.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "五矿资本(600390)"
-        ],
-        "importance": 1,
-        "noticeType": "投资设立公司"
-      },
-      {
-        "title": "传音控股:传音控股2026年A股限制性股票激励计划(草案)摘要",
-        "summary": "传音控股(688036)：传音控股:传音控股2026年A股限制性股票激励计划(草案)摘要",
-        "publishedAt": "2026-12-09",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688036/AN202612081832492515.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "传音控股(688036)"
-        ],
-        "importance": 1,
-        "noticeType": "股权激励计划摘要"
-      },
-      {
-        "title": "传音控股:传音控股2026年A股限制性股票激励计划首次授予激励对象名单",
-        "summary": "传音控股(688036)：传音控股:传音控股2026年A股限制性股票激励计划首次授予激励对象名单",
-        "publishedAt": "2026-12-09",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688036/AN202612081832492514.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "传音控股(688036)"
-        ],
-        "importance": 1,
-        "noticeType": "股权激励对象名单"
-      },
-      {
-        "title": "保龄宝:关于本次向特定对象发行A股股票不存在直接或通过利益相关方向参与认购的投资者提供财务资助或补偿的公告",
-        "summary": "保龄宝(002286)：保龄宝:关于本次向特定对象发行A股股票不存在直接或通过利益相关方向参与认购的投资者提供财务资助或补偿的公告",
-        "publishedAt": "2026-12-09",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002286/AN202612081832492574.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "保龄宝(002286)"
-        ],
-        "importance": 1,
-        "noticeType": "获得补贴（资助）"
-      },
-      {
-        "title": "传音控股:传音控股2026年A股限制性股票激励计划(草案)",
-        "summary": "传音控股(688036)：传音控股:传音控股2026年A股限制性股票激励计划(草案)",
-        "publishedAt": "2026-12-09",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688036/AN202612081832492509.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "传音控股(688036)"
-        ],
-        "importance": 1,
-        "noticeType": "股权激励计划"
-      },
-      {
-        "title": "中金2027年美元展望：强美元或逐步退坡",
-        "summary": "【中金2027年美元展望：强美元或逐步退坡】中金公司研报指出，2027年美元指数仍受到美国相对利率和增长优势支撑，但这一优势可能逐步收窄，美元中枢面临下移压力。美国就业市场仍有韧性，核心服务通胀回落偏慢，AI投资继续支撑经济增长，美联储维持限制性利率的时间可能长于此前预期。但随着核心通胀逐步回落，额外加息预期存在回撤空间，高融资成本对住房、企业投资和居民消…",
-        "publishedAt": "2026-12-09 07:55:10",
+        "title": "中证协召开投资银行专业委员会全体会议",
+        "summary": "【中证协召开投资银行专业委员会全体会议】中国证券业协会投资银行专业委员会全体会议2026年11月27日在北京召开。",
+        "publishedAt": "2026-12-09 19:18:28",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612093950630167.html",
+        "url": "https://finance.eastmoney.com/a/202612093951277987.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
-          "AI算力",
-          "能源"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "印度公司将与加拿大公司共同投资 在渥太华附近建设一座价值50亿加元的数据中心",
-        "summary": "【印度公司将与加拿大公司共同投资 在渥太华附近建设一座价值50亿加元的数据中心】印度公司将与加拿大公司共同投资，在渥太华附近建设一座价值50亿加元的数据中心。",
-        "publishedAt": "2026-12-09 07:49:41",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612093950599188.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "AI算力"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "华泰证券：AI资产反弹中分化 关注国产算力与网络安全",
-        "summary": "【华泰证券：AI资产反弹中分化 关注国产算力与网络安全】华泰证券研报表示，过去两周，全球AI资产反弹，但上周五OpenAI ARR不及预期、英伟达治理问题再次扰动市场。配置上，反弹高斜率阶段或告一段落，行情持续性仍取决于产业和流动性预期变化，关注美国通胀数据、FOMC会议和重点科技公司财报：第一，优先关注超跌且逻辑强化的半导体设备等国产算力，国产先进制程与…",
-        "publishedAt": "2026-12-09 07:48:51",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612093950594742.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "半导体",
-          "AI算力",
           "金融"
         ],
         "tickers": [],
         "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月EIA月报预估-当年布伦特原油价格(美元/桶)",
-        "summary": "美国12月EIA月报预估-当年布伦特原油价格(美元/桶)；公布 96.44，预期 nan，前值 97.44。",
-        "publishedAt": "2026-12-09 01:00",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "能源"
-        ],
-        "tickers": [],
-        "importance": 2,
         "noticeType": ""
       }
     ]
@@ -126204,7 +126186,7 @@
     }
   ],
   "reports": {
-    "active": "noon",
+    "active": "pre-market",
     "marketLevel": "强",
     "emotionCycle": "发酵",
     "positionRule": {
@@ -126217,15 +126199,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-09 08:07:58",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 6 条；主题映射集中在 金融、半导体、AI算力。",
+        "generatedAt": "2026-12-09 19:53:05",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 14 条，风险 4 条；主题映射集中在 金融、AI算力、能源。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为强，总仓位按75%-100%控制。",
               "主线候选：基金减仓、半导体概念、半导体；首看 基金减仓 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、半导体、AI算力；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、AI算力、能源；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -126321,7 +126303,7 @@
               "今日炸板 25 只，追高前先看前排封单和回封质量。",
               "今日跌停 4 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 基金减仓，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：亚泰集团:吉林亚泰(集团)股份有限公司关于累计诉讼、仲裁的补充公告；ST百利:关于债务豁免事项的公告。",
+              "新闻/公告风险：ST豆神:关于全资孙公司签订算力服务合同的公告；荣盛石化：拟使用不超45亿元自有资金进行投资理财。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
