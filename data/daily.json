@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-10",
     "phase": "盘中快照",
-    "generatedAt": "2026-12-10 06:38:26",
+    "generatedAt": "2026-12-10 07:16:23",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -232,10 +232,10 @@
       ],
       "sealAmount": "835.9万",
       "turnover": "成交 17.4亿",
-      "reason": "渔业方向涨停，涨停统计 20/10，首次封板 09:30:12，炸板 8 次。",
+      "reason": "渔业方向涨停，涨停统计 20/10，首次封板 09:30:12，炸板 7 次。",
       "firstSeal": "09:30:12",
-      "lastSeal": "15:00:00",
-      "failCount": 8
+      "lastSeal": "14:54:15",
+      "failCount": 7
     },
     {
       "code": "600255",
@@ -454,7 +454,7 @@
         "首板",
         "涨停统计 1/1"
       ],
-      "sealAmount": "102.7万",
+      "sealAmount": "113.6万",
       "turnover": "成交 4.2亿",
       "reason": "专业服务方向涨停，涨停统计 1/1，首次封板 09:42:00，炸板 2 次。",
       "firstSeal": "09:42:00",
@@ -518,7 +518,7 @@
         "首板",
         "涨停统计 1/1"
       ],
-      "sealAmount": "3322.3万",
+      "sealAmount": "3307.0万",
       "turnover": "成交 7.5亿",
       "reason": "家电零部方向涨停，涨停统计 1/1，首次封板 09:49:54，炸板 3 次。",
       "firstSeal": "09:49:54",
@@ -886,7 +886,7 @@
         "首板",
         "涨停统计 1/1"
       ],
-      "sealAmount": "8746.6万",
+      "sealAmount": "8841.0万",
       "turnover": "成交 8.2亿",
       "reason": "计算机设方向涨停，涨停统计 1/1，首次封板 13:59:36，炸板 0 次。",
       "firstSeal": "13:59:36",
@@ -127909,7 +127909,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "强",
@@ -128071,19 +128072,14 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-10",
-    "generatedAt": "2026-12-10 06:38:52",
+    "generatedAt": "2026-12-10 07:16:51",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 8 条；主题映射集中在 金融、AI算力、有色稀土。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 10 条；主题映射集中在 金融、有色稀土、AI算力。",
     "themes": [
       {
         "name": "金融",
-        "score": 23,
-        "isFocusBoard": false
-      },
-      {
-        "name": "AI算力",
-        "score": 22,
+        "score": 19,
         "isFocusBoard": false
       },
       {
@@ -128092,9 +128088,14 @@
         "isFocusBoard": false
       },
       {
-        "name": "半导体",
-        "score": 5,
-        "isFocusBoard": true
+        "name": "AI算力",
+        "score": 6,
+        "isFocusBoard": false
+      },
+      {
+        "name": "能源",
+        "score": 2,
+        "isFocusBoard": false
       }
     ],
     "items": [
@@ -128235,6 +128236,38 @@
         "noticeType": "保荐/核查意见"
       },
       {
+        "title": "英伟达：披露CEO黄仁勋薪酬调整 年薪降至1美元并放弃新股权奖励",
+        "summary": "【英伟达：披露CEO黄仁勋薪酬调整 年薪降至1美元并放弃新股权奖励】英伟达（NVIDIACorporation，纳斯达克：NVDA）提交8-K报告，披露12月7日薪酬委员会批准的多项高管薪酬安排。公司总裁兼首席执行官黄仁勋（Jen-HsunHuang）曾于11月11日因违反公司行为准则及利益冲突政策辞职，辞职时按当日收盘价并假设相关业绩目标最高达成计算，f…",
+        "publishedAt": "2026-12-10 07:10:00",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612103951640927.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "AI算力"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "国际油价收跌 布油跌超1%",
+        "summary": "【国际油价收跌 布油跌超1%】国际油价9日下跌。截至当天收盘，纽约商品交易所1月交货的轻质原油期货价格收于每桶82.01美元，跌幅为0.34%；2月交货的伦敦布伦特原油期货价格收于每桶89.70美元，跌幅为1.16%。",
+        "publishedAt": "2026-12-10 06:57:00",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612103951636517.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "能源"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
         "title": "津富士达:未来三年(2026年度-2028年度)股东分红回报规划",
         "summary": "津富士达(603468)：津富士达:未来三年(2026年度-2028年度)股东分红回报规划",
         "publishedAt": "2026-12-10",
@@ -128303,32 +128336,29 @@
         "noticeType": "变更募集资金投资项目"
       },
       {
-        "title": "英伟达表示：近期发生的事件及由此引发的关注可能对员工士气、投资者信心以及公司招聘和留住员工的能力造成不利影响",
-        "summary": "英伟达表示，近期发生的事件及由此引发的关注可能对员工士气、投资者信心以及公司招聘和留住员工的能力造成不利影响。",
-        "publishedAt": "2026-12-10 05:59:50",
+        "title": "央企房企密集发债 “项目建设”重回房企募资用途",
+        "summary": "【央企房企密集发债 “项目建设”重回房企募资用途】近期，保利发展、华润置地、招商蛇口、中海地产4家央企房企密集发债，公司债拟发行规模合计766亿元。值得注意的是，除偿还有息债务外，募资用途中重现“项目建设”。受访的业内人士认为，“8·28”新政后，公司债资金正重新进入商品房项目建设环节，政策红利现阶段主要集中于优质央企房企，后续民营房企能否跟进落地仍待观察。",
+        "publishedAt": "2026-12-10 07:10:10",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612103951615857.html",
+        "url": "https://finance.eastmoney.com/a/202612103951639952.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
-        "themes": [
-          "AI算力"
-        ],
+        "themes": [],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "英伟达：第三财季结束至12月7日新增投资承诺达110亿美元",
-        "summary": "【英伟达：第三财季结束至12月7日新增投资承诺达110亿美元】英伟达在提交美国证券交易委员会（SEC）的文件中披露，2027财年第三财季结束至12月7日期间，公司已购买或承诺购买总额达110亿美元的新投资，涵盖可交易及非可交易投资。",
-        "publishedAt": "2026-12-10 05:57:36",
+        "title": "博通2026财年净利润454.66亿美元 同比增长97%",
+        "summary": "【博通2026财年净利润454.66亿美元 同比增长97%】当地时间12月9日，博通公司披露截至2026年11月1日的第四季度及全年业绩。公司第四财季营收354.42亿美元，同比增长97%；GAAP净利润157.19亿美元，同比增长85%。2026财年全年营收1065.31亿美元，同比增长67%；GAAP净利润454.66亿美元，同比增长97%。公司预计2…",
+        "publishedAt": "2026-12-10 07:08:21",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612103951615785.html",
+        "url": "https://finance.eastmoney.com/a/202612103951639225.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
-          "AI算力",
           "金融"
         ],
         "tickers": [],
@@ -128353,36 +128383,6 @@
         "title": "美国12月联邦基金利率目标上限(%)",
         "summary": "美国12月联邦基金利率目标上限(%)；公布 4.25，预期 4.25，前值 4.0。",
         "publishedAt": "2026-12-10 03:00",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月9日SPDR黄金持仓-每日更新(吨)",
-        "summary": "美国12月9日SPDR黄金持仓-每日更新(吨)；公布 nan，预期 nan，前值 1033.01。",
-        "publishedAt": "2026-12-10 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月9日iShares白银持仓-每日更新(吨)",
-        "summary": "美国12月9日iShares白银持仓-每日更新(吨)；公布 nan，预期 nan，前值 15556.92。",
-        "publishedAt": "2026-12-10 06:30",
         "source": "百度财经日历",
         "url": "",
         "category": "macro",
@@ -128558,15 +128558,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-10 06:38:52",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 8 条；主题映射集中在 金融、AI算力、有色稀土。",
+        "generatedAt": "2026-12-10 07:16:51",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 10 条；主题映射集中在 金融、有色稀土、AI算力。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为强，总仓位按75%-100%控制。",
               "主线候选：半导体；首看 半导体 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、AI算力、有色稀土；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、有色稀土、AI算力；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -128597,7 +128597,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-10 06:38:26",
+        "generatedAt": "2026-12-10 07:16:23",
         "summary": "上午情绪分 88，涨停 53 家，跌停 7 家，炸板 21 家，连板 15 家，最高 5 板。",
         "sections": [
           {
@@ -128636,7 +128636,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-10 06:38:26",
+        "generatedAt": "2026-12-10 07:16:23",
         "summary": "市场温度 强，情绪周期偏高潮。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
