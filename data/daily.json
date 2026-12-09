@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-10",
     "phase": "盘中快照",
-    "generatedAt": "2026-12-10 01:22:19",
+    "generatedAt": "2026-12-10 06:38:26",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -129328,7 +129328,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "强",
@@ -129490,19 +129491,19 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-10",
-    "generatedAt": "2026-12-10 01:23:40",
+    "generatedAt": "2026-12-10 06:38:52",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 9 条；主题映射集中在 金融、AI算力、有色稀土。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 8 条；主题映射集中在 金融、AI算力、有色稀土。",
     "themes": [
       {
         "name": "金融",
-        "score": 19,
+        "score": 23,
         "isFocusBoard": false
       },
       {
         "name": "AI算力",
-        "score": 10,
+        "score": 22,
         "isFocusBoard": false
       },
       {
@@ -129512,13 +129513,8 @@
       },
       {
         "name": "半导体",
-        "score": 6,
+        "score": 5,
         "isFocusBoard": true
-      },
-      {
-        "name": "汽车链",
-        "score": 2,
-        "isFocusBoard": false
       }
     ],
     "items": [
@@ -129659,22 +129655,6 @@
         "noticeType": "保荐/核查意见"
       },
       {
-        "title": "惠誉评级称：人工智能融资的复杂性加大了风险传染的可能性",
-        "summary": "惠誉评级称，人工智能融资的复杂性加大了风险传染的可能性。",
-        "publishedAt": "2026-12-10 00:39:15",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612103951538733.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [
-          "AI算力"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
         "title": "津富士达:未来三年(2026年度-2028年度)股东分红回报规划",
         "summary": "津富士达(603468)：津富士达:未来三年(2026年度-2028年度)股东分红回报规划",
         "publishedAt": "2026-12-10",
@@ -129743,30 +129723,32 @@
         "noticeType": "变更募集资金投资项目"
       },
       {
-        "title": "谷歌广告政策将自2026年12月起禁止在犹他州投放预测市场广告",
-        "summary": "谷歌广告政策将自2026年12月起禁止在犹他州投放预测市场广告。",
-        "publishedAt": "2026-12-10 00:57:00",
+        "title": "英伟达表示：近期发生的事件及由此引发的关注可能对员工士气、投资者信心以及公司招聘和留住员工的能力造成不利影响",
+        "summary": "英伟达表示，近期发生的事件及由此引发的关注可能对员工士气、投资者信心以及公司招聘和留住员工的能力造成不利影响。",
+        "publishedAt": "2026-12-10 05:59:50",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612103951541052.html",
+        "url": "https://finance.eastmoney.com/a/202612103951615857.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
-        "themes": [],
+        "themes": [
+          "AI算力"
+        ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "美光科技日内涨幅扩大至11%",
-        "summary": "【美光科技日内涨幅扩大至11%】美光科技日内涨幅扩大至11%，报739.65美元/股。消息面上，美光科技因接受美国《芯片与科学法案》补贴而受到的前两年股票回购限制将于今日到期。公司董事会已于10月将股票回购授权额度上调至351.6亿美元。根据公司年报，12月9日后回购仍须遵守补贴协议规定的财务条件，并非所有回购限制完全解除。",
-        "publishedAt": "2026-12-10 00:24:20",
+        "title": "英伟达：第三财季结束至12月7日新增投资承诺达110亿美元",
+        "summary": "【英伟达：第三财季结束至12月7日新增投资承诺达110亿美元】英伟达在提交美国证券交易委员会（SEC）的文件中披露，2027财年第三财季结束至12月7日期间，公司已购买或承诺购买总额达110亿美元的新投资，涵盖可交易及非可交易投资。",
+        "publishedAt": "2026-12-10 05:57:36",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612103951536234.html",
+        "url": "https://finance.eastmoney.com/a/202612103951615785.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
-          "半导体",
+          "AI算力",
           "金融"
         ],
         "tickers": [],
@@ -129775,7 +129757,7 @@
       },
       {
         "title": "美国12月联邦基金利率目标下限(%)",
-        "summary": "美国12月联邦基金利率目标下限(%)；公布 nan，预期 4.0，前值 3.75。",
+        "summary": "美国12月联邦基金利率目标下限(%)；公布 4.0，预期 4.0，前值 3.75。",
         "publishedAt": "2026-12-10 03:00",
         "source": "百度财经日历",
         "url": "",
@@ -129789,7 +129771,7 @@
       },
       {
         "title": "美国12月联邦基金利率目标上限(%)",
-        "summary": "美国12月联邦基金利率目标上限(%)；公布 nan，预期 4.25，前值 4.0。",
+        "summary": "美国12月联邦基金利率目标上限(%)；公布 4.25，预期 4.25，前值 4.0。",
         "publishedAt": "2026-12-10 03:00",
         "source": "百度财经日历",
         "url": "",
@@ -129813,6 +129795,20 @@
         "themes": [
           "有色稀土"
         ],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月9日iShares白银持仓-每日更新(吨)",
+        "summary": "美国12月9日iShares白银持仓-每日更新(吨)；公布 nan，预期 nan，前值 15556.92。",
+        "publishedAt": "2026-12-10 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
         "tickers": [],
         "importance": 2,
         "noticeType": ""
@@ -129982,8 +129978,8 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-10 01:23:40",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 9 条；主题映射集中在 金融、AI算力、有色稀土。",
+        "generatedAt": "2026-12-10 06:38:52",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 8 条；主题映射集中在 金融、AI算力、有色稀土。",
         "sections": [
           {
             "title": "今日先看",
@@ -130021,7 +130017,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-10 01:22:19",
+        "generatedAt": "2026-12-10 06:38:26",
         "summary": "上午情绪分 88，涨停 53 家，跌停 7 家，炸板 21 家，连板 15 家，最高 5 板。",
         "sections": [
           {
@@ -130060,7 +130056,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-10 01:22:19",
+        "generatedAt": "2026-12-10 06:38:26",
         "summary": "市场温度 强，情绪周期偏高潮。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
