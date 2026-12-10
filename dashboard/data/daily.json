@@ -1,10 +1,12 @@
 {
   "meta": {
     "tradeDate": "2026-12-10",
-    "phase": "盘中快照",
+    "phase": "盘前简报",
     "generatedAt": "2026-12-10 12:13:47",
     "source": "akshare: eastmoney/ths public data",
-    "errors": []
+    "errors": [],
+    "marketGeneratedAt": "2026-12-10 12:13:47",
+    "lastNewsAt": "2026-12-10 22:45:46"
   },
   "indices": [
     {
@@ -119920,18 +119922,18 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-10",
-    "generatedAt": "2026-12-10 12:14:42",
+    "generatedAt": "2026-12-10 22:45:46",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 6 条；主题映射集中在 金融、AI算力、有色稀土。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 13 条，风险 2 条；主题映射集中在 半导体、金融、有色稀土。",
     "themes": [
       {
-        "name": "金融",
+        "name": "半导体",
         "score": 10,
-        "isFocusBoard": false
+        "isFocusBoard": true
       },
       {
-        "name": "AI算力",
+        "name": "金融",
         "score": 9,
         "isFocusBoard": false
       },
@@ -119941,17 +119943,17 @@
         "isFocusBoard": false
       },
       {
-        "name": "半导体",
-        "score": 5,
-        "isFocusBoard": true
-      },
-      {
-        "name": "军工",
-        "score": 2,
+        "name": "汽车链",
+        "score": 6,
         "isFocusBoard": false
       },
       {
-        "name": "低空经济",
+        "name": "AI算力",
+        "score": 6,
+        "isFocusBoard": false
+      },
+      {
+        "name": "医药",
         "score": 2,
         "isFocusBoard": false
       },
@@ -119959,113 +119961,74 @@
         "name": "能源",
         "score": 2,
         "isFocusBoard": false
-      },
-      {
-        "name": "汽车链",
-        "score": 2,
-        "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "*ST正平:正平股份2026年第一次临时股东会通知",
-        "summary": "*ST正平(603843)：*ST正平:正平股份2026年第一次临时股东会通知",
-        "publishedAt": "2026-12-10",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603843/AN202612091832534062.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
+        "title": "LOVESAC公司股价下跌35.9%",
+        "summary": "12月10日美股盘初，LOVESAC公司股价下跌35.9%，此前该公司预测2027财年营收低于预期。",
+        "publishedAt": "2026-12-10 22:33:53",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612103952681986.html",
+        "category": "market",
+        "credibility": "公开快讯",
         "impact": "风险",
         "themes": [],
-        "tickers": [
-          "*ST正平(603843)"
-        ],
+        "tickers": [],
         "importance": 1,
-        "noticeType": "召开股东大会通知"
+        "noticeType": ""
       },
       {
-        "title": "*ST正平:正平股份独立董事提名人声明及候选人声明公告",
-        "summary": "*ST正平(603843)：*ST正平:正平股份独立董事提名人声明及候选人声明公告",
-        "publishedAt": "2026-12-10",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603843/AN202612091832534061.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
+        "title": "美股纳指低开0.7% 科技股走弱 英伟达跌1.5%",
+        "summary": "【美股纳指低开0.7% 科技股走弱 英伟达跌1.5%】美股三大指数集体低开，道琼斯指数跌1.13%，标普500指数跌0.77%，纳斯达克综合指数跌0.67%。芯片股下挫，费城半导体指数跌0.7%，英特尔、应用材料跌超3%，海力士、闪迪、AMD、西部数据、高通跌超2%。美股“科技七巨头”普跌，苹果股价下跌1.31%，微软股价下跌0.55%，谷歌-C股价下跌1…",
+        "publishedAt": "2026-12-10 22:30:57",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612103952677426.html",
+        "category": "market",
+        "credibility": "公开快讯",
         "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "*ST正平(603843)"
+        "themes": [
+          "半导体",
+          "AI算力",
+          "汽车链"
         ],
+        "tickers": [],
         "importance": 1,
-        "noticeType": "独立董事候选人声明"
+        "noticeType": ""
       },
       {
-        "title": "*ST正平:正平股份关于董事会换届选举的公告",
-        "summary": "*ST正平(603843)：*ST正平:正平股份关于董事会换届选举的公告",
+        "title": "辰安科技:中信建投证券股份有限公司关于北京辰安科技股份有限公司部分募集资金投资项目新增实施地点的核查意见",
+        "summary": "辰安科技(300523)：辰安科技:中信建投证券股份有限公司关于北京辰安科技股份有限公司部分募集资金投资项目新增实施地点的核查意见",
         "publishedAt": "2026-12-10",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603843/AN202612091832534059.html",
+        "url": "https://data.eastmoney.com/notices/detail/300523/AN202612101832584730.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "*ST正平(603843)"
-        ],
-        "importance": 1,
-        "noticeType": "高管人员任职变动"
-      },
-      {
-        "title": "*ST正平:正平股份第五届董事会第二十四次(临时)会议决议公告",
-        "summary": "*ST正平(603843)：*ST正平:正平股份第五届董事会第二十四次(临时)会议决议公告",
-        "publishedAt": "2026-12-10",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603843/AN202612091832534060.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "*ST正平(603843)"
-        ],
-        "importance": 1,
-        "noticeType": "高管人员任职变动"
-      },
-      {
-        "title": "联泰环保:申万宏源证券承销保荐有限责任公司关于上海证券交易所《关于对广东联泰环保股份有限公司重大资产出售报告书(草案)的问询函》回复之核查意见",
-        "summary": "联泰环保(603797)：联泰环保:申万宏源证券承销保荐有限责任公司关于上海证券交易所《关于对广东联泰环保股份有限公司重大资产出售报告书(草案)的问询函》回复之核查意见",
-        "publishedAt": "2026-12-10",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603797/AN202612091832533118.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
+        "impact": "催化",
         "themes": [
           "金融"
         ],
         "tickers": [
-          "联泰环保(603797)"
+          "辰安科技(300523)"
         ],
         "importance": 1,
         "noticeType": "保荐/核查意见"
       },
       {
-        "title": "联泰环保:关于上海证券交易所《关于对广东联泰环保股份有限公司重大资产出售报告书(草案)的问询函》的回复公告",
-        "summary": "联泰环保(603797)：联泰环保:关于上海证券交易所《关于对广东联泰环保股份有限公司重大资产出售报告书(草案)的问询函》的回复公告",
+        "title": "000591太阳能投资者关系管理信息20261210",
+        "summary": "太阳能(000591)：000591太阳能投资者关系管理信息20261210",
         "publishedAt": "2026-12-10",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603797/AN202612091832533107.html",
+        "url": "https://data.eastmoney.com/notices/detail/000591/AN202612101832574788.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [
-          "金融"
-        ],
+        "impact": "催化",
+        "themes": [],
         "tickers": [
-          "联泰环保(603797)"
+          "太阳能(000591)"
         ],
         "importance": 1,
-        "noticeType": "回复问询函公告"
+        "noticeType": "调研活动"
       },
       {
         "title": "吉林敖东:回购股份报告书",
@@ -120086,75 +120049,107 @@
         "noticeType": "回购报告书"
       },
       {
-        "title": "001393维通利投资者关系管理信息20261210",
-        "summary": "维通利(001393)：001393维通利投资者关系管理信息20261210",
+        "title": "深交所并购重组审核委员会2026年第27次审议会议公告",
+        "summary": "雅创电子(301099)：深交所并购重组审核委员会2026年第27次审议会议公告",
         "publishedAt": "2026-12-10",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/001393/AN202612101832548850.html",
+        "url": "https://data.eastmoney.com/notices/detail/301099/AN202612101832588837.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "维通利(001393)"
+          "雅创电子(301099)"
         ],
         "importance": 1,
-        "noticeType": "调研活动"
+        "noticeType": "创业板并购重组委会议公告"
       },
       {
-        "title": "002516旷达科技投资者关系管理信息20261210",
-        "summary": "旷达科技(002516)：002516旷达科技投资者关系管理信息20261210",
+        "title": "中电港:2026年12月10日投资者关系活动记录表",
+        "summary": "中电港(001287)：中电港:2026年12月10日投资者关系活动记录表",
         "publishedAt": "2026-12-10",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002516/AN202612101832548257.html",
+        "url": "https://data.eastmoney.com/notices/detail/001287/AN202612101832588849.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "旷达科技(002516)"
+          "中电港(001287)"
         ],
         "importance": 1,
         "noticeType": "调研活动"
       },
       {
-        "title": "顺络电子:2026年12月9日投资者关系活动记录表",
-        "summary": "顺络电子(002138)：顺络电子:2026年12月9日投资者关系活动记录表",
+        "title": "3-1独立财务顾问报告(上会稿)(上海雅创电子集团股份有限公司)",
+        "summary": "雅创电子(301099)：3-1独立财务顾问报告(上会稿)(上海雅创电子集团股份有限公司)",
         "publishedAt": "2026-12-10",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002138/AN202612101832543475.html",
+        "url": "https://data.eastmoney.com/notices/detail/301099/AN202612101832588845.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "顺络电子(002138)"
+          "雅创电子(301099)"
         ],
         "importance": 1,
-        "noticeType": "调研活动"
+        "noticeType": "创业板重大资产重组独立财务顾问报告上会稿"
       },
       {
-        "title": "冰轮环境:000811冰轮环境投资者关系管理信息20261209",
-        "summary": "冰轮环境(000811)：冰轮环境:000811冰轮环境投资者关系管理信息20261209",
+        "title": "2-1重大资产重组报告书(上会稿)(上海雅创电子集团股份有限公司)",
+        "summary": "雅创电子(301099)：2-1重大资产重组报告书(上会稿)(上海雅创电子集团股份有限公司)",
         "publishedAt": "2026-12-10",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000811/AN202612101832543369.html",
+        "url": "https://data.eastmoney.com/notices/detail/301099/AN202612101832588844.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "冰轮环境(000811)"
+          "雅创电子(301099)"
+        ],
+        "importance": 1,
+        "noticeType": "创业板重大资产重组报告书上会稿"
+      },
+      {
+        "title": "3-2法律意见书(上会稿)(上海雅创电子集团股份有限公司)",
+        "summary": "雅创电子(301099)：3-2法律意见书(上会稿)(上海雅创电子集团股份有限公司)",
+        "publishedAt": "2026-12-10",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301099/AN202612101832588842.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "雅创电子(301099)"
+        ],
+        "importance": 1,
+        "noticeType": "创业板重大资产重组法律意见书上会稿"
+      },
+      {
+        "title": "一博科技投资者关系活动记录表--2026年12月10日",
+        "summary": "一博科技(301366)：一博科技投资者关系活动记录表--2026年12月10日",
+        "publishedAt": "2026-12-10",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301366/AN202612101832588820.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "一博科技(301366)"
         ],
         "importance": 1,
         "noticeType": "调研活动"
       },
       {
-        "title": "津富士达:未来三年(2026年度-2028年度)股东分红回报规划",
-        "summary": "津富士达(603468)：津富士达:未来三年(2026年度-2028年度)股东分红回报规划",
+        "title": "上海证券交易所并购重组审核委员会2026年第25次审议会议公告",
+        "summary": "瀚蓝环境(600323)：上海证券交易所并购重组审核委员会2026年第25次审议会议公告",
         "publishedAt": "2026-12-10",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603468/AN202612091832533808.html",
+        "url": "https://data.eastmoney.com/notices/detail/600323/AN202612101832588513.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
@@ -120162,47 +120157,49 @@
           "金融"
         ],
         "tickers": [
-          "津富士达(603468)"
+          "瀚蓝环境(600323)"
         ],
         "importance": 1,
-        "noticeType": "其他"
+        "noticeType": "上交所并购重组委会议公告"
       },
       {
-        "title": "国雄资本拟扩大美股AI投资 目前相关投资占比约25%",
-        "summary": "【国雄资本拟扩大美股AI投资 目前相关投资占比约25%】12月10日，国雄资本董事长姚尚坤公开表示，公司计划扩大美国AI股票投资，目前AI相关投资占比约25%。他认为，近期AI股抛售属于估值调整，并非泡沫破灭，但长期盈利增长仍存在不确定性。",
-        "publishedAt": "2026-12-10 12:03:52",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612103952168661.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "AI算力"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "珠海边检总站年查验量提前22天超去年全年",
-        "summary": "【珠海边检总站年查验量提前22天超去年全年】据珠海边检总站，截至12月9日，该总站今年累计查验出入境人员2.26亿人次，超过去年全年总量，同比增长7.1%，较去年提前22天突破这一数字，单日客流量先后3次刷新历史新高，5月2日创下87.5万人次的最高纪录；查验出入境交通运输工具1405万辆（艘、架）次，同比增长11%，提前34天超过去年全年总量，4次突破单…",
-        "publishedAt": "2026-12-10 12:03:52",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612103952168424.html",
-        "category": "market",
-        "credibility": "公开快讯",
+        "title": "301296新巨丰投资者关系管理信息20261210",
+        "summary": "新巨丰(301296)：301296新巨丰投资者关系管理信息20261210",
+        "publishedAt": "2026-12-10",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301296/AN202612101832588213.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
-        "tickers": [],
+        "tickers": [
+          "新巨丰(301296)"
+        ],
         "importance": 1,
-        "noticeType": ""
+        "noticeType": "调研活动"
       },
       {
-        "title": "申万宏源、润置控股等在青岛成立商业投资合伙企业",
-        "summary": "【申万宏源、润置控股等在青岛成立商业投资合伙企业】企查查APP显示，近日，润启华夏（青岛）商业投资合伙企业（有限合伙）成立，出资额约17亿元，经营范围包含：以自有资金从事投资活动；以私募基金从事股权投资、投资管理、资产管理等活动。企查查股权穿透显示，该合伙企业由中证信用融资担保有限公司、申万宏源旗下宏源汇智投资有限公司、润置控股有限公司等共同出资。",
-        "publishedAt": "2026-12-10 11:58:52",
+        "title": "3-1独立财务顾问报告(注册稿)(湖南友谊阿波罗商业股份有限公司)",
+        "summary": "友阿股份(002277)：3-1独立财务顾问报告(注册稿)(湖南友谊阿波罗商业股份有限公司)",
+        "publishedAt": "2026-12-10",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002277/AN202612101832588051.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "友阿股份(002277)"
+        ],
+        "importance": 1,
+        "noticeType": "深主板并购重组独立财务顾问报告"
+      },
+      {
+        "title": "一博科技：PCB原材料确实存在紧缺和涨价情况 但对公司影响可控",
+        "summary": "【一博科技：PCB原材料确实存在紧缺和涨价情况 但对公司影响可控】一博科技12月10日接受机构调研时表示，受市场供不应求的影响，PCB原材料确实存在紧缺和涨价的情况，但对公司的影响可控。",
+        "publishedAt": "2026-12-10 22:25:00",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612103952164353.html",
+        "url": "https://finance.eastmoney.com/a/202612103952675391.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
@@ -120414,7 +120411,7 @@
     }
   ],
   "reports": {
-    "active": "noon",
+    "active": "pre-market",
     "marketLevel": "强",
     "emotionCycle": "发酵",
     "positionRule": {
@@ -120427,15 +120424,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-10 12:14:42",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 6 条；主题映射集中在 金融、AI算力、有色稀土。",
+        "generatedAt": "2026-12-10 22:45:46",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 13 条，风险 2 条；主题映射集中在 半导体、金融、有色稀土。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为强，总仓位按75%-100%控制。",
               "主线候选：存储芯片、芯片概念、半导体；首看 存储芯片 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、AI算力、有色稀土；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：半导体、金融、有色稀土；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -120531,7 +120528,7 @@
               "今日炸板 22 只，追高前先看前排封单和回封质量。",
               "今日跌停 1 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 芯片概念，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：*ST正平:正平股份2026年第一次临时股东会通知；*ST正平:正平股份独立董事提名人声明及候选人声明公告。",
+              "新闻/公告风险：LOVESAC公司股价下跌35.9%；美股纳指低开0.7% 科技股走弱 英伟达跌1.5%。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
