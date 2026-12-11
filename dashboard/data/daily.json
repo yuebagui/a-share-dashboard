@@ -1,10 +1,12 @@
 {
   "meta": {
     "tradeDate": "2026-12-11",
-    "phase": "盘中快照",
+    "phase": "盘前简报",
     "generatedAt": "2026-12-11 14:37:15",
     "source": "akshare: eastmoney/ths public data",
-    "errors": []
+    "errors": [],
+    "marketGeneratedAt": "2026-12-11 14:37:15",
+    "lastNewsAt": "2026-12-11 23:36:31"
   },
   "indices": [
     {
@@ -157052,43 +157054,28 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-11",
-    "generatedAt": "2026-12-11 14:38:00",
+    "generatedAt": "2026-12-11 23:36:31",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 4 条；主题映射集中在 有色稀土、AI算力、金融。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 8 条；主题映射集中在 AI算力、有色稀土、半导体。",
     "themes": [
+      {
+        "name": "AI算力",
+        "score": 12,
+        "isFocusBoard": false
+      },
       {
         "name": "有色稀土",
         "score": 9,
         "isFocusBoard": false
       },
       {
-        "name": "AI算力",
+        "name": "半导体",
         "score": 7,
         "isFocusBoard": false
       },
       {
-        "name": "金融",
-        "score": 6,
-        "isFocusBoard": false
-      },
-      {
-        "name": "能源",
-        "score": 4,
-        "isFocusBoard": false
-      },
-      {
-        "name": "军工",
-        "score": 2,
-        "isFocusBoard": false
-      },
-      {
-        "name": "半导体",
-        "score": 2,
-        "isFocusBoard": false
-      },
-      {
-        "name": "新能源",
+        "name": "医药",
         "score": 2,
         "isFocusBoard": false
       },
@@ -157096,225 +157083,233 @@
         "name": "汽车链",
         "score": 2,
         "isFocusBoard": false
+      },
+      {
+        "name": "金融",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "能源",
+        "score": 2,
+        "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "*ST中基:关于公司股票停牌的提示性公告",
-        "summary": "*ST中基(000972)：*ST中基:关于公司股票停牌的提示性公告",
+        "title": "奕帆传动:关于控股股东部分股份解除质押及质押的公告",
+        "summary": "奕帆传动(301023)：奕帆传动:关于控股股东部分股份解除质押及质押的公告",
         "publishedAt": "2026-12-11",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000972/AN202612101832590705.html",
+        "url": "https://data.eastmoney.com/notices/detail/301023/AN202612111832628056.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "*ST中基(000972)"
+          "奕帆传动(301023)"
         ],
         "importance": 1,
-        "noticeType": "停牌公告"
+        "noticeType": "股份质押、冻结"
       },
       {
-        "title": "*ST中基:关于公司股价向下除权的第三次风险提示公告",
-        "summary": "*ST中基(000972)：*ST中基:关于公司股价向下除权的第三次风险提示公告",
+        "title": "发行人及中介机构关于审核中心意见落实函的回复(深圳市柳鑫实业股份有限公司)",
+        "summary": "柳鑫股份(A26161)：发行人及中介机构关于审核中心意见落实函的回复(深圳市柳鑫实业股份有限公司)",
         "publishedAt": "2026-12-11",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000972/AN202612101832590706.html",
+        "url": "https://data.eastmoney.com/notices/detail/A26161/AN202612111832619468.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "*ST中基(000972)"
+          "柳鑫股份(A26161)"
+        ],
+        "importance": 1,
+        "noticeType": "创业板IPO问询与回复"
+      },
+      {
+        "title": "*ST田野:关于公司股票可能被实施重大违法强制退市的第二次风险提示公告",
+        "summary": "*ST田野(920023)：*ST田野:关于公司股票可能被实施重大违法强制退市的第二次风险提示公告",
+        "publishedAt": "2026-12-11",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920023/AN202612111832636638.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST田野(920023)"
         ],
         "importance": 1,
         "noticeType": "其它风险提示公告"
       },
       {
-        "title": "*ST中基:关于收到重整投资人全部重整投资款的公告",
-        "summary": "*ST中基(000972)：*ST中基:关于收到重整投资人全部重整投资款的公告",
+        "title": "津膜科技:关于签订和解协议书暨诉讼案件的进展公告",
+        "summary": "津膜科技(300334)：津膜科技:关于签订和解协议书暨诉讼案件的进展公告",
         "publishedAt": "2026-12-11",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000972/AN202612101832590704.html",
+        "url": "https://data.eastmoney.com/notices/detail/300334/AN202612111832636155.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "*ST中基(000972)"
+          "津膜科技(300334)"
         ],
         "importance": 1,
-        "noticeType": "其他"
+        "noticeType": "签订协议"
       },
       {
-        "title": "长园集团:关于持股5%以上股东部分股份将被司法拍卖的进展的提示性公告",
-        "summary": "长园集团(600525)：长园集团:关于持股5%以上股东部分股份将被司法拍卖的进展的提示性公告",
+        "title": "津膜科技:关于签订和解协议书暨仲裁案件的进展公告",
+        "summary": "津膜科技(300334)：津膜科技:关于签订和解协议书暨仲裁案件的进展公告",
         "publishedAt": "2026-12-11",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600525/AN202612101832587939.html",
+        "url": "https://data.eastmoney.com/notices/detail/300334/AN202612111832636131.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "长园集团(600525)"
+          "津膜科技(300334)"
+        ],
+        "importance": 1,
+        "noticeType": "签订协议"
+      },
+      {
+        "title": "*ST易录:关于重大诉讼进展及新增累计诉讼、仲裁情况的公告",
+        "summary": "*ST易录(300212)：*ST易录:关于重大诉讼进展及新增累计诉讼、仲裁情况的公告",
+        "publishedAt": "2026-12-11",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300212/AN202612111832636001.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST易录(300212)"
         ],
         "importance": 1,
         "noticeType": "诉讼仲裁"
       },
       {
-        "title": "好想你:002582好想你投资者关系管理信息20261211",
-        "summary": "好想你(002582)：好想你:002582好想你投资者关系管理信息20261211",
+        "title": "金龙鱼:关于下属子公司刑事案件的进展公告",
+        "summary": "金龙鱼(300999)：金龙鱼:关于下属子公司刑事案件的进展公告",
         "publishedAt": "2026-12-11",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002582/AN202612111832605240.html",
+        "url": "https://data.eastmoney.com/notices/detail/300999/AN202612111832635909.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
-        "impact": "催化",
+        "impact": "风险",
         "themes": [],
         "tickers": [
-          "好想你(002582)"
+          "金龙鱼(300999)"
         ],
         "importance": 1,
-        "noticeType": "调研活动"
+        "noticeType": "诉讼仲裁"
       },
       {
-        "title": "嘉立创:2026年12月10日投资者关系活动记录表",
-        "summary": "嘉立创(001232)：嘉立创:2026年12月10日投资者关系活动记录表",
-        "publishedAt": "2026-12-11",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/001232/AN202612111832603811.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "嘉立创(001232)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "英思特:2026年12月10日投资者关系活动记录表",
-        "summary": "英思特(301622)：英思特:2026年12月10日投资者关系活动记录表",
-        "publishedAt": "2026-12-11",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301622/AN202612111832603128.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "英思特(301622)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "300880迦南智能投资者关系管理信息20261210",
-        "summary": "迦南智能(300880)：300880迦南智能投资者关系管理信息20261210",
-        "publishedAt": "2026-12-11",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300880/AN202612111832603035.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "迦南智能(300880)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "雅创电子:关于收到深圳证券交易所并购重组审核委员会审核公司发行股份及支付现金购买资产并募集配套资金事项会议安排的公告",
-        "summary": "雅创电子(301099)：雅创电子:关于收到深圳证券交易所并购重组审核委员会审核公司发行股份及支付现金购买资产并募集配套资金事项会议安排的公告",
-        "publishedAt": "2026-12-11",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301099/AN202612111832598403.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "雅创电子(301099)"
-        ],
-        "importance": 1,
-        "noticeType": "其他"
-      },
-      {
-        "title": "301510固高科技投资者关系管理信息20261211",
-        "summary": "固高科技(301510)：301510固高科技投资者关系管理信息20261211",
-        "publishedAt": "2026-12-11",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301510/AN202612111832593987.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "固高科技(301510)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "金太阳:300606金太阳投资者关系管理信息20261211",
-        "summary": "金太阳(300606)：金太阳:300606金太阳投资者关系管理信息20261211",
-        "publishedAt": "2026-12-11",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300606/AN202612111832592330.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "金太阳(300606)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "瀚蓝环境:关于上海证券交易所并购重组审核委员会审核公司发行股份购买资产暨关联交易事项会议安排的公告",
-        "summary": "瀚蓝环境(600323)：瀚蓝环境:关于上海证券交易所并购重组审核委员会审核公司发行股份购买资产暨关联交易事项会议安排的公告",
-        "publishedAt": "2026-12-11",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600323/AN202612101832588682.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "瀚蓝环境(600323)"
-        ],
-        "importance": 1,
-        "noticeType": "关联交易"
-      },
-      {
-        "title": "高盛经济学家：日本央行预计将在12月17日至18日举行的货币政策会议上加息25个基点",
-        "summary": "【高盛经济学家：日本央行预计将在12月17日至18日举行的货币政策会议上加息25个基点】高盛经济学家表示，日本央行预计将在12月17日至18日举行的货币政策会议上加息25个基点，将政策利率上调至1.5%；美联储本周加息，提高了日本央行下周加息的可能性。",
-        "publishedAt": "2026-12-11 14:29:34",
+        "title": "美国地区银行股指数势将迈入熊市 受网络安全风险和利率忧虑影响",
+        "summary": "【美国地区银行股指数势将迈入熊市 受网络安全风险和利率忧虑影响】随着网络安全风险和利率相关担忧推动银行股进一步下跌，追踪美国地区银行股表现的一项指数正迈向熊市，追随大型银行股的走势。KBW地区银行指数周五一度下跌1.2%，较7月高点累计下跌逾20%。该指数中表现最差的成分股包括Banc of California和Provident Financial S…",
+        "publishedAt": "2026-12-11 23:01:53",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612113953391388.html",
+        "url": "https://finance.eastmoney.com/a/202612113953904511.html",
         "category": "market",
         "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [],
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "优刻得：乌兰察布数据中心运营情况良好",
-        "summary": "【优刻得：乌兰察布数据中心运营情况良好】优刻得在12月11日举行的2026年第三季度业绩说明会上表示，公司乌兰察布智算中心D栋已经基本建设完成，已经开始分模块交付，目前订单覆盖率较高，能够为投产后的快速利用提供较强支撑。乌兰察布数据中心运营情况良好，盈利能力较强，新增投产有望助力公司后续经营业绩的持续提升。",
-        "publishedAt": "2026-12-11 14:11:01",
+        "title": "聚星科技:关于使用部分闲置募集资金进行现金管理的公告",
+        "summary": "聚星科技(920111)：聚星科技:关于使用部分闲置募集资金进行现金管理的公告",
+        "publishedAt": "2026-12-11",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920111/AN202612111832631197.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "聚星科技(920111)"
+        ],
+        "importance": 1,
+        "noticeType": "投资理财"
+      },
+      {
+        "title": "富维股份:投资者关系活动记录表-2026010",
+        "summary": "富维股份(600742)：富维股份:投资者关系活动记录表-2026010",
+        "publishedAt": "2026-12-11",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600742/AN202612111832630719.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "富维股份(600742)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "江瀚新材:湖北江瀚新材料股份有限公司投资者关系活动记录表(2026年第三季度业绩说明会)",
+        "summary": "江瀚新材(603281)：江瀚新材:湖北江瀚新材料股份有限公司投资者关系活动记录表(2026年第三季度业绩说明会)",
+        "publishedAt": "2026-12-11",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/603281/AN202612111832624049.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "江瀚新材(603281)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "奇安信:奇安信科技集团股份有限公司投资者关系活动记录表2026-005",
+        "summary": "奇安信(688561)：奇安信:奇安信科技集团股份有限公司投资者关系活动记录表2026-005",
+        "publishedAt": "2026-12-11",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688561/AN202612111832623577.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "奇安信(688561)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "行云科技:关于公司日常经营合同解除的进展公告",
+        "summary": "行云科技(300209)：行云科技:关于公司日常经营合同解除的进展公告",
+        "publishedAt": "2026-12-11",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300209/AN202612111832635810.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "行云科技(300209)"
+        ],
+        "importance": 1,
+        "noticeType": "重大合同"
+      },
+      {
+        "title": "美联储巴尔金：当前美国劳动力市场处于一种“奇特”状态 劳动力规模并未增长",
+        "summary": "【美联储巴尔金：当前美国劳动力市场处于一种“奇特”状态 劳动力规模并未增长】里士满联储主席巴尔金表示，消费者支出一直保持强劲，就业状况良好，工资水平持平或有所上涨。消费支出和人工智能投资热潮推动美国经济持续增长。他还表示，当前劳动力市场处于一种“奇特”状态，劳动力规模并未增长。",
+        "publishedAt": "2026-12-11 23:21:37",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612113953382089.html",
+        "url": "https://finance.eastmoney.com/a/202612113953909963.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
@@ -157326,15 +157321,33 @@
         "noticeType": ""
       },
       {
-        "title": "我国首次实现全连接量子网络突破无中继网络容量界限",
-        "summary": "【我国首次实现全连接量子网络突破无中继网络容量界限】近日，北京量子信息科学研究院光量子通信与器件团队联合中国人民大学、中国计量科学研究院、南京大学等单位，在北京市实地光纤网络中成功构建长距离全连接相干量子通信网络，实现三个异地独立用户之间所有用户对的并行安全密钥分发，简单来说，就是三个用户之间可以“两两同时”生成安全密钥，不必再像传统通话那样“轮流切换”。",
-        "publishedAt": "2026-12-11 14:00:44",
+        "title": "古尔斯比：人工智能领域的快速投资 并不意味着人工智能是支撑经济的主要因素",
+        "summary": "芝加哥联储行长奥斯坦·古尔斯比表示，尽管市场广泛讨论人工智能数据中心及英伟达对经济的推动作用，但消费支出才是当前美国经济增长的主要驱动力。他表示，人工智能领域的快速投资，并不意味着人工智能是支撑经济的主要因素，也不应认为相关产业“大到不能倒”。对未来的预期炒作越多，当前经济就越可能出现过热。",
+        "publishedAt": "2026-12-11 23:10:19",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612113953378136.html",
+        "url": "https://finance.eastmoney.com/a/202612113953907429.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
-        "themes": [],
+        "themes": [
+          "AI算力"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "燕东微：全资子公司拟35亿元增资北京宸瀚电子有限责任公司",
+        "summary": "【燕东微：全资子公司拟35亿元增资北京宸瀚电子有限责任公司】燕东微(688172)12月11日公告，公司全资子公司燕东科技及其他投资方参与对北京宸瀚电子有限责任公司增资，保障北京宸瀚电子有限责任公司12英寸晶圆制造生产线项目建设顺利实施。燕东科技拟出资35亿元。",
+        "publishedAt": "2026-12-11 22:53:00",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612113953900758.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [
+          "半导体"
+        ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
@@ -157363,22 +157376,6 @@
         "credibility": "财经日历",
         "impact": "宏观关注",
         "themes": [],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月10日SPDR黄金持仓-每日更新(吨)",
-        "summary": "美国12月10日SPDR黄金持仓-每日更新(吨)；公布 1034.43，预期 nan，前值 1034.43。",
-        "publishedAt": "2026-12-11 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
         "tickers": [],
         "importance": 2,
         "noticeType": ""
@@ -157500,7 +157497,7 @@
     }
   ],
   "reports": {
-    "active": "noon",
+    "active": "pre-market",
     "marketLevel": "强",
     "emotionCycle": "高潮",
     "positionRule": {
@@ -157513,15 +157510,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-11 14:38:00",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 4 条；主题映射集中在 有色稀土、AI算力、金融。",
+        "generatedAt": "2026-12-11 23:36:31",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 8 条；主题映射集中在 AI算力、有色稀土、半导体。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为强，总仓位按75%-100%控制。",
               "主线候选：电力、电池；首看 电力 的前排承接和中军量能。",
-              "新闻/公告映射主题：有色稀土、AI算力、金融；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：AI算力、有色稀土、半导体；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -157617,7 +157614,7 @@
               "今日炸板 16 只，追高前先看前排封单和回封质量。",
               "今日跌停 5 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 芯片概念，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：*ST中基:关于公司股票停牌的提示性公告；*ST中基:关于公司股价向下除权的第三次风险提示公告。",
+              "新闻/公告风险：奕帆传动:关于控股股东部分股份解除质押及质押的公告；发行人及中介机构关于审核中心意见落实函的回复(深圳市柳鑫实业股份有限公司)。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
