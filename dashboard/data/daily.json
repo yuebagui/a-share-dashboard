@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-11",
     "phase": "盘中快照",
-    "generatedAt": "2026-12-11 02:56:24",
+    "generatedAt": "2026-12-11 08:27:30",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -152960,7 +152960,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "中",
@@ -153124,29 +153125,29 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-11",
-    "generatedAt": "2026-12-11 02:57:28",
+    "generatedAt": "2026-12-11 08:28:30",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 7 条，风险 6 条；主题映射集中在 有色稀土、能源、金融。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 13 条；主题映射集中在 金融、有色稀土、AI算力。",
     "themes": [
       {
-        "name": "有色稀土",
-        "score": 17,
-        "isFocusBoard": false
-      },
-      {
-        "name": "能源",
-        "score": 12,
-        "isFocusBoard": false
-      },
-      {
         "name": "金融",
+        "score": 18,
+        "isFocusBoard": false
+      },
+      {
+        "name": "有色稀土",
         "score": 9,
         "isFocusBoard": false
       },
       {
         "name": "AI算力",
-        "score": 8,
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "机器人",
+        "score": 2,
         "isFocusBoard": false
       }
     ],
@@ -153248,6 +153249,140 @@
         "noticeType": "股票交易异常波动"
       },
       {
+        "title": "欧洲斯托克50指数期货下跌0.9% 德国DAX期货下跌1.0%",
+        "summary": "【欧洲斯托克50指数期货下跌0.9% 德国DAX期货下跌1.0%】欧洲斯托克50指数期货下跌0.9%，德国DAX期货下跌1.0%。",
+        "publishedAt": "2026-12-11 08:16:55",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612113953026696.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "软银股价跌幅扩大至8.5% 铠侠股价下跌8%",
+        "summary": "【软银股价跌幅扩大至8.5% 铠侠股价下跌8%】软银股价跌幅扩大至8.5%，铠侠股价下跌8%。",
+        "publishedAt": "2026-12-11 08:13:41",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612113953026158.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "日经225指数失守58000点",
+        "summary": "【日经225指数失守58000点】日经225指数失守58000点，最新下跌3.3%。",
+        "publishedAt": "2026-12-11 08:11:04",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612113953025959.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "三星电子股价早盘下跌4.9% SK海力士股价早盘下跌6.4%",
+        "summary": "【三星电子股价早盘下跌4.9% SK海力士股价早盘下跌6.4%】12月11日，三星电子股价早盘下跌4.9%，SK海力士股价早盘下跌6.4%。",
+        "publishedAt": "2026-12-11 08:09:48",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612113953026050.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "MSCI亚太指数下跌1.3%至241.49点",
+        "summary": "【MSCI亚太指数下跌1.3%至241.49点】12月11日，MSCI亚太指数下跌1.3%至241.49点。",
+        "publishedAt": "2026-12-11 08:05:11",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612113952987742.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "韩国KOSPI指数开盘下跌3.95% SK海力士跌超6%",
+        "summary": "韩国KOSPI指数开盘下跌3.95%，SK海力士跌超6%，三星电子跌超4%。",
+        "publishedAt": "2026-12-11 08:01:52",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612113952985771.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "花旗集团：董事会选举Charles Kaye为独立董事 2027年2月1日生效",
+        "summary": "【花旗集团：董事会选举Charles Kaye为独立董事 2027年2月1日生效】花旗集团（CitigroupInc.，纽约证券交易所：C）提交8-K报告，披露12月9日董事会选举CharlesKaye为新任独立董事，任期自2027年2月1日开始，并将在就任后加入董事会风险管理委员会。Kaye现任华平投资（WarburgPincus）董事长，曾任该公司首席…",
+        "publishedAt": "2026-12-11 08:01:00",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612113952988468.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "雅创电子:关于收到深圳证券交易所并购重组审核委员会审核公司发行股份及支付现金购买资产并募集配套资金事项会议安排的公告",
+        "summary": "雅创电子(301099)：雅创电子:关于收到深圳证券交易所并购重组审核委员会审核公司发行股份及支付现金购买资产并募集配套资金事项会议安排的公告",
+        "publishedAt": "2026-12-11",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301099/AN202612111832598403.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "雅创电子(301099)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
+      },
+      {
+        "title": "301510固高科技投资者关系管理信息20261211",
+        "summary": "固高科技(301510)：301510固高科技投资者关系管理信息20261211",
+        "publishedAt": "2026-12-11",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301510/AN202612111832593987.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "固高科技(301510)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
         "title": "金太阳:300606金太阳投资者关系管理信息20261211",
         "summary": "金太阳(300606)：金太阳:300606金太阳投资者关系管理信息20261211",
         "publishedAt": "2026-12-11",
@@ -153296,154 +153431,6 @@
         ],
         "importance": 1,
         "noticeType": "投资理财"
-      },
-      {
-        "title": "赛力斯:关于拟回购注销公司2024年员工持股计划部分股份的公告",
-        "summary": "赛力斯(601127)：赛力斯:关于拟回购注销公司2024年员工持股计划部分股份的公告",
-        "publishedAt": "2026-12-11",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/601127/AN202612101832587583.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "赛力斯(601127)"
-        ],
-        "importance": 1,
-        "noticeType": "回购进展情况"
-      },
-      {
-        "title": "电投能源:关于铝电解槽数值仿真及智能控制耦合技术研究与应用科研项目投资公告",
-        "summary": "电投能源(002128)：电投能源:关于铝电解槽数值仿真及智能控制耦合技术研究与应用科研项目投资公告",
-        "publishedAt": "2026-12-11",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002128/AN202612101832587419.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "有色稀土",
-          "能源"
-        ],
-        "tickers": [
-          "电投能源(002128)"
-        ],
-        "importance": 1,
-        "noticeType": "对外项目投资"
-      },
-      {
-        "title": "电投能源:关于支撑区域循环经济的铝火耦合电解槽余热柔性利用关键技术研发及应用科研项目投资公告",
-        "summary": "电投能源(002128)：电投能源:关于支撑区域循环经济的铝火耦合电解槽余热柔性利用关键技术研发及应用科研项目投资公告",
-        "publishedAt": "2026-12-11",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002128/AN202612101832587417.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "有色稀土",
-          "能源"
-        ],
-        "tickers": [
-          "电投能源(002128)"
-        ],
-        "importance": 1,
-        "noticeType": "对外项目投资"
-      },
-      {
-        "title": "周四（12月10日） 美联储隔夜逆回购协议（RRP）使用规模为26.45亿美元",
-        "summary": "周四（12月10日），美联储隔夜逆回购协议（RRP）使用规模为26.45亿美元。",
-        "publishedAt": "2026-12-11 02:18:38",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612113952757726.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "美国截至12月9日美联储资产负债表(万亿美元)",
-        "summary": "美国截至12月9日美联储资产负债表(万亿美元)；公布 nan，预期 nan，前值 6.79。",
-        "publishedAt": "2026-12-11 05:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月10日iShares白银持仓-每日更新(吨)",
-        "summary": "美国12月10日iShares白银持仓-每日更新(吨)；公布 nan，预期 nan，前值 15486.77。",
-        "publishedAt": "2026-12-11 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月10日SPDR黄金持仓-每日更新(吨)",
-        "summary": "美国12月10日SPDR黄金持仓-每日更新(吨)；公布 nan，预期 nan，前值 1034.43。",
-        "publishedAt": "2026-12-11 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月10日iShares黄金持仓-每日更新(吨)",
-        "summary": "美国12月10日iShares黄金持仓-每日更新(吨)；公布 nan，预期 nan，前值 460.1。",
-        "publishedAt": "2026-12-11 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月9日COMEX黄金库存-每日更新(百盎司)",
-        "summary": "美国12月9日COMEX黄金库存-每日更新(百盎司)；公布 nan，预期 nan，前值 221162.33。",
-        "publishedAt": "2026-12-11 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
       }
     ]
   },
@@ -153673,15 +153660,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-11 02:57:28",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 7 条，风险 6 条；主题映射集中在 有色稀土、能源、金融。",
+        "generatedAt": "2026-12-11 08:28:30",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 13 条；主题映射集中在 金融、有色稀土、AI算力。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "主线候选：跨境电商、零售、存储芯片；首看 跨境电商 的前排承接和中军量能。",
-              "新闻/公告映射主题：有色稀土、能源、金融；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、有色稀土、AI算力；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -153712,7 +153699,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-11 02:56:24",
+        "generatedAt": "2026-12-11 08:27:30",
         "summary": "上午情绪分 96，涨停 59 家，跌停 1 家，炸板 30 家，连板 13 家，最高 4 板。",
         "sections": [
           {
@@ -153751,7 +153738,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-11 02:56:24",
+        "generatedAt": "2026-12-11 08:27:30",
         "summary": "市场温度 中，情绪周期偏修复。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
