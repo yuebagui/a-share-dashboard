@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-11",
     "phase": "盘后复盘",
-    "generatedAt": "2026-12-12 03:57:57",
+    "generatedAt": "2026-12-12 04:07:12",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -157159,10 +157159,10 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-11",
-    "generatedAt": "2026-12-12 03:58:51",
+    "generatedAt": "2026-12-12 04:08:06",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 9 条；主题映射集中在 有色稀土、AI算力、能源。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 8 条；主题映射集中在 有色稀土、AI算力、能源。",
     "themes": [
       {
         "name": "有色稀土",
@@ -157177,6 +157177,11 @@
       {
         "name": "能源",
         "score": 4,
+        "isFocusBoard": false
+      },
+      {
+        "name": "军工",
+        "score": 2,
         "isFocusBoard": false
       },
       {
@@ -157321,20 +157326,6 @@
         "noticeType": ""
       },
       {
-        "title": "欧盟成员国代表就第22轮对俄制裁方案达成一致",
-        "summary": "欧盟轮值主席国爱尔兰方面当地时间12月11日表示，欧盟成员国代表已就第22轮对俄罗斯制裁方案达成一致，同时同意将现有对俄行业性制裁措施延长36个月。",
-        "publishedAt": "2026-12-12 02:28:41",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612123953940177.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
         "title": "聚星科技:关于使用部分闲置募集资金进行现金管理的公告",
         "summary": "聚星科技(920111)：聚星科技:关于使用部分闲置募集资金进行现金管理的公告",
         "publishedAt": "2026-12-11",
@@ -157473,6 +157464,22 @@
         "tickers": [],
         "importance": 2,
         "noticeType": ""
+      },
+      {
+        "title": "美国12月9日COMEX黄金库存-每日更新(百盎司)",
+        "summary": "美国12月9日COMEX黄金库存-每日更新(百盎司)；公布 220971.59，预期 nan，前值 221162.33。",
+        "publishedAt": "2026-12-11 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
       }
     ]
   },
@@ -157597,8 +157604,8 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-12 03:58:51",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 9 条；主题映射集中在 有色稀土、AI算力、能源。",
+        "generatedAt": "2026-12-12 04:08:06",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 8 条；主题映射集中在 有色稀土、AI算力、能源。",
         "sections": [
           {
             "title": "今日先看",
@@ -157636,7 +157643,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-12 03:57:57",
+        "generatedAt": "2026-12-12 04:07:12",
         "summary": "上午情绪分 94，涨停 57 家，跌停 6 家，炸板 15 家，连板 15 家，最高 5 板。",
         "sections": [
           {
@@ -157675,7 +157682,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-12 03:57:57",
+        "generatedAt": "2026-12-12 04:07:12",
         "summary": "市场温度 强，情绪周期偏高潮。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
