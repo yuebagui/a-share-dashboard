@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-11",
     "phase": "盘后复盘",
-    "generatedAt": "2026-12-12 14:26:58",
+    "generatedAt": "2026-12-12 14:34:04",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -150865,13 +150865,16 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-11",
-    "generatedAt": "2026-12-12 14:28:08",
+    "generatedAt": "2026-12-12 14:35:28",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
-    "errors": [
-      "macro-calendar: Failed to obtain Baidu cookies: Network request failed: Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
-    ],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 8 条；主题映射集中在 AI算力、低空经济、军工。",
+    "errors": [],
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 8 条；主题映射集中在 有色稀土、AI算力、低空经济。",
     "themes": [
+      {
+        "name": "有色稀土",
+        "score": 9,
+        "isFocusBoard": false
+      },
       {
         "name": "AI算力",
         "score": 8,
@@ -151108,73 +151111,79 @@
         "noticeType": "重大合同"
       },
       {
-        "title": "鲁比奥将离职以准备下届大选？美国务院：毫无根据的猜测",
-        "summary": "【鲁比奥将离职以准备下届大选？美国务院：毫无根据的猜测】美国国务院否认了国务卿鲁比奥将辞职并启动总统竞选的报道。12月11日，国务院负责全球公共事务的助理国务卿迪伦·约翰逊（Dylan Johnson）称，这一说法是“毫无根据的猜测”。国务院另一名官员表示，鲁比奥明年初的出访行程并没有因为对2028年大选的考量而改期。",
-        "publishedAt": "2026-12-12 14:12:02",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612123954209420.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
+        "title": "美国截至12月9日美联储资产负债表(万亿美元)",
+        "summary": "美国截至12月9日美联储资产负债表(万亿美元)；公布 6.81，预期 nan，前值 6.79。",
+        "publishedAt": "2026-12-11 05:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "以色列再袭加沙 前巴勒斯坦男篮运动员身亡",
-        "summary": "【以色列再袭加沙 前巴勒斯坦男篮运动员身亡】巴勒斯坦卫生官员说，以色列11日空袭加沙地带多地，导致至少10人死亡，其中包括一名前巴勒斯坦国家队篮球运动员。这是以色列新任总理艾森科特上台以来，以军首次袭击加沙地带。",
-        "publishedAt": "2026-12-12 14:00:11",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612123954209023.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
+        "title": "美国12月10日iShares白银持仓-每日更新(吨)",
+        "summary": "美国12月10日iShares白银持仓-每日更新(吨)；公布 15440.47，预期 nan，前值 15486.77。",
+        "publishedAt": "2026-12-11 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "泽连斯基与特朗普通话 敦促美方持续援助",
-        "summary": "【泽连斯基与特朗普通话 敦促美方持续援助】乌克兰总统泽连斯基11日晚说，他与美国总统特朗普进行了一次“重要通话”，乌方支持特朗普提出的“节日停火”，同时敦促美方持续对乌提供援助，尤其是“爱国者”防空系统。泽连斯基在社交媒体发文说，双方通话超过50分钟，乌克兰对外情报局局长乌梅罗夫以及美国国务卿鲁比奥、总统特使威特科夫、特朗普的女婿库什纳等也参与通话。",
-        "publishedAt": "2026-12-12 13:55:02",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612123954208522.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
+        "title": "美国12月10日SPDR黄金持仓-每日更新(吨)",
+        "summary": "美国12月10日SPDR黄金持仓-每日更新(吨)；公布 1034.43，预期 nan，前值 1034.43。",
+        "publishedAt": "2026-12-11 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "万里扬马来西亚工厂即将开业",
-        "summary": "12月15日，万里扬马来西亚工厂将举行开业典礼。",
-        "publishedAt": "2026-12-12 13:53:46",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612123954207253.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
+        "title": "美国12月10日iShares黄金持仓-每日更新(吨)",
+        "summary": "美国12月10日iShares黄金持仓-每日更新(吨)；公布 460.1，预期 nan，前值 460.1。",
+        "publishedAt": "2026-12-11 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "印度一化工厂化学品泄漏 造成至少5人死亡",
-        "summary": "【印度一化工厂化学品泄漏 造成至少5人死亡】据印度方面当地时间12月12日消息，印度马哈拉施特拉邦一家化工厂发生了化学品泄漏事故，造成至少5人死亡，另有数人受伤。据当地官方通报，死者均为该厂工人，初步信息显示事故发生在夜班值守期间。事件发生后，当地政府部门和相关机构立即赶赴现场，展开救援。导致泄漏的具体原因暂不明确。",
-        "publishedAt": "2026-12-12 13:44:14",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612123954204736.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
+        "title": "美国12月9日COMEX黄金库存-每日更新(百盎司)",
+        "summary": "美国12月9日COMEX黄金库存-每日更新(百盎司)；公布 220971.59，预期 nan，前值 221162.33。",
+        "publishedAt": "2026-12-11 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       }
     ]
@@ -151300,15 +151309,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-12 14:28:08",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 8 条；主题映射集中在 AI算力、低空经济、军工。",
+        "generatedAt": "2026-12-12 14:35:28",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 8 条；主题映射集中在 有色稀土、AI算力、低空经济。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为强，总仓位按75%-100%控制。",
               "主线候选：电力、电池、国企改革；首看 电力 的前排承接和中军量能。",
-              "新闻/公告映射主题：AI算力、低空经济、军工；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：有色稀土、AI算力、低空经济；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -151339,7 +151348,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-12 14:26:58",
+        "generatedAt": "2026-12-12 14:34:04",
         "summary": "上午情绪分 94，涨停 57 家，跌停 6 家，炸板 15 家，连板 15 家，最高 5 板。",
         "sections": [
           {
@@ -151378,7 +151387,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-12 14:26:58",
+        "generatedAt": "2026-12-12 14:34:04",
         "summary": "市场温度 强，情绪周期偏高潮。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
