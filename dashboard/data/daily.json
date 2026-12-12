@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-11",
     "phase": "盘后复盘",
-    "generatedAt": "2026-12-12 04:07:12",
+    "generatedAt": "2026-12-12 08:41:10",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -150700,7 +150700,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "强",
@@ -150864,38 +150865,33 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-11",
-    "generatedAt": "2026-12-12 04:08:06",
+    "generatedAt": "2026-12-12 08:41:57",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 8 条；主题映射集中在 有色稀土、AI算力、能源。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 10 条；主题映射集中在 AI算力、有色稀土、机器人。",
     "themes": [
+      {
+        "name": "AI算力",
+        "score": 19,
+        "isFocusBoard": false
+      },
       {
         "name": "有色稀土",
         "score": 9,
         "isFocusBoard": false
       },
       {
-        "name": "AI算力",
-        "score": 6,
-        "isFocusBoard": false
-      },
-      {
-        "name": "能源",
-        "score": 4,
-        "isFocusBoard": false
-      },
-      {
-        "name": "军工",
-        "score": 2,
+        "name": "机器人",
+        "score": 3,
         "isFocusBoard": false
       },
       {
         "name": "金融",
-        "score": 2,
+        "score": 3,
         "isFocusBoard": false
       },
       {
-        "name": "半导体",
+        "name": "能源",
         "score": 2,
         "isFocusBoard": false
       }
@@ -151014,17 +151010,46 @@
         "noticeType": "诉讼仲裁"
       },
       {
-        "title": "美联储理事库克：美联储将于5月21日召开金融稳定会议",
-        "summary": "【美联储理事库克：美联储将于5月21日召开金融稳定会议】美联储理事库克表示，美联储将于5月21日召开金融稳定会议。AI相关金融稳定风险考量包括基础设施建设和网络安全风险。",
-        "publishedAt": "2026-12-12 03:17:51",
+        "title": "马斯克：未来两至三年AI智能体Token消耗量将达人类用户1000倍",
+        "summary": "【马斯克：未来两至三年AI智能体Token消耗量将达人类用户1000倍】马斯克周五在社交平台上转发风险投资机构Andreessen Horowitz（a16z）的数据并表示，未来两至三年内，AI智能体消耗的Token(词元)数量将达到人类用户的1000倍。今年2月，AI智能体的Token消耗量已超过人类用户，成为AI最大的用户群体，目前其Token消耗量已…",
+        "publishedAt": "2026-12-12 08:12:32",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612123953941276.html",
+        "url": "https://finance.eastmoney.com/a/202612123954140649.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
         "themes": [
-          "AI算力",
-          "金融"
+          "AI算力"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "阿根廷一男子携带电锯参加总统活动被捕",
+        "summary": "【阿根廷一男子携带电锯参加总统活动被捕】11日，阿根廷一男子携带电锯参加阿总统米莱在布宜诺斯艾利斯省马德普拉塔市的一场活动时被警方逮捕。当日，米莱在马德普拉塔出席一个职业技能培训中心的揭幕仪式。一名50岁左右的男子携带电锯抵达活动现场附近，并与示威者发生冲突。",
+        "publishedAt": "2026-12-12 07:36:44",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612123953967136.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "特朗普签署国家安全总统备忘录 要求利用人工智能强化美国网络安全",
+        "summary": "【特朗普签署国家安全总统备忘录 要求利用人工智能强化美国网络安全】12月12日，美国白宫发布第19号国家安全总统备忘录（NSPM-19），旨在利用超级人工智能（SI）加强联邦政府及关键基础设施的网络安全。特朗普要求各联邦民事机构在30天内完成对接入互联网的信息技术及运营技术系统的全面清查，90天内完成风险评估并按风险优先级修复漏洞，最迟在12个月内淘汰或更…",
+        "publishedAt": "2026-12-12 06:32:06",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612123953957460.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "AI算力"
         ],
         "tickers": [],
         "importance": 1,
@@ -151111,79 +151136,52 @@
         "noticeType": "重大合同"
       },
       {
-        "title": "美国截至12月9日美联储资产负债表(万亿美元)",
-        "summary": "美国截至12月9日美联储资产负债表(万亿美元)；公布 6.81，预期 nan，前值 6.79。",
-        "publishedAt": "2026-12-11 05:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月10日iShares白银持仓-每日更新(吨)",
-        "summary": "美国12月10日iShares白银持仓-每日更新(吨)；公布 15440.47，预期 nan，前值 15486.77。",
-        "publishedAt": "2026-12-11 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月10日SPDR黄金持仓-每日更新(吨)",
-        "summary": "美国12月10日SPDR黄金持仓-每日更新(吨)；公布 1034.43，预期 nan，前值 1034.43。",
-        "publishedAt": "2026-12-11 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
+        "title": "AI算力技术迭代催生新需求 部分PCB设备企业排产至2027年年底",
+        "summary": "【AI算力技术迭代催生新需求 部分PCB设备企业排产至2027年年底】受下游扩产、技术迭代等因素影响，2026年以来，PCB设备行业景气度持续处于高位。记者多方采访了解到，今年以来，PCB设备订单量相比往年呈现集中爆发态势，部分相关上市公司业绩也实现“翻倍式”增长。普通PCB设备从接单到交付一般需要3至6个月，不少公司近期集中交付上半年签订的订单。",
+        "publishedAt": "2026-12-12 08:20:55",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612123954141077.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
         "themes": [
-          "有色稀土"
+          "AI算力"
         ],
         "tickers": [],
-        "importance": 2,
+        "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "美国12月10日iShares黄金持仓-每日更新(吨)",
-        "summary": "美国12月10日iShares黄金持仓-每日更新(吨)；公布 460.1，预期 nan，前值 460.1。",
-        "publishedAt": "2026-12-11 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
+        "title": "港股IPO募资额有望创近五年新高 “A+H”上市公司进一步扩容",
+        "summary": "【港股IPO募资额有望创近五年新高 “A+H”上市公司进一步扩容】机构预计，2026年港股IPO募资额有望创近五年新高。今年上半年，AI、算力、机器人等板块热度较高，超额认购火爆。三季度以来，市场风格发生转变，资金更青睐“能兑现订单、有商业化闭环”的硬科技领域。Wind数据显示，今年以来，有40家公司实现“A+H”上市；截至目前，“A+H”上市公司总数量已…",
+        "publishedAt": "2026-12-12 08:16:54",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612123954140869.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
         "themes": [
-          "有色稀土"
+          "AI算力",
+          "机器人"
         ],
         "tickers": [],
-        "importance": 2,
+        "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "美国12月9日COMEX黄金库存-每日更新(百盎司)",
-        "summary": "美国12月9日COMEX黄金库存-每日更新(百盎司)；公布 220971.59，预期 nan，前值 221162.33。",
-        "publishedAt": "2026-12-11 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
+        "title": "成都国资通过参与基金投资DeepSeek",
+        "summary": "【成都国资通过参与基金投资DeepSeek】12月11日，成都发布官微消息，近日，成都产投旗下成都科创投集团通过参与基金，投资人工智能企业DeepSeek。据悉，这家成都国有创投机构管基金规模上千亿，现已构建起“天使+VC+PE+S+并购”覆盖企业全生命周期的科创投资基金体系。",
+        "publishedAt": "2026-12-12 07:38:00",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612123953993389.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
         "themes": [
-          "有色稀土"
+          "AI算力"
         ],
         "tickers": [],
-        "importance": 2,
+        "importance": 1,
         "noticeType": ""
       }
     ]
@@ -151309,15 +151307,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-12 04:08:06",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 8 条；主题映射集中在 有色稀土、AI算力、能源。",
+        "generatedAt": "2026-12-12 08:41:57",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 10 条；主题映射集中在 AI算力、有色稀土、机器人。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为强，总仓位按75%-100%控制。",
               "主线候选：电力、电池、国企改革；首看 电力 的前排承接和中军量能。",
-              "新闻/公告映射主题：有色稀土、AI算力、能源；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：AI算力、有色稀土、机器人；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -151348,7 +151346,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-12 04:07:12",
+        "generatedAt": "2026-12-12 08:41:10",
         "summary": "上午情绪分 94，涨停 57 家，跌停 6 家，炸板 15 家，连板 15 家，最高 5 板。",
         "sections": [
           {
@@ -151387,7 +151385,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-12 04:07:12",
+        "generatedAt": "2026-12-12 08:41:10",
         "summary": "市场温度 强，情绪周期偏高潮。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
