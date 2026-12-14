@@ -1,10 +1,12 @@
 {
   "meta": {
     "tradeDate": "2026-12-11",
-    "phase": "盘后复盘",
+    "phase": "盘前简报",
     "generatedAt": "2026-12-12 14:34:04",
     "source": "akshare: eastmoney/ths public data",
-    "errors": []
+    "errors": [],
+    "marketGeneratedAt": "2026-12-12 14:34:04",
+    "lastNewsAt": "2026-12-14 22:44:21"
   },
   "indices": [
     {
@@ -150864,256 +150866,290 @@
     ]
   },
   "newsBrief": {
-    "tradeDate": "2026-12-11",
-    "generatedAt": "2026-12-12 14:35:28",
+    "tradeDate": "2026-12-14",
+    "generatedAt": "2026-12-14 22:44:21",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 8 条；主题映射集中在 有色稀土、AI算力、低空经济。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 11 条；主题映射集中在 能源、半导体、金融。",
     "themes": [
       {
-        "name": "有色稀土",
-        "score": 9,
-        "isFocusBoard": false
-      },
-      {
-        "name": "AI算力",
-        "score": 8,
-        "isFocusBoard": false
-      },
-      {
-        "name": "低空经济",
-        "score": 4,
-        "isFocusBoard": false
-      },
-      {
-        "name": "军工",
-        "score": 2,
+        "name": "能源",
+        "score": 5,
         "isFocusBoard": false
       },
       {
         "name": "半导体",
-        "score": 2,
+        "score": 4,
         "isFocusBoard": false
       },
       {
-        "name": "医药",
+        "name": "金融",
+        "score": 3,
+        "isFocusBoard": false
+      },
+      {
+        "name": "汽车链",
         "score": 2,
         "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "奕帆传动:关于控股股东部分股份解除质押及质押的公告",
-        "summary": "奕帆传动(301023)：奕帆传动:关于控股股东部分股份解除质押及质押的公告",
-        "publishedAt": "2026-12-11",
+        "title": "*ST康乐:北京市尚公律师事务所关于北京康乐卫士生物技术股份有限公司2026年第三次临时股东会的法律意见书",
+        "summary": "*ST康乐(920575)：*ST康乐:北京市尚公律师事务所关于北京康乐卫士生物技术股份有限公司2026年第三次临时股东会的法律意见书",
+        "publishedAt": "2026-12-14",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301023/AN202612111832628056.html",
+        "url": "https://data.eastmoney.com/notices/detail/920575/AN202612141832699195.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "奕帆传动(301023)"
+          "*ST康乐(920575)"
         ],
         "importance": 1,
-        "noticeType": "股份质押、冻结"
+        "noticeType": "法律意见书"
       },
       {
-        "title": "发行人及中介机构关于审核中心意见落实函的回复(深圳市柳鑫实业股份有限公司)",
-        "summary": "柳鑫股份(A26161)：发行人及中介机构关于审核中心意见落实函的回复(深圳市柳鑫实业股份有限公司)",
-        "publishedAt": "2026-12-11",
+        "title": "ST派瑞:投资者来访接待管理制度",
+        "summary": "ST派瑞(300831)：ST派瑞:投资者来访接待管理制度",
+        "publishedAt": "2026-12-14",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/A26161/AN202612111832619468.html",
+        "url": "https://data.eastmoney.com/notices/detail/300831/AN202612141832704926.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "柳鑫股份(A26161)"
+          "ST派瑞(300831)"
         ],
         "importance": 1,
-        "noticeType": "创业板IPO问询与回复"
+        "noticeType": "管理办法/制度"
       },
       {
-        "title": "*ST田野:关于公司股票可能被实施重大违法强制退市的第二次风险提示公告",
-        "summary": "*ST田野(920023)：*ST田野:关于公司股票可能被实施重大违法强制退市的第二次风险提示公告",
-        "publishedAt": "2026-12-11",
+        "title": "ST派瑞:上海市锦天城律师事务所关于西安派瑞功率半导体变流技术股份有限公司2026年第三次临时股东会的法律意见书",
+        "summary": "ST派瑞(300831)：ST派瑞:上海市锦天城律师事务所关于西安派瑞功率半导体变流技术股份有限公司2026年第三次临时股东会的法律意见书",
+        "publishedAt": "2026-12-14",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920023/AN202612111832636638.html",
+        "url": "https://data.eastmoney.com/notices/detail/300831/AN202612141832704928.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "半导体"
+        ],
+        "tickers": [
+          "ST派瑞(300831)"
+        ],
+        "importance": 1,
+        "noticeType": "法律意见书"
+      },
+      {
+        "title": "ST派瑞:第三届董事会第二十一次会议决议公告",
+        "summary": "ST派瑞(300831)：ST派瑞:第三届董事会第二十一次会议决议公告",
+        "publishedAt": "2026-12-14",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300831/AN202612141832704927.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "*ST田野(920023)"
+          "ST派瑞(300831)"
         ],
         "importance": 1,
-        "noticeType": "其它风险提示公告"
+        "noticeType": "高管人员任职变动"
       },
       {
-        "title": "津膜科技:关于签订和解协议书暨诉讼案件的进展公告",
-        "summary": "津膜科技(300334)：津膜科技:关于签订和解协议书暨诉讼案件的进展公告",
-        "publishedAt": "2026-12-11",
+        "title": "ST派瑞:2026年第三次临时股东会决议公告",
+        "summary": "ST派瑞(300831)：ST派瑞:2026年第三次临时股东会决议公告",
+        "publishedAt": "2026-12-14",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300334/AN202612111832636155.html",
+        "url": "https://data.eastmoney.com/notices/detail/300831/AN202612141832704900.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "津膜科技(300334)"
+          "ST派瑞(300831)"
         ],
         "importance": 1,
-        "noticeType": "签订协议"
+        "noticeType": "股东大会决议公告"
       },
       {
-        "title": "津膜科技:关于签订和解协议书暨仲裁案件的进展公告",
-        "summary": "津膜科技(300334)：津膜科技:关于签订和解协议书暨仲裁案件的进展公告",
-        "publishedAt": "2026-12-11",
+        "title": "ST派瑞:关于选举公司董事及调整专门委员会委员的公告",
+        "summary": "ST派瑞(300831)：ST派瑞:关于选举公司董事及调整专门委员会委员的公告",
+        "publishedAt": "2026-12-14",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300334/AN202612111832636131.html",
+        "url": "https://data.eastmoney.com/notices/detail/300831/AN202612141832704898.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "津膜科技(300334)"
+          "ST派瑞(300831)"
         ],
         "importance": 1,
-        "noticeType": "签订协议"
+        "noticeType": "高管人员任职变动"
       },
       {
-        "title": "*ST易录:关于重大诉讼进展及新增累计诉讼、仲裁情况的公告",
-        "summary": "*ST易录(300212)：*ST易录:关于重大诉讼进展及新增累计诉讼、仲裁情况的公告",
-        "publishedAt": "2026-12-11",
+        "title": "ST派瑞:关于制定投资者来访接待管理制度的公告",
+        "summary": "ST派瑞(300831)：ST派瑞:关于制定投资者来访接待管理制度的公告",
+        "publishedAt": "2026-12-14",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300212/AN202612111832636001.html",
+        "url": "https://data.eastmoney.com/notices/detail/300831/AN202612141832704899.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "*ST易录(300212)"
+          "ST派瑞(300831)"
         ],
         "importance": 1,
-        "noticeType": "诉讼仲裁"
+        "noticeType": "管理办法/制度"
       },
       {
-        "title": "金龙鱼:关于下属子公司刑事案件的进展公告",
-        "summary": "金龙鱼(300999)：金龙鱼:关于下属子公司刑事案件的进展公告",
-        "publishedAt": "2026-12-11",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300999/AN202612111832635909.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "金龙鱼(300999)"
-        ],
-        "importance": 1,
-        "noticeType": "诉讼仲裁"
-      },
-      {
-        "title": "法国政府与巴黎机场集团签署82亿欧元投资合同",
-        "summary": "【法国政府与巴黎机场集团签署82亿欧元投资合同】据法国媒体报道，法国政府与巴黎机场集团于当地时间10日签署“2027—2034年经济监管合同”，计划向戴高乐机场、奥利机场和布尔歇机场投资82亿欧元，资金将通过航空公司缴纳的机场费用筹集。法国交通部长菲利普·塔巴罗表示，这是一项致力于提升法国吸引力的庞大工程。",
-        "publishedAt": "2026-12-12 13:12:27",
+        "title": "强生股价下跌1.6% 跌至10月19日以来的最低点",
+        "summary": "强生股价下跌1.6%，跌至10月19日以来的最低点。",
+        "publishedAt": "2026-12-14 22:33:53",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612123954194741.html",
+        "url": "https://finance.eastmoney.com/a/202612143954997351.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
-        "themes": [
-          "军工"
-        ],
+        "themes": [],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "聚星科技:关于使用部分闲置募集资金进行现金管理的公告",
-        "summary": "聚星科技(920111)：聚星科技:关于使用部分闲置募集资金进行现金管理的公告",
-        "publishedAt": "2026-12-11",
+        "title": "百时美施贵宝股价一度下跌8.8% 创2024年4月以来最大跌幅",
+        "summary": "12月14日美股盘初，百时美施贵宝股价一度下跌8.8%，创2024年4月以来最大跌幅。",
+        "publishedAt": "2026-12-14 22:32:16",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612143954996246.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "美股纳指高开0.2% Anthropic跌超3%",
+        "summary": "【美股纳指高开0.2% Anthropic跌超3%】美股三大指数集体高开，道琼斯指数涨0.02%，标普500指数涨0.20%，纳斯达克综合指数涨0.19%。Anthropic跌超3%，公司将迎来IPO后的首轮大规模股票解禁。甲骨文涨超2%，公司将于盘后发布财报。美股“科技七巨头”涨跌不一，苹果股价上涨0.23%，谷歌-C股价上涨0.89%，微软股价下跌0.…",
+        "publishedAt": "2026-12-14 22:31:00",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612143954994191.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "退市风险悬顶！两家A股公司同日披露异动公告 股价已连续跌停",
+        "summary": "【退市风险悬顶！两家A股公司同日披露异动公告 股价已连续跌停】12月14日盘后，*ST发展与*ST华西双双披露股票交易异常波动公告。数据显示，今年以来至12月14日，*ST发展前复权股价累计下跌74.11%；*ST华西今年以来前复权股价累计下跌51.20%。",
+        "publishedAt": "2026-12-14 22:16:51",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612143954985098.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "川仪股份:20261202重庆川仪自动化股份有限公司投资者关系活动记录表",
+        "summary": "川仪股份(603100)：川仪股份:20261202重庆川仪自动化股份有限公司投资者关系活动记录表",
+        "publishedAt": "2026-12-14",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920111/AN202612111832631197.html",
+        "url": "https://data.eastmoney.com/notices/detail/603100/AN202612141832697406.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "聚星科技(920111)"
+          "川仪股份(603100)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "思林杰:广州思林杰科技股份有限公司投资者关系活动记录表2026年12月13日",
+        "summary": "思林杰(688115)：思林杰:广州思林杰科技股份有限公司投资者关系活动记录表2026年12月13日",
+        "publishedAt": "2026-12-14",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688115/AN202612141832694239.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "思林杰(688115)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "星图测控:使用闲置募集资金现金管理公告",
+        "summary": "星图测控(920116)：星图测控:使用闲置募集资金现金管理公告",
+        "publishedAt": "2026-12-14",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920116/AN202612141832705109.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "星图测控(920116)"
         ],
         "importance": 1,
         "noticeType": "投资理财"
       },
       {
-        "title": "富维股份:投资者关系活动记录表-2026010",
-        "summary": "富维股份(600742)：富维股份:投资者关系活动记录表-2026010",
-        "publishedAt": "2026-12-11",
+        "title": "长亮科技:2026年12月11日投资者关系活动记录表1",
+        "summary": "长亮科技(300348)：长亮科技:2026年12月11日投资者关系活动记录表1",
+        "publishedAt": "2026-12-14",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600742/AN202612111832630719.html",
+        "url": "https://data.eastmoney.com/notices/detail/300348/AN202612141832704471.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "富维股份(600742)"
+          "长亮科技(300348)"
         ],
         "importance": 1,
         "noticeType": "调研活动"
       },
       {
-        "title": "江瀚新材:湖北江瀚新材料股份有限公司投资者关系活动记录表(2026年第三季度业绩说明会)",
-        "summary": "江瀚新材(603281)：江瀚新材:湖北江瀚新材料股份有限公司投资者关系活动记录表(2026年第三季度业绩说明会)",
-        "publishedAt": "2026-12-11",
+        "title": "上海证券交易所并购重组审核委员会2026年第24次审议会议结果公告",
+        "summary": "海南矿业(601969)：上海证券交易所并购重组审核委员会2026年第24次审议会议结果公告",
+        "publishedAt": "2026-12-14",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603281/AN202612111832624049.html",
+        "url": "https://data.eastmoney.com/notices/detail/601969/AN202612141832703867.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
-        "themes": [],
+        "themes": [
+          "金融"
+        ],
         "tickers": [
-          "江瀚新材(603281)"
+          "海南矿业(601969)"
         ],
         "importance": 1,
-        "noticeType": "调研活动"
+        "noticeType": "上交所并购重组委会议结果公告"
       },
       {
-        "title": "奇安信:奇安信科技集团股份有限公司投资者关系活动记录表2026-005",
-        "summary": "奇安信(688561)：奇安信:奇安信科技集团股份有限公司投资者关系活动记录表2026-005",
-        "publishedAt": "2026-12-11",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688561/AN202612111832623577.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "奇安信(688561)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "行云科技:关于公司日常经营合同解除的进展公告",
-        "summary": "行云科技(300209)：行云科技:关于公司日常经营合同解除的进展公告",
-        "publishedAt": "2026-12-11",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300209/AN202612111832635810.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "行云科技(300209)"
-        ],
-        "importance": 1,
-        "noticeType": "重大合同"
-      },
-      {
-        "title": "美国截至12月9日美联储资产负债表(万亿美元)",
-        "summary": "美国截至12月9日美联储资产负债表(万亿美元)；公布 6.81，预期 nan，前值 6.79。",
-        "publishedAt": "2026-12-11 05:30",
+        "title": "日本第四季度央行短观大型制造业资本支出(%)",
+        "summary": "日本第四季度央行短观大型制造业资本支出(%)；公布 11.4，预期 11.5，前值 11.3。",
+        "publishedAt": "2026-12-14 07:50",
         "source": "百度财经日历",
         "url": "",
         "category": "macro",
@@ -151125,63 +151161,15 @@
         "noticeType": ""
       },
       {
-        "title": "美国12月10日iShares白银持仓-每日更新(吨)",
-        "summary": "美国12月10日iShares白银持仓-每日更新(吨)；公布 15440.47，预期 nan，前值 15486.77。",
-        "publishedAt": "2026-12-11 06:30",
+        "title": "日本第四季度央行短观大型非制造业指数",
+        "summary": "日本第四季度央行短观大型非制造业指数；公布 36.0，预期 35.0，前值 35.0。",
+        "publishedAt": "2026-12-14 07:50",
         "source": "百度财经日历",
         "url": "",
         "category": "macro",
         "credibility": "财经日历",
         "impact": "宏观关注",
         "themes": [],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月10日SPDR黄金持仓-每日更新(吨)",
-        "summary": "美国12月10日SPDR黄金持仓-每日更新(吨)；公布 1034.43，预期 nan，前值 1034.43。",
-        "publishedAt": "2026-12-11 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月10日iShares黄金持仓-每日更新(吨)",
-        "summary": "美国12月10日iShares黄金持仓-每日更新(吨)；公布 460.1，预期 nan，前值 460.1。",
-        "publishedAt": "2026-12-11 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月9日COMEX黄金库存-每日更新(百盎司)",
-        "summary": "美国12月9日COMEX黄金库存-每日更新(百盎司)；公布 220971.59，预期 nan，前值 221162.33。",
-        "publishedAt": "2026-12-11 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
         "tickers": [],
         "importance": 2,
         "noticeType": ""
@@ -151296,7 +151284,7 @@
     }
   ],
   "reports": {
-    "active": "post-market",
+    "active": "pre-market",
     "marketLevel": "强",
     "emotionCycle": "高潮",
     "positionRule": {
@@ -151309,15 +151297,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-12 14:35:28",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 8 条；主题映射集中在 有色稀土、AI算力、低空经济。",
+        "generatedAt": "2026-12-14 22:44:21",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 11 条；主题映射集中在 能源、半导体、金融。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为强，总仓位按75%-100%控制。",
               "主线候选：电力、电池、国企改革；首看 电力 的前排承接和中军量能。",
-              "新闻/公告映射主题：有色稀土、AI算力、低空经济；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：能源、半导体、金融；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -151413,7 +151401,7 @@
               "今日炸板 15 只，追高前先看前排封单和回封质量。",
               "今日跌停 6 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 芯片概念，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：奕帆传动:关于控股股东部分股份解除质押及质押的公告；发行人及中介机构关于审核中心意见落实函的回复(深圳市柳鑫实业股份有限公司)。",
+              "新闻/公告风险：*ST康乐:北京市尚公律师事务所关于北京康乐卫士生物技术股份有限公司2026年第三次临时股东会的法律意见书；ST派瑞:投资者来访接待管理制度。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
