@@ -1,12 +1,10 @@
 {
   "meta": {
-    "tradeDate": "2026-12-15",
-    "phase": "盘前简报",
-    "generatedAt": "2026-12-15 18:50:16",
+    "tradeDate": "2026-12-16",
+    "phase": "盘中快照",
+    "generatedAt": "2026-12-16 07:50:20",
     "source": "akshare: eastmoney/ths public data",
-    "errors": [],
-    "marketGeneratedAt": "2026-12-15 18:50:16",
-    "lastNewsAt": "2026-12-16 03:46:36"
+    "errors": []
   },
   "indices": [
     {
@@ -159000,40 +158998,43 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-16",
-    "generatedAt": "2026-12-16 03:46:36",
+    "generatedAt": "2026-12-16 07:51:09",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
-    "errors": [
-      "macro-calendar: Failed to obtain Baidu cookies: Network request failed: Failed to perform, curl: (28) Connection timed out after 10000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
-    ],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 8 条；主题映射集中在 金融、AI算力、能源。",
+    "errors": [],
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 7 条；主题映射集中在 金融、有色稀土、AI算力。",
     "themes": [
       {
         "name": "金融",
-        "score": 24,
-        "isFocusBoard": false
-      },
-      {
-        "name": "AI算力",
-        "score": 8,
-        "isFocusBoard": false
-      },
-      {
-        "name": "能源",
-        "score": 2,
-        "isFocusBoard": false
-      },
-      {
-        "name": "汽车链",
-        "score": 2,
-        "isFocusBoard": false
-      },
-      {
-        "name": "新能源",
-        "score": 2,
+        "score": 31,
         "isFocusBoard": false
       },
       {
         "name": "有色稀土",
+        "score": 14,
+        "isFocusBoard": false
+      },
+      {
+        "name": "AI算力",
+        "score": 13,
+        "isFocusBoard": false
+      },
+      {
+        "name": "能源",
+        "score": 6,
+        "isFocusBoard": false
+      },
+      {
+        "name": "半导体",
+        "score": 5,
+        "isFocusBoard": true
+      },
+      {
+        "name": "新能源",
+        "score": 3,
+        "isFocusBoard": false
+      },
+      {
+        "name": "医药",
         "score": 2,
         "isFocusBoard": false
       }
@@ -159124,49 +159125,33 @@
         "noticeType": "股东大会决议公告"
       },
       {
-        "title": "加拿大央行行长麦克勒姆：人工智能正在放大市场和运营风险 尤其是网络风险",
-        "summary": "【加拿大央行行长麦克勒姆：人工智能正在放大市场和运营风险 尤其是网络风险】加拿大央行行长麦克勒姆表示，人工智能融资领域的脆弱性可能放大市场回调；互联性增强意味着更剧烈的回调可能远超科技股范围；人工智能项目日益依赖债务和长期承诺，这加大了杠杆叠加杠杆的可能性；人工智能正在放大市场和运营风险，尤其是网络风险；人工智能并未对通胀产生重大影响；加拿大银行对人工智能…",
-        "publishedAt": "2026-12-16 03:23:16",
+        "title": "沪铝期价创逾两年新低 市场交易重心转向累库",
+        "summary": "【沪铝期价创逾两年新低 市场交易重心转向累库】近期，沪铝期货跌破20000元/吨，一度失守19000元/吨。业内人士认为，此轮沪铝期价下跌主要是因为市场提前交易2027年全球电解铝供应增加的预期。与此同时，宏观环境偏空、有色板块整体走弱，进一步放大了沪铝期价跌幅。展望后市，随着国内库存逐步累积，市场交易逻辑或从远期供应宽松预期转向现实累库，铝价短期仍面临压…",
+        "publishedAt": "2026-12-16 07:44:05",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163956180271.html",
+        "url": "https://finance.eastmoney.com/a/202612163956209068.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
         "themes": [
-          "AI算力",
-          "金融"
+          "有色稀土"
         ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "纳指、道指年内转跌",
-        "summary": "【纳指、道指年内转跌】纳指、道指年内转跌。截至目前，道琼斯指数跌1.34%，标普500指数跌0.81%，纳斯达克综合指数跌0.29%。苹果股价下跌1.24%，谷歌-A股价下跌1.03%，微软股价下跌1.39%，英伟达股价下跌2.53%，亚马逊股价上涨0.13%，SpaceX股价上涨0.74%，Meta股价上涨1.12%，特斯拉股价上涨1.11%。",
-        "publishedAt": "2026-12-16 02:51:54",
+        "title": "教皇警告AI战争风险：部分科技公司实力已超过许多国家政府",
+        "summary": "【教皇警告AI战争风险：部分科技公司实力已超过许多国家政府】北京时间12月16日，据路透社报道，当地时间周二，教皇利奥十四世谴责在战争中使用人工智能辅助的自动目标瞄准系统，称此类技术可能公然违反国际法，并呼吁各国领导人共同建立人工智能监管框架，防止AI让世界陷入无休止的战争循环。",
+        "publishedAt": "2026-12-16 07:43:10",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163956175417.html",
+        "url": "https://finance.eastmoney.com/a/202612163956257025.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
         "themes": [
-          "AI算力",
-          "汽车链"
+          "AI算力"
         ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "横琴粤澳深度合作区实施宠物“一签多行” 最长有效期一年",
-        "summary": "【横琴粤澳深度合作区实施宠物“一签多行” 最长有效期一年】宠物“一签多行”政策15日在横琴粤澳深度合作区正式落地实施。海关总署12月初发布的《关于优化澳门居民携带宠物进入横琴粤澳深度合作区检疫监管措施的公告》明确，自12月15日起，在横琴合作区学习、就业、创业、生活的澳门居民，携带宠物经横琴口岸入境，可凭澳门市政署出具的宠物“往返合作区签注”向拱北海关申报…",
-        "publishedAt": "2026-12-16 02:23:15",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163956174958.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
@@ -159294,11 +159279,11 @@
         "noticeType": "专项说明/独立意见"
       },
       {
-        "title": "美联储威廉姆斯：现在不是就利率提供前瞻性指引的时候",
-        "summary": "【美联储威廉姆斯：现在不是就利率提供前瞻性指引的时候】美联储威廉姆斯表示，现在不是就利率提供前瞻性指引的时候，政策将需要根据数据作出反应。美联储拥有一整套沟通工具，可用于分享对政策和前景的看法。美联储对其经济和政策思路给出了“相当清晰的看法”。",
-        "publishedAt": "2026-12-16 02:59:29",
+        "title": "中金零售美妆板块2027年度展望：聚焦情绪消费主线，静待景气修复",
+        "summary": "【中金零售美妆板块2027年度展望：聚焦情绪消费主线，静待景气修复】中金零售美妆板块2027年度展望指出，展望2027年，在消费环境整体弱复苏的基础假设下，认为零售美妆行业投资宜把握结构性机会，重点围绕三条主线。全面修复仍需静待政策托底。",
+        "publishedAt": "2026-12-16 07:44:00",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163956175614.html",
+        "url": "https://finance.eastmoney.com/a/202612163956272190.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
@@ -159308,31 +159293,53 @@
         "noticeType": ""
       },
       {
-        "title": "周二（12月15日） 美联储隔夜逆回购协议（RRP）使用规模为3.32亿美元",
-        "summary": "周二（12月15日），美联储隔夜逆回购协议（RRP）使用规模为3.32亿美元。",
-        "publishedAt": "2026-12-16 02:25:32",
+        "title": "Anthropic呼吁明年立法 强制第三方监督机构进驻AI巨头",
+        "summary": "【Anthropic呼吁明年立法 强制第三方监督机构进驻AI巨头】北京时间12月16日，当地时间12月15日，AI公司Anthropic发布一份政策建议，呼吁立法者在2027年通过相关法律，强制要求前沿AI企业接受第三方独立评估机构常驻监督，并赋予评估人员与企业内部安全团队相近的访问权限。",
+        "publishedAt": "2026-12-16 07:42:23",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163956175055.html",
+        "url": "https://finance.eastmoney.com/a/202612163956250477.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
-          "金融"
+          "AI算力"
         ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "美联储威廉姆斯：需要通过继续加息来遏制通胀 2027年货币政策可能“进一步收紧”",
-        "summary": "美联储威廉姆斯表示，需要通过继续加息来遏制通胀，2027年货币政策可能“进一步收紧”。美联储必须将通胀降至2%，加息将有助于实现这一目标；预计未来通胀将有所缓解，到2029年回落至2%。",
-        "publishedAt": "2026-12-16 02:17:40",
+        "title": "政策红利叠加订单落地 智算中心储能配套需求释放",
+        "summary": "【政策红利叠加订单落地 智算中心储能配套需求释放】今年以来，A股锂电池公司加速切入AIDC（智算中心）供电赛道，陆续推出适配的储能电芯及成套系统方案，部分公司释放订单放量、业绩高增信号，AIDC储能板块由此获得市场持续关注。",
+        "publishedAt": "2026-12-16 07:40:00",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163956174757.html",
+        "url": "https://finance.eastmoney.com/a/202612163956161292.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
-        "themes": [],
+        "themes": [
+          "AI算力",
+          "新能源",
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "广发证券机械板块2027年投资策略：稳健为盾，成长为矛",
+        "summary": "【广发证券机械板块2027年投资策略：稳健为盾，成长为矛】广发证券机械板块2027年投资策略指出，展望2027年，AI叙事从供给端高速扩张走向需求端商业化验证，地缘和能源溢价逐渐下降，稳健类、长期叙事类资产的投资价值正在提升；而金融条件从收紧走向边际缓和，可能导致成长股从单边趋势切换为更高波动、更依赖景气确认的结构性行情，需要关注国产链和新技术的变化等。",
+        "publishedAt": "2026-12-16 07:39:27",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612163956243385.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [
+          "AI算力",
+          "金融",
+          "能源"
+        ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
@@ -159538,7 +159545,7 @@
     }
   ],
   "reports": {
-    "active": "pre-market",
+    "active": "noon",
     "marketLevel": "冰",
     "emotionCycle": "退潮/冰点",
     "positionRule": {
@@ -159551,15 +159558,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-16 03:46:36",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 8 条；主题映射集中在 金融、AI算力、能源。",
+        "generatedAt": "2026-12-16 07:51:09",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 7 条；主题映射集中在 金融、有色稀土、AI算力。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为冰，总仓位按0%-25%控制。",
               "主线候选：半导体、人形机器人、自动化设备；首看 半导体 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、AI算力、能源；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、有色稀土、AI算力；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -159590,7 +159597,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-15 18:50:16",
+        "generatedAt": "2026-12-16 07:50:20",
         "summary": "上午情绪分 8，涨停 40 家，跌停 31 家，炸板 28 家，连板 6 家，最高 3 板。",
         "sections": [
           {
@@ -159629,7 +159636,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-15 18:50:16",
+        "generatedAt": "2026-12-16 07:50:20",
         "summary": "市场温度 冰，情绪周期偏退潮/冰点。亏钱效应占优，先防守再进攻",
         "sections": [
           {
