@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-15",
     "phase": "盘中快照",
-    "generatedAt": "2026-12-15 12:04:13",
+    "generatedAt": "2026-12-15 12:47:40",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -13,7 +13,7 @@
       "changePct": -0.17,
       "turnover": "4009亿",
       "turnoverValue": 400874761666.0,
-      "quoteTime": "2026-12-15 12:04:00",
+      "quoteTime": "2026-12-15 12:05:00",
       "source": "腾讯直连"
     },
     {
@@ -22,7 +22,7 @@
       "changePct": -0.41,
       "turnover": "4382亿",
       "turnoverValue": 438156574727.0,
-      "quoteTime": "2026-12-15 12:03:12",
+      "quoteTime": "2026-12-15 12:05:12",
       "source": "腾讯直连"
     },
     {
@@ -31,7 +31,7 @@
       "changePct": -0.57,
       "turnover": "1910亿",
       "turnoverValue": 191029872150.0,
-      "quoteTime": "2026-12-15 12:03:27",
+      "quoteTime": "2026-12-15 12:05:27",
       "source": "腾讯直连"
     },
     {
@@ -40,7 +40,7 @@
       "changePct": 0.63,
       "turnover": "500亿",
       "turnoverValue": 50035573056.0,
-      "quoteTime": "2026-12-15 12:04:00",
+      "quoteTime": "2026-12-15 12:05:00",
       "source": "腾讯直连"
     }
   ],
@@ -701,6 +701,20 @@
         "note": "涨跌幅 -1.25%，领涨 纳百川 +11.90%"
       },
       {
+        "name": "DeepSeek概念",
+        "netInflow": -821300.0,
+        "changePct": -1.51,
+        "type": "概念",
+        "note": "涨跌幅 -1.51%，领涨 二六三 +9.15%"
+      },
+      {
+        "name": "数据中心(AIDC)",
+        "netInflow": -773900.0,
+        "changePct": -1.33,
+        "type": "概念",
+        "note": "涨跌幅 -1.33%，领涨 上海洗霸 +10.01%"
+      },
+      {
         "name": "数字经济",
         "netInflow": -733600.0,
         "changePct": -1.73,
@@ -743,13 +757,6 @@
         "note": "涨跌幅 -1.73%，领涨 信息发展 +5.61%"
       },
       {
-        "name": "信创",
-        "netInflow": -542800.0,
-        "changePct": -2.44,
-        "type": "概念",
-        "note": "涨跌幅 -2.44%，领涨 二六三 +9.15%"
-      },
-      {
         "name": "创投",
         "netInflow": -523000.0,
         "changePct": -1.2,
@@ -757,18 +764,11 @@
         "note": "涨跌幅 -1.20%，领涨 紫竹高科 +10.03%"
       },
       {
-        "name": "区块链",
-        "netInflow": -520000.0,
-        "changePct": -2.22,
-        "type": "概念",
-        "note": "涨跌幅 -2.22%，领涨 二六三 +9.15%"
-      },
-      {
-        "name": "智慧城市",
+        "name": "AI智能体",
         "netInflow": -518400.0,
-        "changePct": -1.83,
+        "changePct": -1.5,
         "type": "概念",
-        "note": "涨跌幅 -1.83%，领涨 奥雅股份 +6.27%"
+        "note": "涨跌幅 -1.50%，领涨 中重科技 +9.97%"
       }
     ]
   },
@@ -805,28 +805,12 @@
     ],
     "down": [
       {
-        "name": "信创",
-        "type": "概念",
-        "changePct": -2.44,
-        "excessPct": -2.27,
-        "netInflow": -542800.0,
-        "note": "涨跌幅 -2.44%，领涨 二六三 +9.15%"
-      },
-      {
         "name": "IT服务",
         "type": "行业",
         "changePct": -2.36,
         "excessPct": -2.19,
         "netInflow": -229500.0,
         "note": "涨跌幅 -2.36%，领涨 浙大网新 +5.37%"
-      },
-      {
-        "name": "区块链",
-        "type": "概念",
-        "changePct": -2.22,
-        "excessPct": -2.05,
-        "netInflow": -520000.0,
-        "note": "涨跌幅 -2.22%，领涨 二六三 +9.15%"
       },
       {
         "name": "软件开发",
@@ -845,14 +829,6 @@
         "note": "涨跌幅 -1.93%，领涨 二六三 +9.15%"
       },
       {
-        "name": "智慧城市",
-        "type": "概念",
-        "changePct": -1.83,
-        "excessPct": -1.66,
-        "netInflow": -518400.0,
-        "note": "涨跌幅 -1.83%，领涨 奥雅股份 +6.27%"
-      },
-      {
         "name": "数字经济",
         "type": "概念",
         "changePct": -1.73,
@@ -867,6 +843,30 @@
         "excessPct": -1.56,
         "netInflow": -552800.0,
         "note": "涨跌幅 -1.73%，领涨 信息发展 +5.61%"
+      },
+      {
+        "name": "通信设备",
+        "type": "行业",
+        "changePct": -1.72,
+        "excessPct": -1.55,
+        "netInflow": -117400.0,
+        "note": "涨跌幅 -1.72%，领涨 亿联网络 +3.54%"
+      },
+      {
+        "name": "腾讯概念",
+        "type": "概念",
+        "changePct": -1.68,
+        "excessPct": -1.51,
+        "netInflow": -568000.0,
+        "note": "涨跌幅 -1.68%，领涨 上海洗霸 +10.01%"
+      },
+      {
+        "name": "保险",
+        "type": "行业",
+        "changePct": -1.68,
+        "excessPct": -1.51,
+        "netInflow": -108400.0,
+        "note": "涨跌幅 -1.68%，领涨 新华保险 -0.63%"
       }
     ]
   },
@@ -152832,7 +152832,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "冰",
@@ -153004,20 +153005,25 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-15",
-    "generatedAt": "2026-12-15 12:05:22",
+    "generatedAt": "2026-12-15 12:48:52",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 5 条；主题映射集中在 金融、有色稀土、AI算力。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 4 条；主题映射集中在 金融、有色稀土、半导体。",
     "themes": [
       {
         "name": "金融",
-        "score": 19,
+        "score": 13,
         "isFocusBoard": false
       },
       {
         "name": "有色稀土",
-        "score": 14,
+        "score": 12,
         "isFocusBoard": false
+      },
+      {
+        "name": "半导体",
+        "score": 10,
+        "isFocusBoard": true
       },
       {
         "name": "AI算力",
@@ -153025,22 +153031,17 @@
         "isFocusBoard": false
       },
       {
-        "name": "半导体",
-        "score": 5,
-        "isFocusBoard": true
+        "name": "新能源",
+        "score": 3,
+        "isFocusBoard": false
+      },
+      {
+        "name": "汽车链",
+        "score": 2,
+        "isFocusBoard": false
       },
       {
         "name": "医药",
-        "score": 2,
-        "isFocusBoard": false
-      },
-      {
-        "name": "机器人",
-        "score": 2,
-        "isFocusBoard": false
-      },
-      {
-        "name": "新能源",
         "score": 2,
         "isFocusBoard": false
       }
@@ -153099,35 +153100,15 @@
         "noticeType": "其它风险提示公告"
       },
       {
-        "title": "AI繁荣正重演次贷危机剧本？美银警示“财富驱动型繁荣”反转风险",
-        "summary": "【AI繁荣正重演次贷危机剧本？美银警示“财富驱动型繁荣”反转风险】美国银行全球研究（BofAGlobalResearch）策略师团队认为，投资者可能低估了这种情况发生的可能性，因为人工智能繁荣带来的财富大幅增长，已经“锚定”了人们对未来几年财富进一步增长的预期，就像 2007 年次贷危机期间房价上涨一样。",
-        "publishedAt": "2026-12-15 11:44:46",
+        "title": "日本30年期国债收益率下跌3个基点至3.78%",
+        "summary": "日本30年期国债收益率下跌3个基点至3.78%。",
+        "publishedAt": "2026-12-15 12:12:13",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612153955601770.html",
+        "url": "https://finance.eastmoney.com/a/202612153955620981.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
-        "themes": [
-          "AI算力",
-          "金融"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "科创50指数上涨0.63% 两市半日缩量超1500亿 机器人产业链活跃",
-        "summary": "【午盘播报】沪指下跌0.17%，报3626.56点；深成指下跌0.41%，报10704.92点；创业板指下跌0.57%，报2309.35点；科创50指数上涨0.63%，报1341.51点，两市半日合计成交8390亿。盘面上，电机、燃气、机器人执行器、自动化设备、减速器、电池板块涨幅居前，渔业、电子身份证、旅游及景区、数字货币、数字水印、数据安全表现不佳，领…",
-        "publishedAt": "2026-12-15 11:30:54",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612153955608146.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [
-          "机器人",
-          "新能源"
-        ],
+        "themes": [],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
@@ -153283,25 +153264,27 @@
         "noticeType": "专项说明/独立意见"
       },
       {
-        "title": "商汤科技等成立智算方舟投资合伙企业",
-        "summary": "【商汤科技等成立智算方舟投资合伙企业】企查查APP显示，近日，福建智算方舟二号投资合伙企业（有限合伙）成立，出资额3281万元，经营范围包含：以自有资金从事投资活动；企业管理；企业管理咨询；信息咨询服务（不含许可类信息咨询服务）。企查查股权穿透显示，该合伙企业由上海商汤科技开发有限公司等共同持股。",
-        "publishedAt": "2026-12-15 11:47:12",
+        "title": "英杰电气：无法预判四季度光伏收入是否环比大幅增长",
+        "summary": "【英杰电气：无法预判四季度光伏收入是否环比大幅增长】英杰电气在互动平台表示，光伏订单转化及收入确认节奏受客户验收计划、项目调试进度等多种因素影响，存在不确定性，公司无法预判四季度光伏收入是否环比大幅增长。公司将积极推进项目交付与验收工作，相关收入确认以满足会计准则及客户验收条件为准。",
+        "publishedAt": "2026-12-15 12:40:00",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612153955614180.html",
+        "url": "https://finance.eastmoney.com/a/202612153955624686.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
-        "themes": [],
+        "themes": [
+          "新能源"
+        ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "派杰投资将甲骨文的目标价从225美元下调至175美元",
-        "summary": "派杰投资将甲骨文(ORCL.N)的目标价从225美元下调至175美元。",
-        "publishedAt": "2026-12-15 11:32:43",
+        "title": "机构：第三季度全球公共显示屏出货量环比增长6.8%",
+        "summary": "【机构：第三季度全球公共显示屏出货量环比增长6.8%】12月15日，根据Omdia最新发布的《公共显示市场追踪报告》，得益于中国以及中东和非洲地区强劲的出货增长，2026年第三季度全球公共显示屏及标牌电视出货量实现了6.8%的环比增长。尽管同比出现2.3%的下滑，但全球总出货量仍突破了185万台。第三季度，标牌及信息显示屏的出货量继续保持最大市场份额，占比…",
+        "publishedAt": "2026-12-15 12:29:38",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612153955608238.html",
+        "url": "https://finance.eastmoney.com/a/202612153955621723.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
@@ -153334,6 +153317,22 @@
         "credibility": "财经日历",
         "impact": "宏观关注",
         "themes": [],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国11月纽约联储1年黄金涨幅预期(%)",
+        "summary": "美国11月纽约联储1年黄金涨幅预期(%)；公布 4.7，预期 nan，前值 5.1。",
+        "publishedAt": "2026-12-15 00:00",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
         "tickers": [],
         "importance": 2,
         "noticeType": ""
@@ -153545,15 +153544,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-15 12:05:22",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 5 条；主题映射集中在 金融、有色稀土、AI算力。",
+        "generatedAt": "2026-12-15 12:48:52",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 4 条；主题映射集中在 金融、有色稀土、半导体。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为冰，总仓位按0%-25%控制。",
               "主线候选：自动化设备、半导体、汽车零部件；首看 自动化设备 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、有色稀土、AI算力；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、有色稀土、半导体；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -153584,7 +153583,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-15 12:04:13",
+        "generatedAt": "2026-12-15 12:47:40",
         "summary": "上午情绪分 28，涨停 30 家，跌停 20 家，炸板 27 家，连板 7 家，最高 5 板。",
         "sections": [
           {
@@ -153592,7 +153591,7 @@
             "items": [
               "涨停 30 家，跌停 20 家，炸板率 47%，最高连板 5 板。",
               "主线候选：自动化设备、半导体、汽车零部件；首看 自动化设备 的前排承接和中军量能。",
-              "弱势方向：信创、IT服务、区块链，相关后排不做反包幻想。"
+              "弱势方向：IT服务、软件开发、通信服务，相关后排不做反包幻想。"
             ]
           },
           {
@@ -153623,7 +153622,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-15 12:04:13",
+        "generatedAt": "2026-12-15 12:47:40",
         "summary": "市场温度 冰，情绪周期偏退潮/冰点。亏钱效应占优，先防守再进攻",
         "sections": [
           {
