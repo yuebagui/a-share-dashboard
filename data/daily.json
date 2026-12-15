@@ -1,10 +1,12 @@
 {
   "meta": {
     "tradeDate": "2026-12-15",
-    "phase": "盘后复盘",
+    "phase": "盘前简报",
     "generatedAt": "2026-12-15 18:50:16",
     "source": "akshare: eastmoney/ths public data",
-    "errors": []
+    "errors": [],
+    "marketGeneratedAt": "2026-12-15 18:50:16",
+    "lastNewsAt": "2026-12-16 03:46:36"
   },
   "indices": [
     {
@@ -158997,73 +158999,306 @@
     ]
   },
   "newsBrief": {
-    "tradeDate": "2026-12-15",
-    "generatedAt": "2026-12-15 18:52:15",
+    "tradeDate": "2026-12-16",
+    "generatedAt": "2026-12-16 03:46:36",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [
-      "notices: Expecting value: line 1 column 1 (char 0)"
+      "macro-calendar: Failed to obtain Baidu cookies: Network request failed: Failed to perform, curl: (28) Connection timed out after 10000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
     ],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 7 条，风险 1 条；主题映射集中在 有色稀土、金融、新能源。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 8 条；主题映射集中在 金融、AI算力、能源。",
     "themes": [
       {
-        "name": "有色稀土",
-        "score": 15,
-        "isFocusBoard": false
-      },
-      {
         "name": "金融",
-        "score": 9,
-        "isFocusBoard": false
-      },
-      {
-        "name": "新能源",
-        "score": 6,
-        "isFocusBoard": false
-      },
-      {
-        "name": "能源",
-        "score": 6,
-        "isFocusBoard": false
-      },
-      {
-        "name": "汽车链",
-        "score": 5,
-        "isFocusBoard": false
-      },
-      {
-        "name": "医药",
-        "score": 3,
+        "score": 24,
         "isFocusBoard": false
       },
       {
         "name": "AI算力",
+        "score": 8,
+        "isFocusBoard": false
+      },
+      {
+        "name": "能源",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "汽车链",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "新能源",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "有色稀土",
         "score": 2,
         "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "法国监管部门称对英伟达的调查取得良好进展",
-        "summary": "法国监管部门称，对英伟达的调查取得良好进展。",
-        "publishedAt": "2026-12-15 18:29:34",
+        "title": "重庆港:重庆港回复上海证券交易所关于资产收购暨关联交易监管问询函的公告",
+        "summary": "重庆港(600279)：重庆港:重庆港回复上海证券交易所关于资产收购暨关联交易监管问询函的公告",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600279/AN202612151832751086.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "重庆港(600279)"
+        ],
+        "importance": 1,
+        "noticeType": "回复问询函公告"
+      },
+      {
+        "title": "倍轻松:关于公司银行账户部分资金被冻结的公告",
+        "summary": "倍轻松(688793)：倍轻松:关于公司银行账户部分资金被冻结的公告",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688793/AN202612151832749039.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "倍轻松(688793)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
+      },
+      {
+        "title": "*ST泉为:第五届董事会第十一次会议决议公告",
+        "summary": "*ST泉为(300716)：*ST泉为:第五届董事会第十一次会议决议公告",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300716/AN202612151832749016.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST泉为(300716)"
+        ],
+        "importance": 1,
+        "noticeType": "董事会决议公告"
+      },
+      {
+        "title": "*ST泉为:关于公司接受现金捐赠的公告(六)",
+        "summary": "*ST泉为(300716)：*ST泉为:关于公司接受现金捐赠的公告(六)",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300716/AN202612151832749027.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST泉为(300716)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
+      },
+      {
+        "title": "*ST泉为:2026年第二次临时股东会决议公告",
+        "summary": "*ST泉为(300716)：*ST泉为:2026年第二次临时股东会决议公告",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300716/AN202612151832749023.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST泉为(300716)"
+        ],
+        "importance": 1,
+        "noticeType": "股东大会决议公告"
+      },
+      {
+        "title": "加拿大央行行长麦克勒姆：人工智能正在放大市场和运营风险 尤其是网络风险",
+        "summary": "【加拿大央行行长麦克勒姆：人工智能正在放大市场和运营风险 尤其是网络风险】加拿大央行行长麦克勒姆表示，人工智能融资领域的脆弱性可能放大市场回调；互联性增强意味着更剧烈的回调可能远超科技股范围；人工智能项目日益依赖债务和长期承诺，这加大了杠杆叠加杠杆的可能性；人工智能正在放大市场和运营风险，尤其是网络风险；人工智能并未对通胀产生重大影响；加拿大银行对人工智能…",
+        "publishedAt": "2026-12-16 03:23:16",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612153955872266.html",
+        "url": "https://finance.eastmoney.com/a/202612163956180271.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
         "themes": [
-          "AI算力"
+          "AI算力",
+          "金融"
         ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "长信科技：控股股东一致行动人拟增持不低于2498万股",
-        "summary": "【长信科技：控股股东一致行动人拟增持不低于2498万股】长信科技(300088.SZ)公告称，公司控股股东芜湖铁元一致行动人铁路基金计划自公告披露之日起6个月内，通过集中竞价、大宗交易等方式增持公司股份，增持数量不低于2498万股且不超过4995.47万股。",
-        "publishedAt": "2026-12-15 18:44:24",
+        "title": "纳指、道指年内转跌",
+        "summary": "【纳指、道指年内转跌】纳指、道指年内转跌。截至目前，道琼斯指数跌1.34%，标普500指数跌0.81%，纳斯达克综合指数跌0.29%。苹果股价下跌1.24%，谷歌-A股价下跌1.03%，微软股价下跌1.39%，英伟达股价下跌2.53%，亚马逊股价上涨0.13%，SpaceX股价上涨0.74%，Meta股价上涨1.12%，特斯拉股价上涨1.11%。",
+        "publishedAt": "2026-12-16 02:51:54",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612153955888630.html",
+        "url": "https://finance.eastmoney.com/a/202612163956175417.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "AI算力",
+          "汽车链"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "横琴粤澳深度合作区实施宠物“一签多行” 最长有效期一年",
+        "summary": "【横琴粤澳深度合作区实施宠物“一签多行” 最长有效期一年】宠物“一签多行”政策15日在横琴粤澳深度合作区正式落地实施。海关总署12月初发布的《关于优化澳门居民携带宠物进入横琴粤澳深度合作区检疫监管措施的公告》明确，自12月15日起，在横琴合作区学习、就业、创业、生活的澳门居民，携带宠物经横琴口岸入境，可凭澳门市政署出具的宠物“往返合作区签注”向拱北海关申报…",
+        "publishedAt": "2026-12-16 02:23:15",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612163956174958.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "关于浙江明禾新能科技股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导备案报告",
+        "summary": "明禾新能(A26050)：关于浙江明禾新能科技股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导备案报告",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/A26050/AN202612161832752496.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "明禾新能(A26050)"
+        ],
+        "importance": 1,
+        "noticeType": "辅导企业基本情况"
+      },
+      {
+        "title": "长鑫科技:关于以集中竞价交易方式回购公司股份的回购报告书",
+        "summary": "长鑫科技(688825)：长鑫科技:关于以集中竞价交易方式回购公司股份的回购报告书",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688825/AN202612151832749741.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "长鑫科技(688825)"
+        ],
+        "importance": 1,
+        "noticeType": "回购报告书"
+      },
+      {
+        "title": "长鑫科技:关于回购股份部分用于注销并减少注册资本暨通知债权人的公告",
+        "summary": "长鑫科技(688825)：长鑫科技:关于回购股份部分用于注销并减少注册资本暨通知债权人的公告",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688825/AN202612151832749740.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "长鑫科技(688825)"
+        ],
+        "importance": 1,
+        "noticeType": "公司注册资本变更"
+      },
+      {
+        "title": "宸展光电:关于宸展光电(厦门)股份有限公司2024年限制性股票激励计划回购注销部分限制性股票的法律意见",
+        "summary": "宸展光电(003019)：宸展光电:关于宸展光电(厦门)股份有限公司2024年限制性股票激励计划回购注销部分限制性股票的法律意见",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/003019/AN202612151832749019.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "宸展光电(003019)"
+        ],
+        "importance": 1,
+        "noticeType": "法律意见书"
+      },
+      {
+        "title": "诺普信:投资者活动关系记录表",
+        "summary": "诺普信(002215)：诺普信:投资者活动关系记录表",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002215/AN202612151832749018.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "诺普信(002215)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "宸展光电:关于2027年度使用部分闲置自有资金购买理财产品的公告",
+        "summary": "宸展光电(003019)：宸展光电:关于2027年度使用部分闲置自有资金购买理财产品的公告",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/003019/AN202612151832749026.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "宸展光电(003019)"
+        ],
+        "importance": 1,
+        "noticeType": "投资理财"
+      },
+      {
+        "title": "宸展光电:董事会薪酬与考核委员会关于公司回购注销2024年限制性股票激励计划部分限制性股票的核查意见",
+        "summary": "宸展光电(003019)：宸展光电:董事会薪酬与考核委员会关于公司回购注销2024年限制性股票激励计划部分限制性股票的核查意见",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/003019/AN202612151832749025.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "宸展光电(003019)"
+        ],
+        "importance": 1,
+        "noticeType": "专项说明/独立意见"
+      },
+      {
+        "title": "美联储威廉姆斯：现在不是就利率提供前瞻性指引的时候",
+        "summary": "【美联储威廉姆斯：现在不是就利率提供前瞻性指引的时候】美联储威廉姆斯表示，现在不是就利率提供前瞻性指引的时候，政策将需要根据数据作出反应。美联储拥有一整套沟通工具，可用于分享对政策和前景的看法。美联储对其经济和政策思路给出了“相当清晰的看法”。",
+        "publishedAt": "2026-12-16 02:59:29",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612163956175614.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
@@ -159073,11 +159308,11 @@
         "noticeType": ""
       },
       {
-        "title": "测绘股份：拟3000万元—6000万元回购公司股份",
-        "summary": "【测绘股份：拟3000万元—6000万元回购公司股份】测绘股份(300826)12月15日公告，公司拟以3000万元—6000万元回购公司股份，回购价格不超过16元/股。",
-        "publishedAt": "2026-12-15 18:42:07",
+        "title": "周二（12月15日） 美联储隔夜逆回购协议（RRP）使用规模为3.32亿美元",
+        "summary": "周二（12月15日），美联储隔夜逆回购协议（RRP）使用规模为3.32亿美元。",
+        "publishedAt": "2026-12-16 02:25:32",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612153955886819.html",
+        "url": "https://finance.eastmoney.com/a/202612163956175055.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
@@ -159089,231 +159324,14 @@
         "noticeType": ""
       },
       {
-        "title": "2026贺岁档总票房破8亿",
-        "summary": "【2026贺岁档总票房破8亿】据灯塔专业版，截至12月15日18时31分，2026年贺岁档（11月27日—12月31日）档期总票房（含预售）突破8亿，《复仇者联盟5》《泥面人》《王俊凯“当·潮汐漫溢”演唱会》暂列档期票房前三。",
-        "publishedAt": "2026-12-15 18:41:23",
+        "title": "美联储威廉姆斯：需要通过继续加息来遏制通胀 2027年货币政策可能“进一步收紧”",
+        "summary": "美联储威廉姆斯表示，需要通过继续加息来遏制通胀，2027年货币政策可能“进一步收紧”。美联储必须将通胀降至2%，加息将有助于实现这一目标；预计未来通胀将有所缓解，到2029年回落至2%。",
+        "publishedAt": "2026-12-16 02:17:40",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612153955886321.html",
+        "url": "https://finance.eastmoney.com/a/202612163956174757.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "天齐锂业：取得不超7.2亿元股票回购专项贷款承诺函",
-        "summary": "【天齐锂业：取得不超7.2亿元股票回购专项贷款承诺函】天齐锂业(002466.SZ)公告称，公司近日取得中国银行四川省分行出具的《贷款承诺函》，贷款金额不超过7.2亿元，贷款期限3年，贷款用途为A股股票回购，承诺函有效期1年。公司实际使用的回购专项贷款金额与自有资金合计不超过本次回购金额上限。",
-        "publishedAt": "2026-12-15 18:35:27",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612153955879775.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "有色稀土",
-          "金融"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "震裕科技：子公司拟投资不超过10亿元建设新能源电池结构件项目",
-        "summary": "【震裕科技：子公司拟投资不超过10亿元建设新能源电池结构件项目】12月15日，震裕科技(300953.SZ)公告称，公司全资子公司厦门震裕汽车部件有限公司拟投资建设震裕科技新能源电池结构件项目，总投资不超过10亿元，其中三年内计划投资额2.5亿元。",
-        "publishedAt": "2026-12-15 18:31:25",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612153955878211.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "新能源",
-          "汽车链",
-          "能源"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "深科达：拟0.5亿元至1亿元回购公司股份",
-        "summary": "【深科达：拟0.5亿元至1亿元回购公司股份】深科达(688328.SH)公告称，公司拟以集中竞价交易方式回购股份，回购金额不低于0.5亿元且不超过1亿元，回购价格不超过72.23元/股。本次回购股份全部用于维护公司价值及股东权益，回购期限为董事会审议通过之日起3个月内。",
-        "publishedAt": "2026-12-15 18:31:20",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612153955877794.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "圣泉集团：拟9900万元参投国泰海通圣泉君源基金",
-        "summary": "【圣泉集团：拟9900万元参投国泰海通圣泉君源基金】圣泉集团(605589)12月15日公告，公司以自有资金9900万元与国泰君安创新投资有限公司等共同设立国泰海通圣泉君源(衢州)创业投资基金合伙企业(有限合伙)，合伙企业的认缴出资总额为4.5亿元，公司认缴出资占比22%。合伙企业聚焦的投资领域包括但不限于新材料、新一代信息技术、生物产业、新能源产业、高端…",
-        "publishedAt": "2026-12-15 18:29:00",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612153955877694.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "新能源",
-          "医药",
-          "能源"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "美国11月纽约联储1年通胀预期(%)",
-        "summary": "美国11月纽约联储1年通胀预期(%)；公布 3.5，预期 nan，前值 3.9。",
-        "publishedAt": "2026-12-15 00:00",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国11月纽约联储3年通胀预期(%)",
-        "summary": "美国11月纽约联储3年通胀预期(%)；公布 3.2，预期 nan，前值 3.3。",
-        "publishedAt": "2026-12-15 00:00",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国11月纽约联储1年黄金涨幅预期(%)",
-        "summary": "美国11月纽约联储1年黄金涨幅预期(%)；公布 4.7，预期 nan，前值 5.1。",
-        "publishedAt": "2026-12-15 00:00",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月14日iShares黄金持仓-每日更新(吨)",
-        "summary": "美国12月14日iShares黄金持仓-每日更新(吨)；公布 459.63，预期 nan，前值 459.63。",
-        "publishedAt": "2026-12-15 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月14日SPDR黄金持仓-每日更新(吨)",
-        "summary": "美国12月14日SPDR黄金持仓-每日更新(吨)；公布 1028.74，预期 nan，前值 1034.43。",
-        "publishedAt": "2026-12-15 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月11日COMEX黄金库存-每日更新(百盎司)",
-        "summary": "美国12月11日COMEX黄金库存-每日更新(百盎司)；公布 219190.75，预期 nan，前值 219682.02。",
-        "publishedAt": "2026-12-15 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月14日iShares白银持仓-每日更新(吨)",
-        "summary": "美国12月14日iShares白银持仓-每日更新(吨)；公布 15434.86，预期 nan，前值 15440.47。",
-        "publishedAt": "2026-12-15 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "中国11月社会消费品零售总额年率(%)",
-        "summary": "中国11月社会消费品零售总额年率(%)；公布 0.5，预期 0.7，前值 0.4。",
-        "publishedAt": "2026-12-15 10:00",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "中来股份：股东林建伟拟协议转让5.41%股份",
-        "summary": "【中来股份：股东林建伟拟协议转让5.41%股份】中来股份(300393.SZ)公告称，公司股东林建伟与胡靖签署《股份转让协议》，拟通过协议转让方式向胡靖转让其持有的公司5900万股无限售流通股份，占公司总股本的5.41%，转让价格为4.13元/股，转让总价款为2.44亿元。本次权益变动后，林建伟持股比例由15.00%下降至7.94%。",
-        "publishedAt": "2026-12-15 18:44:20",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612153955888731.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "2026美丽健康产业创新发展大会在济南举办",
-        "summary": "【2026美丽健康产业创新发展大会在济南举办】12月15日，2026美丽健康产业创新发展大会在济南举行。大会聚焦美丽健康产业，围绕前沿技术、原料创新、产品开发及全球化发展等核心议题展开深入研讨，旨在搭建开放融合的交流平台，推动产学研用深度对接。大会上，合成生物与功能糖中试放大及产业化平台、中韩海洋美妆联合实验室揭牌。",
-        "publishedAt": "2026-12-15 18:40:00",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612153955885948.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
         "themes": [],
         "tickers": [],
         "importance": 1,
@@ -159520,7 +159538,7 @@
     }
   ],
   "reports": {
-    "active": "post-market",
+    "active": "pre-market",
     "marketLevel": "冰",
     "emotionCycle": "退潮/冰点",
     "positionRule": {
@@ -159533,15 +159551,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-15 18:52:15",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 7 条，风险 1 条；主题映射集中在 有色稀土、金融、新能源。",
+        "generatedAt": "2026-12-16 03:46:36",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 8 条；主题映射集中在 金融、AI算力、能源。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为冰，总仓位按0%-25%控制。",
               "主线候选：半导体、人形机器人、自动化设备；首看 半导体 的前排承接和中军量能。",
-              "新闻/公告映射主题：有色稀土、金融、新能源；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、AI算力、能源；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -159637,7 +159655,7 @@
               "今日炸板 28 只，追高前先看前排封单和回封质量。",
               "今日跌停 31 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 国企改革，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：法国监管部门称对英伟达的调查取得良好进展。",
+              "新闻/公告风险：重庆港:重庆港回复上海证券交易所关于资产收购暨关联交易监管问询函的公告；倍轻松:关于公司银行账户部分资金被冻结的公告。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
