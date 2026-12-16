@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-17",
     "phase": "盘中快照",
-    "generatedAt": "2026-12-17 02:47:14",
+    "generatedAt": "2026-12-17 05:37:21",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -156775,7 +156775,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "冰",
@@ -156947,19 +156948,14 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-17",
-    "generatedAt": "2026-12-17 02:48:00",
+    "generatedAt": "2026-12-17 05:38:08",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 7 条；主题映射集中在 金融、AI算力、有色稀土。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 6 条；主题映射集中在 AI算力、有色稀土、半导体。",
     "themes": [
       {
-        "name": "金融",
-        "score": 10,
-        "isFocusBoard": false
-      },
-      {
         "name": "AI算力",
-        "score": 10,
+        "score": 13,
         "isFocusBoard": false
       },
       {
@@ -156968,22 +156964,22 @@
         "isFocusBoard": false
       },
       {
-        "name": "能源",
+        "name": "半导体",
         "score": 8,
         "isFocusBoard": false
       },
       {
-        "name": "半导体",
-        "score": 3,
+        "name": "金融",
+        "score": 8,
         "isFocusBoard": false
       },
       {
-        "name": "低空经济",
-        "score": 2,
+        "name": "能源",
+        "score": 6,
         "isFocusBoard": false
       },
       {
-        "name": "机器人",
+        "name": "军工",
         "score": 2,
         "isFocusBoard": false
       }
@@ -157092,20 +157088,6 @@
         "noticeType": "其它风险提示公告"
       },
       {
-        "title": "惠誉评级称：2026年11月美国私人信贷违约率降至5.8%",
-        "summary": "惠誉评级称，2026年11月美国私人信贷违约率降至5.8%，美国11月违约活动放缓，但2027年信用风险上升。",
-        "publishedAt": "2026-12-17 02:37:38",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612173957255882.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
         "title": "久日新材:天津久日新材料股份有限公司关于参与设立的投资基金增资、延长存续期暨关联交易的进展公告",
         "summary": "久日新材(688199)：久日新材:天津久日新材料股份有限公司关于参与设立的投资基金增资、延长存续期暨关联交易的进展公告",
         "publishedAt": "2026-12-17",
@@ -157204,33 +157186,61 @@
         "noticeType": "股东/实际控制人股份增持"
       },
       {
-        "title": "半导体主题ETF突破2000亿元 设备赛道资金与景气度共振",
-        "summary": "【半导体主题ETF突破2000亿元 设备赛道资金与景气度共振】12月16日晚间，艾森股份、京仪装备双双披露股东权益变动公告，市场关注的ETF“举牌”上市公司情形再次进入大众视野。公告显示：科创半导体ETF华夏于12月14日至12月15日增持艾森股份126.3349万股，持股比例由5.00%增至6.03%；该基金还于12月15日增持京仪装备66.48万股，持…",
-        "publishedAt": "2026-12-17 02:30:17",
+        "title": "据悉OpenAI最新一轮融资仍未完成",
+        "summary": "【据悉OpenAI最新一轮融资仍未完成】据报道，投资者和OpenAI前员工透露，OpenAI最新一轮融资仍未完成。OpenAI正寻求以1.25万亿美元的估值融资至多200亿美元。这一估值目标此前曾被下调，此前公司的目标估值至少为1.4万亿美元。一名投资者透露，OpenAI已于11月初完成本轮融资中的110亿美元，但目前仍难以筹集剩余资金，越来越多的投资者开…",
+        "publishedAt": "2026-12-17 05:20:38",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612173957254143.html",
+        "url": "https://finance.eastmoney.com/a/202612173957271262.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
-          "半导体"
+          "AI算力"
         ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "周三（12月16日） 美联储隔夜逆回购协议（RRP）使用规模为98.71亿美元",
-        "summary": "周三（12月16日），美联储隔夜逆回购协议（RRP）使用规模为98.71亿美元。",
-        "publishedAt": "2026-12-17 02:16:43",
+        "title": "上市券商中期分红迎来集中落地期 板块或步入政策底市场底交汇阶段",
+        "summary": "【上市券商中期分红迎来集中落地期 板块或步入政策底市场底交汇阶段】上市券商2026年中期分红稳步推进。Choice数据显示，截至12月16日，已有24家券商完成分红实施，累计派现金额约187亿元。其中，头部券商派现规模领跑，不少中小券商分红比率同样亮眼。随着中期分红集中落地，券商的红利属性成为市场热议话题。部分业内人士表示，头部券商已具备红利股的估值表征，…",
+        "publishedAt": "2026-12-17 04:36:57",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612173957255562.html",
+        "url": "https://finance.eastmoney.com/a/202612173957253775.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
           "金融"
         ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "促消费政策向“系统发力”升级 释放内需潜力",
+        "summary": "【促消费政策向“系统发力”升级 释放内需潜力】中央经济工作会议将“培育和激发内需潜力”列为做好明年经济工作要把握的几个重大问题之首，提出“要整体优化扩大内需政策，推动消费扩容提质”。近日，国家发展改革委、财政部等多部门分别召开会议，传达学习贯彻中央经济工作会议精神，部署明年重点工作。优化支持政策，推动消费扩容提质成为多部门发力方向之一。",
+        "publishedAt": "2026-12-17 04:16:09",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612173957255369.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "美国财长贝森特表示：美国股市大跌是两个因素共同作用的结果 希望美联储不要过度收紧政策",
+        "summary": "美国财长贝森特表示，美国股市大跌是两个因素共同作用的结果，希望美联储不要过度收紧政策。",
+        "publishedAt": "2026-12-17 03:35:45",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612173957258747.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
@@ -157253,20 +157263,6 @@
         "title": "新西兰第三季度GDP年率-生产法季调后(%)",
         "summary": "新西兰第三季度GDP年率-生产法季调后(%)；公布 nan，预期 2.1，前值 2.6。",
         "publishedAt": "2026-12-17 05:45",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月16日iShares白银持仓-每日更新(吨)",
-        "summary": "美国12月16日iShares白银持仓-每日更新(吨)；公布 nan，预期 nan，前值 15434.86。",
-        "publishedAt": "2026-12-17 06:30",
         "source": "百度财经日历",
         "url": "",
         "category": "macro",
@@ -157442,15 +157438,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-17 02:48:00",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 7 条；主题映射集中在 金融、AI算力、有色稀土。",
+        "generatedAt": "2026-12-17 05:38:08",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 6 条；主题映射集中在 AI算力、有色稀土、半导体。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为冰，总仓位按0%-25%控制。",
               "主线候选：共封装光学(CPO)、人形机器人、通信设备；首看 共封装光学(CPO) 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、AI算力、有色稀土；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：AI算力、有色稀土、半导体；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -157481,7 +157477,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-17 02:47:14",
+        "generatedAt": "2026-12-17 05:37:21",
         "summary": "上午情绪分 22，涨停 32 家，跌停 25 家，炸板 21 家，连板 5 家，最高 3 板。",
         "sections": [
           {
@@ -157520,7 +157516,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-17 02:47:14",
+        "generatedAt": "2026-12-17 05:37:21",
         "summary": "市场温度 冰，情绪周期偏退潮/冰点。亏钱效应占优，先防守再进攻",
         "sections": [
           {
