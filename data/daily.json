@@ -1,8 +1,8 @@
 {
   "meta": {
-    "tradeDate": "2026-12-16",
-    "phase": "盘后复盘",
-    "generatedAt": "2026-12-16 22:52:40",
+    "tradeDate": "2026-12-17",
+    "phase": "盘中快照",
+    "generatedAt": "2026-12-17 02:10:25",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -159503,176 +159503,162 @@
     ]
   },
   "newsBrief": {
-    "tradeDate": "2026-12-16",
-    "generatedAt": "2026-12-16 22:53:48",
+    "tradeDate": "2026-12-17",
+    "generatedAt": "2026-12-17 02:11:35",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 8 条；主题映射集中在 有色稀土、金融、能源。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 7 条；主题映射集中在 AI算力、金融、有色稀土。",
     "themes": [
       {
-        "name": "有色稀土",
-        "score": 13,
-        "isFocusBoard": false
-      },
-      {
-        "name": "金融",
+        "name": "AI算力",
         "score": 12,
         "isFocusBoard": false
       },
       {
+        "name": "金融",
+        "score": 9,
+        "isFocusBoard": false
+      },
+      {
+        "name": "有色稀土",
+        "score": 9,
+        "isFocusBoard": false
+      },
+      {
         "name": "能源",
-        "score": 5,
+        "score": 8,
         "isFocusBoard": false
       },
       {
-        "name": "汽车链",
-        "score": 4,
-        "isFocusBoard": false
-      },
-      {
-        "name": "AI算力",
-        "score": 4,
+        "name": "机器人",
+        "score": 2,
         "isFocusBoard": false
       },
       {
         "name": "半导体",
         "score": 2,
         "isFocusBoard": false
+      },
+      {
+        "name": "汽车链",
+        "score": 2,
+        "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "ST合纵:广东华商(长沙)律师事务所关于合纵科技股份有限公司2026年第一次临时股东会的法律意见书",
-        "summary": "ST合纵(300477)：ST合纵:广东华商(长沙)律师事务所关于合纵科技股份有限公司2026年第一次临时股东会的法律意见书",
-        "publishedAt": "2026-12-16",
+        "title": "汉马科技:汉马科技股票交易异常波动公告",
+        "summary": "汉马科技(600375)：汉马科技:汉马科技股票交易异常波动公告",
+        "publishedAt": "2026-12-17",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300477/AN202612161832797693.html",
+        "url": "https://data.eastmoney.com/notices/detail/600375/AN202612161832798005.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "ST合纵(300477)"
+          "汉马科技(600375)"
+        ],
+        "importance": 1,
+        "noticeType": "股票交易异常波动"
+      },
+      {
+        "title": "*ST特迅:广东华商律师事务所关于深圳奥特迅电力设备股份有限公司2026年第二次临时股东会的法律意见书",
+        "summary": "*ST特迅(002227)：*ST特迅:广东华商律师事务所关于深圳奥特迅电力设备股份有限公司2026年第二次临时股东会的法律意见书",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002227/AN202612161832797709.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "能源"
+        ],
+        "tickers": [
+          "*ST特迅(002227)"
         ],
         "importance": 1,
         "noticeType": "法律意见书"
       },
       {
-        "title": "ST合纵:2026年第一次临时股东会决议公告",
-        "summary": "ST合纵(300477)：ST合纵:2026年第一次临时股东会决议公告",
-        "publishedAt": "2026-12-16",
+        "title": "爱仕达:关于2027年度使用自有资金进行低风险理财产品投资的公告",
+        "summary": "爱仕达(002403)：爱仕达:关于2027年度使用自有资金进行低风险理财产品投资的公告",
+        "publishedAt": "2026-12-17",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300477/AN202612161832797649.html",
+        "url": "https://data.eastmoney.com/notices/detail/002403/AN202612161832797705.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "ST合纵(300477)"
+          "爱仕达(002403)"
+        ],
+        "importance": 1,
+        "noticeType": "投资理财"
+      },
+      {
+        "title": "*ST特迅:深圳奥特迅电力设备股份有限公司2026年度股东会第二次临时股东会决议公告",
+        "summary": "*ST特迅(002227)：*ST特迅:深圳奥特迅电力设备股份有限公司2026年度股东会第二次临时股东会决议公告",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002227/AN202612161832797699.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "能源"
+        ],
+        "tickers": [
+          "*ST特迅(002227)"
         ],
         "importance": 1,
         "noticeType": "股东大会决议公告"
       },
       {
-        "title": "清水源:离任董事持股及减持承诺事项的说明",
-        "summary": "清水源(300437)：清水源:离任董事持股及减持承诺事项的说明",
-        "publishedAt": "2026-12-16",
+        "title": "ST能特:关于收到中国证券监督管理委员会湖北监管局《行政处罚事先告知书》的公告",
+        "summary": "ST能特(002102)：ST能特:关于收到中国证券监督管理委员会湖北监管局《行政处罚事先告知书》的公告",
+        "publishedAt": "2026-12-17",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300437/AN202612161832797633.html",
+        "url": "https://data.eastmoney.com/notices/detail/002102/AN202612161832797637.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "ST能特(002102)"
+        ],
+        "importance": 1,
+        "noticeType": "处罚"
+      },
+      {
+        "title": "ST能特:关于公司股票交易被叠加实施其他风险警示的公告",
+        "summary": "ST能特(002102)：ST能特:关于公司股票交易被叠加实施其他风险警示的公告",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002102/AN202612161832797636.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "清水源(300437)"
+          "ST能特(002102)"
         ],
         "importance": 1,
-        "noticeType": "其他"
+        "noticeType": "其它风险提示公告"
       },
       {
-        "title": "苏轴股份:关于最近五年未被证券监管部门和交易所处罚或采取监管措施的公告",
-        "summary": "苏轴股份(920418)：苏轴股份:关于最近五年未被证券监管部门和交易所处罚或采取监管措施的公告",
-        "publishedAt": "2026-12-16",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920418/AN202612161832797535.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "苏轴股份(920418)"
-        ],
-        "importance": 1,
-        "noticeType": "自查报告"
-      },
-      {
-        "title": "天力锂能:天力锂能集团股份有限公司关于公司及全资子公司银行账户资金被冻结的公告",
-        "summary": "天力锂能(301152)：天力锂能:天力锂能集团股份有限公司关于公司及全资子公司银行账户资金被冻结的公告",
-        "publishedAt": "2026-12-16",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301152/AN202612161832796722.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [
-          "有色稀土",
-          "金融"
-        ],
-        "tickers": [
-          "天力锂能(301152)"
-        ],
-        "importance": 1,
-        "noticeType": "其他"
-      },
-      {
-        "title": "天力锂能:天力锂能集团股份有限公司关于控股股东、实际控制人部分股份被冻结的公告",
-        "summary": "天力锂能(301152)：天力锂能:天力锂能集团股份有限公司关于控股股东、实际控制人部分股份被冻结的公告",
-        "publishedAt": "2026-12-16",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301152/AN202612161832796721.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [
-          "天力锂能(301152)"
-        ],
-        "importance": 1,
-        "noticeType": "股份质押、冻结"
-      },
-      {
-        "title": "美股纳指高开近1% 芯片股走强 费城半导体指数大涨5%",
-        "summary": "【美股纳指高开近1% 芯片股走强 费城半导体指数大涨5%】美股三大指数开盘涨跌不一，道琼斯指数跌0.22%，标普500指数涨0.48%，纳斯达克综合指数涨0.98%。芯片股集体走强，费城半导体指数涨5.28%，Cerebras涨超8%，希捷科技、ARM、AMD涨超7%，美光科技涨超6%，西部数据涨超5%。美股“科技七巨头”普涨，苹果股价下跌0.39%，谷歌…",
-        "publishedAt": "2026-12-16 22:30:06",
+        "title": "据悉 摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计210亿美元融资",
+        "summary": "【据悉 摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计210亿美元融资】据报道，摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计210亿美元融资。日本贸易保险（NEXI）将为摩根大通和美国银行在该融资中的份额提供担保，以最大限度降低损失风险。",
+        "publishedAt": "2026-12-17 00:58:02",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163957183032.html",
+        "url": "https://finance.eastmoney.com/a/202612173957244570.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
         "themes": [
           "半导体",
-          "AI算力",
-          "汽车链"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "美联储理事鲍曼：美国最大的银行虽然面临人工智能风险 但资本充足",
-        "summary": "【美联储理事鲍曼：美国最大的银行虽然面临人工智能风险 但资本充足】美联储理事鲍曼表示，美国最大的银行虽然面临人工智能风险，但资本充足。更具限制性的政策可能会减缓人工智能的建设速度。人工智能融资对金融稳定构成风险。",
-        "publishedAt": "2026-12-16 22:06:54",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163957162348.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [
-          "AI算力",
           "金融"
         ],
         "tickers": [],
@@ -159680,158 +159666,172 @@
         "noticeType": ""
       },
       {
-        "title": "捷安高科:投资者关系活动记录表",
-        "summary": "捷安高科(300845)：捷安高科:投资者关系活动记录表",
-        "publishedAt": "2026-12-16",
+        "title": "久日新材:天津久日新材料股份有限公司关于参与设立的投资基金增资、延长存续期暨关联交易的进展公告",
+        "summary": "久日新材(688199)：久日新材:天津久日新材料股份有限公司关于参与设立的投资基金增资、延长存续期暨关联交易的进展公告",
+        "publishedAt": "2026-12-17",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300845/AN202612161832797632.html",
+        "url": "https://data.eastmoney.com/notices/detail/688199/AN202612161832799348.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "捷安高科(300845)"
+          "久日新材(688199)"
+        ],
+        "importance": 1,
+        "noticeType": "增资扩股"
+      },
+      {
+        "title": "浙商银行:浙商银行股份有限公司投资者关系管理办法(2026年版)",
+        "summary": "浙商银行(601916)：浙商银行:浙商银行股份有限公司投资者关系管理办法(2026年版)",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/601916/AN202612161832798160.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "浙商银行(601916)"
+        ],
+        "importance": 1,
+        "noticeType": "管理办法/制度"
+      },
+      {
+        "title": "广田集团:投资者活动关系记录表",
+        "summary": "广田集团(002482)：广田集团:投资者活动关系记录表",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002482/AN202612161832797772.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "广田集团(002482)"
         ],
         "importance": 1,
         "noticeType": "调研活动"
       },
       {
-        "title": "苏轴股份:未来三年(2026-2028年)股东分红回报规划",
-        "summary": "苏轴股份(920418)：苏轴股份:未来三年(2026-2028年)股东分红回报规划",
-        "publishedAt": "2026-12-16",
+        "title": "盛龙股份:投资者活动关系记录表",
+        "summary": "盛龙股份(001257)：盛龙股份:投资者活动关系记录表",
+        "publishedAt": "2026-12-17",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920418/AN202612161832797527.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "苏轴股份(920418)"
-        ],
-        "importance": 1,
-        "noticeType": "其他"
-      },
-      {
-        "title": "苏轴股份:江苏益友天元律师事务所关于苏州创元投资发展(集团)有限公司收购苏州轴承厂股份有限公司免于发出要约的法律意见书",
-        "summary": "苏轴股份(920418)：苏轴股份:江苏益友天元律师事务所关于苏州创元投资发展(集团)有限公司收购苏州轴承厂股份有限公司免于发出要约的法律意见书",
-        "publishedAt": "2026-12-16",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920418/AN202612161832797537.html",
+        "url": "https://data.eastmoney.com/notices/detail/001257/AN202612161832797717.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "苏轴股份(920418)"
+          "盛龙股份(001257)"
         ],
         "importance": 1,
-        "noticeType": "法律意见书"
+        "noticeType": "调研活动"
       },
       {
-        "title": "苏轴股份:关于本次向特定对象发行股票不存在直接或通过利益相关方向参与认购的投资者提供财务资助或补偿的公告",
-        "summary": "苏轴股份(920418)：苏轴股份:关于本次向特定对象发行股票不存在直接或通过利益相关方向参与认购的投资者提供财务资助或补偿的公告",
-        "publishedAt": "2026-12-16",
+        "title": "慧翰股份:投资者关系活动记录表",
+        "summary": "慧翰股份(301600)：慧翰股份:投资者关系活动记录表",
+        "publishedAt": "2026-12-17",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920418/AN202612161832797539.html",
+        "url": "https://data.eastmoney.com/notices/detail/301600/AN202612161832797362.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "苏轴股份(920418)"
+          "慧翰股份(301600)"
         ],
         "importance": 1,
-        "noticeType": "获得补贴（资助）"
+        "noticeType": "调研活动"
       },
       {
-        "title": "弘景光电:关于控股股东、实际控制人及其一致行动人增持公司股份计划实施完成的公告",
-        "summary": "弘景光电(301479)：弘景光电:关于控股股东、实际控制人及其一致行动人增持公司股份计划实施完成的公告",
-        "publishedAt": "2026-12-16",
+        "title": "新里程:关于控股股东增持公司股份计划实施完成的公告",
+        "summary": "新里程(002219)：新里程:关于控股股东增持公司股份计划实施完成的公告",
+        "publishedAt": "2026-12-17",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301479/AN202612161832796712.html",
+        "url": "https://data.eastmoney.com/notices/detail/002219/AN202612161832797089.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "弘景光电(301479)"
+          "新里程(002219)"
         ],
         "importance": 1,
         "noticeType": "股东/实际控制人股份增持"
       },
       {
-        "title": "弘景光电:关于部分董事、高级管理人员增持公司股份计划实施完成的公告",
-        "summary": "弘景光电(301479)：弘景光电:关于部分董事、高级管理人员增持公司股份计划实施完成的公告",
-        "publishedAt": "2026-12-16",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301479/AN202612161832796711.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "弘景光电(301479)"
-        ],
-        "importance": 1,
-        "noticeType": "股东/实际控制人股份增持"
-      },
-      {
-        "title": "俄罗斯计划将粮食出口零关税政策延长至2027年第一季度",
-        "summary": "俄罗斯计划将粮食出口零关税政策延长至2027年第一季度。",
-        "publishedAt": "2026-12-16 22:37:03",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163957191443.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
+        "title": "新西兰第三季度GDP季率-生产法季调后(%)",
+        "summary": "新西兰第三季度GDP季率-生产法季调后(%)；公布 nan，预期 0.5，前值 0.2。",
+        "publishedAt": "2026-12-17 05:45",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "美光与苹果将为苹果的5G调制解调器开发内存解决方案",
-        "summary": "【美光与苹果将为苹果的5G调制解调器开发内存解决方案】美光科技与苹果公司宣布扩大双方合作关系。美光科技计划投资超过10亿美元，扩大其位于美国弗吉尼亚州马纳萨斯工厂的产能。该工厂预计将于2028年启动生产，并持续运营至2030年以后。",
-        "publishedAt": "2026-12-16 22:18:06",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163957171942.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
+        "title": "新西兰第三季度GDP年率-生产法季调后(%)",
+        "summary": "新西兰第三季度GDP年率-生产法季调后(%)；公布 nan，预期 2.1，前值 2.6。",
+        "publishedAt": "2026-12-17 05:45",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "美国10月外资净买入长期证券(亿美元)",
-        "summary": "美国10月外资净买入长期证券(亿美元)；公布 -137.0，预期 nan，前值 1553.0。",
-        "publishedAt": "2026-12-16 05:00",
+        "title": "美国12月16日iShares白银持仓-每日更新(吨)",
+        "summary": "美国12月16日iShares白银持仓-每日更新(吨)；公布 nan，预期 nan，前值 15434.86。",
+        "publishedAt": "2026-12-17 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月16日SPDR黄金持仓-每日更新(吨)",
+        "summary": "美国12月16日SPDR黄金持仓-每日更新(吨)；公布 nan，预期 nan，前值 1028.74。",
+        "publishedAt": "2026-12-17 06:30",
         "source": "百度财经日历",
         "url": "",
         "category": "macro",
         "credibility": "财经日历",
         "impact": "宏观关注",
         "themes": [
-          "金融"
+          "有色稀土"
         ],
         "tickers": [],
         "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "美国截至12月11日当周API原油库存变动(万桶)",
-        "summary": "美国截至12月11日当周API原油库存变动(万桶)；公布 -143.2，预期 45.3，前值 223.1。",
-        "publishedAt": "2026-12-16 05:30",
+        "title": "美国12月15日COMEX黄金库存-每日更新(百盎司)",
+        "summary": "美国12月15日COMEX黄金库存-每日更新(百盎司)；公布 nan，预期 nan，前值 219161.17。",
+        "publishedAt": "2026-12-17 06:30",
         "source": "百度财经日历",
         "url": "",
         "category": "macro",
         "credibility": "财经日历",
         "impact": "宏观关注",
         "themes": [
-          "能源"
+          "有色稀土"
         ],
         "tickers": [],
         "importance": 2,
@@ -159989,7 +159989,7 @@
     }
   ],
   "reports": {
-    "active": "post-market",
+    "active": "noon",
     "marketLevel": "冰",
     "emotionCycle": "退潮/冰点",
     "positionRule": {
@@ -160002,15 +160002,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-16 22:53:48",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 8 条；主题映射集中在 有色稀土、金融、能源。",
+        "generatedAt": "2026-12-17 02:11:35",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 7 条；主题映射集中在 AI算力、金融、有色稀土。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为冰，总仓位按0%-25%控制。",
               "主线候选：共封装光学(CPO)、人形机器人、通信设备；首看 共封装光学(CPO) 的前排承接和中军量能。",
-              "新闻/公告映射主题：有色稀土、金融、能源；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：AI算力、金融、有色稀土；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -160041,7 +160041,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-16 22:52:40",
+        "generatedAt": "2026-12-17 02:10:25",
         "summary": "上午情绪分 22，涨停 32 家，跌停 25 家，炸板 21 家，连板 5 家，最高 3 板。",
         "sections": [
           {
@@ -160080,7 +160080,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-16 22:52:40",
+        "generatedAt": "2026-12-17 02:10:25",
         "summary": "市场温度 冰，情绪周期偏退潮/冰点。亏钱效应占优，先防守再进攻",
         "sections": [
           {
@@ -160106,7 +160106,7 @@
               "今日炸板 21 只，追高前先看前排封单和回封质量。",
               "今日跌停 25 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 数据中心(AIDC)，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：ST合纵:广东华商(长沙)律师事务所关于合纵科技股份有限公司2026年第一次临时股东会的法律意见书；ST合纵:2026年第一次临时股东会决议公告。",
+              "新闻/公告风险：汉马科技:汉马科技股票交易异常波动公告；*ST特迅:广东华商律师事务所关于深圳奥特迅电力设备股份有限公司2026年第二次临时股东会的法律意见书。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
