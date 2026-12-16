@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-17",
     "phase": "盘中快照",
-    "generatedAt": "2026-12-17 02:10:25",
+    "generatedAt": "2026-12-17 02:24:23",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -1387,7 +1387,7 @@
       "tags": [
         "IT服务Ⅱ"
       ],
-      "reason": "连续跌停 2，封单 2.5亿，开板 7 次"
+      "reason": "连续跌停 2，封单 2.5亿，开板 8 次"
     },
     {
       "code": "000888",
@@ -156775,7 +156775,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "冰",
@@ -156947,19 +156948,19 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-17",
-    "generatedAt": "2026-12-17 02:11:35",
+    "generatedAt": "2026-12-17 02:25:05",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 7 条；主题映射集中在 AI算力、金融、有色稀土。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 7 条，风险 7 条；主题映射集中在 金融、AI算力、有色稀土。",
     "themes": [
       {
-        "name": "AI算力",
+        "name": "金融",
         "score": 12,
         "isFocusBoard": false
       },
       {
-        "name": "金融",
-        "score": 9,
+        "name": "AI算力",
+        "score": 12,
         "isFocusBoard": false
       },
       {
@@ -156973,17 +156974,17 @@
         "isFocusBoard": false
       },
       {
+        "name": "低空经济",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
         "name": "机器人",
         "score": 2,
         "isFocusBoard": false
       },
       {
         "name": "半导体",
-        "score": 2,
-        "isFocusBoard": false
-      },
-      {
-        "name": "汽车链",
         "score": 2,
         "isFocusBoard": false
       }
@@ -157207,6 +157208,22 @@
         "noticeType": "股东/实际控制人股份增持"
       },
       {
+        "title": "周三（12月16日） 美联储隔夜逆回购协议（RRP）使用规模为98.71亿美元",
+        "summary": "周三（12月16日），美联储隔夜逆回购协议（RRP）使用规模为98.71亿美元。",
+        "publishedAt": "2026-12-17 02:16:43",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612173957255562.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
         "title": "新西兰第三季度GDP季率-生产法季调后(%)",
         "summary": "新西兰第三季度GDP季率-生产法季调后(%)；公布 nan，预期 0.5，前值 0.2。",
         "publishedAt": "2026-12-17 05:45",
@@ -157251,22 +157268,6 @@
       {
         "title": "美国12月16日SPDR黄金持仓-每日更新(吨)",
         "summary": "美国12月16日SPDR黄金持仓-每日更新(吨)；公布 nan，预期 nan，前值 1028.74。",
-        "publishedAt": "2026-12-17 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月15日COMEX黄金库存-每日更新(百盎司)",
-        "summary": "美国12月15日COMEX黄金库存-每日更新(百盎司)；公布 nan，预期 nan，前值 219161.17。",
         "publishedAt": "2026-12-17 06:30",
         "source": "百度财经日历",
         "url": "",
@@ -157445,15 +157446,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-17 02:11:35",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 7 条；主题映射集中在 AI算力、金融、有色稀土。",
+        "generatedAt": "2026-12-17 02:25:05",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 7 条，风险 7 条；主题映射集中在 金融、AI算力、有色稀土。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为冰，总仓位按0%-25%控制。",
               "主线候选：共封装光学(CPO)、人形机器人、通信设备；首看 共封装光学(CPO) 的前排承接和中军量能。",
-              "新闻/公告映射主题：AI算力、金融、有色稀土；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、AI算力、有色稀土；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -157484,7 +157485,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-17 02:10:25",
+        "generatedAt": "2026-12-17 02:24:23",
         "summary": "上午情绪分 22，涨停 32 家，跌停 25 家，炸板 21 家，连板 5 家，最高 3 板。",
         "sections": [
           {
@@ -157523,7 +157524,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-17 02:10:25",
+        "generatedAt": "2026-12-17 02:24:23",
         "summary": "市场温度 冰，情绪周期偏退潮/冰点。亏钱效应占优，先防守再进攻",
         "sections": [
           {
