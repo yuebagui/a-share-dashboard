@@ -1,10 +1,12 @@
 {
   "meta": {
     "tradeDate": "2026-12-16",
-    "phase": "盘中快照",
+    "phase": "盘前简报",
     "generatedAt": "2026-12-16 14:34:54",
     "source": "akshare: eastmoney/ths public data",
-    "errors": []
+    "errors": [],
+    "marketGeneratedAt": "2026-12-16 14:34:54",
+    "lastNewsAt": "2026-12-16 19:53:54"
   },
   "indices": [
     {
@@ -159470,51 +159472,115 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-16",
-    "generatedAt": "2026-12-16 14:36:18",
+    "generatedAt": "2026-12-16 19:53:54",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
-    "errors": [
-      "notices: (\"Connection broken: BrokenPipeError(32, 'Broken pipe')\", BrokenPipeError(32, 'Broken pipe'))"
-    ],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 2 条，风险 1 条；主题映射集中在 有色稀土、金融、半导体。",
+    "errors": [],
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 12 条，风险 6 条；主题映射集中在 有色稀土、金融、半导体。",
     "themes": [
       {
         "name": "有色稀土",
-        "score": 12,
+        "score": 18,
         "isFocusBoard": false
       },
       {
         "name": "金融",
-        "score": 8,
+        "score": 11,
         "isFocusBoard": false
       },
       {
         "name": "半导体",
-        "score": 5,
+        "score": 6,
         "isFocusBoard": true
       },
       {
-        "name": "汽车链",
-        "score": 4,
-        "isFocusBoard": false
-      },
-      {
         "name": "AI算力",
-        "score": 4,
+        "score": 5,
         "isFocusBoard": false
       },
       {
         "name": "能源",
-        "score": 3,
+        "score": 5,
         "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "昔日“影视一哥”华谊兄弟股价再创新低，每股不到1元",
-        "summary": "【昔日“影视一哥”华谊兄弟股价再创新低，每股不到1元】昔日“影视一哥”华谊兄弟股价再度创出新低。12月16日，该公司再度下跌，截至界面新闻发稿，报0.85元/股，股价下跌了16.67%。目前公司总市值不到25亿元。",
-        "publishedAt": "2026-12-16 14:15:00",
+        "title": "天力锂能:天力锂能集团股份有限公司关于公司及全资子公司银行账户资金被冻结的公告",
+        "summary": "天力锂能(301152)：天力锂能:天力锂能集团股份有限公司关于公司及全资子公司银行账户资金被冻结的公告",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301152/AN202612161832796722.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "有色稀土",
+          "金融"
+        ],
+        "tickers": [
+          "天力锂能(301152)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
+      },
+      {
+        "title": "天力锂能:天力锂能集团股份有限公司关于控股股东、实际控制人部分股份被冻结的公告",
+        "summary": "天力锂能(301152)：天力锂能:天力锂能集团股份有限公司关于控股股东、实际控制人部分股份被冻结的公告",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301152/AN202612161832796721.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [
+          "天力锂能(301152)"
+        ],
+        "importance": 1,
+        "noticeType": "股份质押、冻结"
+      },
+      {
+        "title": "ST南都:关于收到中国证券监督管理委员会立案告知书的公告",
+        "summary": "ST南都(300068)：ST南都:关于收到中国证券监督管理委员会立案告知书的公告",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300068/AN202612161832796183.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "ST南都(300068)"
+        ],
+        "importance": 1,
+        "noticeType": "违法违规"
+      },
+      {
+        "title": "武汉天源:关于公司实际控制人的一致行动人持股比例变动超过1%整数倍的公告",
+        "summary": "武汉天源(301127)：武汉天源:关于公司实际控制人的一致行动人持股比例变动超过1%整数倍的公告",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301127/AN202612161832796159.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "武汉天源(301127)"
+        ],
+        "importance": 1,
+        "noticeType": "股东/实际控制人股份减持"
+      },
+      {
+        "title": "ST华谊：股票收盘价首次低于1元 存在可能因股价低于面值被终止上市风险",
+        "summary": "【ST华谊：股票收盘价首次低于1元 存在可能因股价低于面值被终止上市风险】ST华谊(300027.SZ)公告称，公司股票于2026年12月16日收盘价为0.85元/股，首次出现收盘价低于1元情形。根据相关规定，若连续二十个交易日收盘价均低于1元，公司股票将被终止上市。公司目前处于预重整阶段，已确定华人文化为重整产业投资人，但后续是否进入重整程序存在重大不确…",
+        "publishedAt": "2026-12-16 19:48:19",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163956788441.html",
+        "url": "https://finance.eastmoney.com/a/202612163957018284.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
@@ -159524,226 +159590,172 @@
         "noticeType": ""
       },
       {
-        "title": "阳光人寿、国任保险等成立私募股权投资基金，出资额23.7亿元",
-        "summary": "【阳光人寿、国任保险等成立私募股权投资基金，出资额23.7亿元】企查查APP显示，近日，深圳市云坪私募股权投资基金合伙企业（有限合伙）成立，出资额23.7亿元，经营范围包含：以私募基金从事股权投资、投资管理、资产管理等活动。企查查股权穿透显示，该合伙企业由阳光人寿保险股份有限公司、国任财产保险股份有限公司等共同持股。",
-        "publishedAt": "2026-12-16 14:28:19",
+        "title": "SpaceX星舰再战飞船、助推器“双回收”",
+        "summary": "【SpaceX星舰再战飞船、助推器“双回收”】SpaceX拟最早于北京时间12月21日进行星舰第16次试飞，已获美国监管部门许可。此次将再次尝试在同一任务中回收飞船和助推器。若成功，将开创入轨级火箭完整回收的先例。",
+        "publishedAt": "2026-12-16 19:35:37",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163956800634.html",
+        "url": "https://finance.eastmoney.com/a/202612163957013018.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "弘景光电:关于控股股东、实际控制人及其一致行动人增持公司股份计划实施完成的公告",
+        "summary": "弘景光电(301479)：弘景光电:关于控股股东、实际控制人及其一致行动人增持公司股份计划实施完成的公告",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301479/AN202612161832796712.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "弘景光电(301479)"
+        ],
+        "importance": 1,
+        "noticeType": "股东/实际控制人股份增持"
+      },
+      {
+        "title": "弘景光电:关于部分董事、高级管理人员增持公司股份计划实施完成的公告",
+        "summary": "弘景光电(301479)：弘景光电:关于部分董事、高级管理人员增持公司股份计划实施完成的公告",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301479/AN202612161832796711.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "弘景光电(301479)"
+        ],
+        "importance": 1,
+        "noticeType": "股东/实际控制人股份增持"
+      },
+      {
+        "title": "弘景光电:广东华商律师事务所关于广东弘景光电科技股份有限公司控股股东、实际控制人及其一致行动人增持公司股份的专项核查意见",
+        "summary": "弘景光电(301479)：弘景光电:广东华商律师事务所关于广东弘景光电科技股份有限公司控股股东、实际控制人及其一致行动人增持公司股份的专项核查意见",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301479/AN202612161832796713.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "弘景光电(301479)"
+        ],
+        "importance": 1,
+        "noticeType": "保荐/核查意见"
+      },
+      {
+        "title": "大族数控:关于向2026年A股限制性股票激励计划激励对象首次授予限制性股票的公告",
+        "summary": "大族数控(301200)：大族数控:关于向2026年A股限制性股票激励计划激励对象首次授予限制性股票的公告",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301200/AN202612161832796160.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "大族数控(301200)"
+        ],
+        "importance": 1,
+        "noticeType": "股权激励进展公告"
+      },
+      {
+        "title": "大族数控:关于控股子公司前次增资方案调整及实施股权激励的公告",
+        "summary": "大族数控(301200)：大族数控:关于控股子公司前次增资方案调整及实施股权激励的公告",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301200/AN202612161832796161.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "大族数控(301200)"
+        ],
+        "importance": 1,
+        "noticeType": "增资扩股"
+      },
+      {
+        "title": "大族数控:关于调整2026年A股限制性股票激励计划相关事项的公告",
+        "summary": "大族数控(301200)：大族数控:关于调整2026年A股限制性股票激励计划相关事项的公告",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301200/AN202612161832796157.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "大族数控(301200)"
+        ],
+        "importance": 1,
+        "noticeType": "股权激励进展公告"
+      },
+      {
+        "title": "天孚通信:投资者关系活动记录表",
+        "summary": "天孚通信(300394)：天孚通信:投资者关系活动记录表",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300394/AN202612161832796155.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "天孚通信(300394)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "鼎智科技:北京德恒(杭州)律师事务所关于江苏鼎智智能控制科技股份有限公司2025年股权激励计划预留授予限制性股票第一个解除限售期解除限售条件成就相关事项的法律意见书",
+        "summary": "鼎智科技(920593)：鼎智科技:北京德恒(杭州)律师事务所关于江苏鼎智智能控制科技股份有限公司2025年股权激励计划预留授予限制性股票第一个解除限售期解除限售条件成就相关事项的法律意见书",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920593/AN202612161832796100.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "鼎智科技(920593)"
+        ],
+        "importance": 1,
+        "noticeType": "法律意见书"
+      },
+      {
+        "title": "机构：促销季收官需求仍弱 12月柔性AMOLED手机面板延续下行",
+        "summary": "【机构：促销季收官需求仍弱 12月柔性AMOLED手机面板延续下行】12月16日，CINNO Research最新报告指出，进入12月，随着国内外促销季相继收官，终端拉货动能进一步回落，整体需求延续低位运行。叠加前期订单透支效应延续、上游存储器成本高企，各技术路线产线稼动率持续承压，终端厂商压价诉求依旧强烈。",
+        "publishedAt": "2026-12-16 19:32:47",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612163957009153.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
-          "金融"
+          "半导体"
         ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "高盛：10月6日以来全球科技股市值蒸发约12万亿美元",
-        "summary": "【高盛：10月6日以来全球科技股市值蒸发约12万亿美元】高盛跨资产策略团队近日发布2026年最后一期《GOAL Kickstart》报告。报告显示，自10月6日标普500指数见顶以来，高盛用于衡量“全球投资组合”(本质上是地球上所有可投资资产)的参考指标市值，蒸发了18.1万亿美元，跌幅达6.2%。高盛指出，“大部分损失来自股市，仅科技股就蒸发了约12万亿…",
-        "publishedAt": "2026-12-16 14:17:57",
+        "title": "智动力与韩国MHS签约合作 深化布局液冷赛道",
+        "summary": "【智动力与韩国MHS签约合作 深化布局液冷赛道】智动力(300686)官微消息，近日，该公司与韩国MHS就散热器项目签署合作协议，双方将面向AI计算、工业设计、科研仿真及数字内容创作等高负载独立工作站场景，共同开发液冷散热器。MHS表示，已与智动力共同研发推出全新一代液冷散热器。据悉，智动力与MHS的液冷散热器首批产品订单预计近期落地6万套。",
+        "publishedAt": "2026-12-16 19:26:00",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163956793260.html",
+        "url": "https://finance.eastmoney.com/a/202612163957005896.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "美国10月外资净买入长期证券(亿美元)",
-        "summary": "美国10月外资净买入长期证券(亿美元)；公布 -137.0，预期 nan，前值 1553.0。",
-        "publishedAt": "2026-12-16 05:00",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国截至12月11日当周API原油库存变动(万桶)",
-        "summary": "美国截至12月11日当周API原油库存变动(万桶)；公布 -143.2，预期 45.3，前值 223.1。",
-        "publishedAt": "2026-12-16 05:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "能源"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国截至12月11日当周API汽油库存变动(万桶)",
-        "summary": "美国截至12月11日当周API汽油库存变动(万桶)；公布 49.5，预期 230.0，前值 514.6。",
-        "publishedAt": "2026-12-16 05:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月15日iShares黄金持仓-每日更新(吨)",
-        "summary": "美国12月15日iShares黄金持仓-每日更新(吨)；公布 459.28，预期 nan，前值 459.63。",
-        "publishedAt": "2026-12-16 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月15日SPDR黄金持仓-每日更新(吨)",
-        "summary": "美国12月15日SPDR黄金持仓-每日更新(吨)；公布 1028.74，预期 nan，前值 1028.74。",
-        "publishedAt": "2026-12-16 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月15日iShares白银持仓-每日更新(吨)",
-        "summary": "美国12月15日iShares白银持仓-每日更新(吨)；公布 15434.86，预期 nan，前值 15434.86。",
-        "publishedAt": "2026-12-16 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月14日COMEX黄金库存-每日更新(百盎司)",
-        "summary": "美国12月14日COMEX黄金库存-每日更新(百盎司)；公布 219161.17，预期 nan，前值 219190.75。",
-        "publishedAt": "2026-12-16 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "日本11月商品贸易帐-未季调(亿日元)",
-        "summary": "日本11月商品贸易帐-未季调(亿日元)；公布 -12166.0，预期 -6021.0，前值 -4765.0。",
-        "publishedAt": "2026-12-16 07:50",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "日韩股市收盘涨跌互现",
-        "summary": "【日韩股市收盘涨跌互现】日经225指数收跌0.28%，报58033.11点。韩国综指收涨0.59%，报5039.69点。",
-        "publishedAt": "2026-12-16 14:32:08",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163956801170.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "“仙股”股价过山车：昨日盘中翻倍 今早大跌",
-        "summary": "【“仙股”股价过山车：昨日盘中翻倍 今早大跌】12月16日，港股“仙股”丰盛控股早盘低开低走，截至午盘报0.455港元/股、跌逾6%，盘中最低下探0.405港元/股，一度跌超16%，成交额仅23万港元。",
-        "publishedAt": "2026-12-16 14:29:31",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163956751397.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "气价翻倍！意大利或迎史上最贵采暖季",
-        "summary": "【气价翻倍！意大利或迎史上最贵采暖季】近日，意大利气候智库Ecco发布预警：意大利或迎来史上成本最高的冬季采暖季，家庭燃气开支同比上涨50%。",
-        "publishedAt": "2026-12-16 14:28:04",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163956797627.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "明年起卖小汽车时 精品装饰等也收消费税",
-        "summary": "【明年起卖小汽车时 精品装饰等也收消费税】中国决定明年起将小汽车消费税征税环节后移至零售环节，计税依据并非裸车价格，还包括汽车精品、配饰等费用。",
-        "publishedAt": "2026-12-16 14:26:41",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163956765848.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [
-          "汽车链"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "欧盟拟禁止AI裁人，人事决定权须留人手",
-        "summary": "【欧盟拟禁止AI裁人，人事决定权须留人手】欧盟委员会12月15日公布一项提案，拟禁止企业仅凭人工智能（AI）或算法就作出解雇员工、对员工施以重大纪律处分等重大决定。",
-        "publishedAt": "2026-12-16 14:25:30",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163956797338.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
         "themes": [
           "AI算力"
         ],
@@ -159752,30 +159764,30 @@
         "noticeType": ""
       },
       {
-        "title": "安联报告：2025年中国家庭净金融资产增速全球最快",
-        "summary": "【安联报告：2025年中国家庭净金融资产增速全球最快】安联集团近日发布的一份报告显示，在全球财富实际成色不足的2025年，中国家庭却跑出了净金融资产增速全球最快的成绩。根据这份《2026年安联全球财富报告》中的数据，2025年全球私人家庭金融资产增长8.6%至268.4万亿欧元，其中中国增长11.1%至39.6万亿欧元，净金融资产增速15.3%，为全球最快。",
-        "publishedAt": "2026-12-16 14:25:13",
+        "title": "北方铜业：年产5万吨高性能压延铜带箔和200万平方米覆铜板项目延期",
+        "summary": "【北方铜业：年产5万吨高性能压延铜带箔和200万平方米覆铜板项目延期】北方铜业(000737)12月16日公告募投项目延期，在募投项目实施主体、募资用途及投资规模不发生改变的前提下，公司将“年产5万吨高性能压延铜带箔和200万平方米覆铜板项目”达到预定可使用状态日期由2026年12月31日调整为2028年12月31日。",
+        "publishedAt": "2026-12-16 19:21:34",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163956779878.html",
+        "url": "https://finance.eastmoney.com/a/202612163957002974.html",
         "category": "market",
         "credibility": "公开快讯",
-        "impact": "中性",
+        "impact": "催化",
         "themes": [
-          "金融"
+          "有色稀土"
         ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "武汉9宗涉宅用地32.8亿元成交 最高溢价率47.85%",
-        "summary": "【武汉9宗涉宅用地32.8亿元成交 最高溢价率47.85%】12月16日，武汉有9宗涉宅用地出让，总土地出让面积327853.84m2，总规划建筑面积558808m2，总起始价29.9亿元。最终1宗溢价成交、8宗底价成交，总成交金额32.8亿元。",
-        "publishedAt": "2026-12-16 14:25:00",
+        "title": "天孚通信：前期部分瓶颈物料供应情况已有所改善 CPO配套产品已进入批量交付阶段",
+        "summary": "【天孚通信：前期部分瓶颈物料供应情况已有所改善 CPO配套产品已进入批量交付阶段】天孚通信(300394.SZ)发布投资者关系活动记录表，目前，前期部分瓶颈物料供应情况已有所改善，相关积极影响预计将逐步释放。公司持续加强与供应商的沟通协同，并针对关键物料实施专项管理。",
+        "publishedAt": "2026-12-16 19:15:29",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163956798848.html",
+        "url": "https://finance.eastmoney.com/a/202612163957001254.html",
         "category": "market",
         "credibility": "公开快讯",
-        "impact": "中性",
+        "impact": "催化",
         "themes": [],
         "tickers": [],
         "importance": 1,
@@ -159926,7 +159938,7 @@
     }
   ],
   "reports": {
-    "active": "noon",
+    "active": "pre-market",
     "marketLevel": "冰",
     "emotionCycle": "退潮/冰点",
     "positionRule": {
@@ -159939,8 +159951,8 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-16 14:36:18",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 2 条，风险 1 条；主题映射集中在 有色稀土、金融、半导体。",
+        "generatedAt": "2026-12-16 19:53:54",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 12 条，风险 6 条；主题映射集中在 有色稀土、金融、半导体。",
         "sections": [
           {
             "title": "今日先看",
@@ -160043,7 +160055,7 @@
               "今日炸板 20 只，追高前先看前排封单和回封质量。",
               "今日跌停 22 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 数据中心(AIDC)，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：昔日“影视一哥”华谊兄弟股价再创新低，每股不到1元。",
+              "新闻/公告风险：天力锂能:天力锂能集团股份有限公司关于公司及全资子公司银行账户资金被冻结的公告；天力锂能:天力锂能集团股份有限公司关于控股股东、实际控制人部分股份被冻结的公告。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
