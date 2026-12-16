@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-16",
     "phase": "盘后复盘",
-    "generatedAt": "2026-12-16 22:43:53",
+    "generatedAt": "2026-12-16 22:52:40",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -159504,16 +159504,24 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-16",
-    "generatedAt": "2026-12-16 22:45:51",
+    "generatedAt": "2026-12-16 22:53:48",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
-    "errors": [
-      "macro-calendar: Failed to obtain Baidu cookies: Network request failed: Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
-    ],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 8 条；主题映射集中在 金融、汽车链、AI算力。",
+    "errors": [],
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 8 条；主题映射集中在 有色稀土、金融、能源。",
     "themes": [
       {
+        "name": "有色稀土",
+        "score": 13,
+        "isFocusBoard": false
+      },
+      {
         "name": "金融",
-        "score": 9,
+        "score": 12,
+        "isFocusBoard": false
+      },
+      {
+        "name": "能源",
+        "score": 5,
         "isFocusBoard": false
       },
       {
@@ -159523,16 +159531,6 @@
       },
       {
         "name": "AI算力",
-        "score": 4,
-        "isFocusBoard": false
-      },
-      {
-        "name": "能源",
-        "score": 4,
-        "isFocusBoard": false
-      },
-      {
-        "name": "有色稀土",
         "score": 4,
         "isFocusBoard": false
       },
@@ -159808,31 +159806,35 @@
         "noticeType": ""
       },
       {
-        "title": "美股云计算服务商延续昨日升势：CoreWeave升逾7% 甲骨文升逾5%",
-        "summary": "美股云计算服务商延续昨日升势，Cerebras Systems升逾11%，CoreWeave升逾7%，甲骨文升逾5%，NEBIUS、IREN升逾3%。",
-        "publishedAt": "2026-12-16 22:40:27",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163957192838.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
+        "title": "美国10月外资净买入长期证券(亿美元)",
+        "summary": "美国10月外资净买入长期证券(亿美元)；公布 -137.0，预期 nan，前值 1553.0。",
+        "publishedAt": "2026-12-16 05:00",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "金融"
+        ],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "美联储理事米歇尔·鲍曼表示：不会反对调整或弃用点阵图",
-        "summary": "美联储理事米歇尔·鲍曼表示，不会反对调整或弃用点阵图。",
-        "publishedAt": "2026-12-16 22:34:42",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163957187874.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
+        "title": "美国截至12月11日当周API原油库存变动(万桶)",
+        "summary": "美国截至12月11日当周API原油库存变动(万桶)；公布 -143.2，预期 45.3，前值 223.1。",
+        "publishedAt": "2026-12-16 05:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "能源"
+        ],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       }
     ]
@@ -160000,15 +160002,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-16 22:45:51",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 8 条；主题映射集中在 金融、汽车链、AI算力。",
+        "generatedAt": "2026-12-16 22:53:48",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 8 条；主题映射集中在 有色稀土、金融、能源。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为冰，总仓位按0%-25%控制。",
               "主线候选：共封装光学(CPO)、人形机器人、通信设备；首看 共封装光学(CPO) 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、汽车链、AI算力；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：有色稀土、金融、能源；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -160039,7 +160041,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-16 22:43:53",
+        "generatedAt": "2026-12-16 22:52:40",
         "summary": "上午情绪分 22，涨停 32 家，跌停 25 家，炸板 21 家，连板 5 家，最高 3 板。",
         "sections": [
           {
@@ -160078,7 +160080,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-16 22:43:53",
+        "generatedAt": "2026-12-16 22:52:40",
         "summary": "市场温度 冰，情绪周期偏退潮/冰点。亏钱效应占优，先防守再进攻",
         "sections": [
           {
