@@ -2,88 +2,88 @@
   "meta": {
     "tradeDate": "2026-12-16",
     "phase": "盘中快照",
-    "generatedAt": "2026-12-16 07:50:20",
+    "generatedAt": "2026-12-16 11:13:34",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
   "indices": [
     {
       "name": "上证指数",
-      "price": "3,627.56",
-      "changePct": -0.14,
-      "turnover": "6495亿",
-      "turnoverValue": 649506498290.0,
-      "quoteTime": "2026-12-15 16:14:27",
+      "price": "3,633.56",
+      "changePct": 0.17,
+      "turnover": "3761亿",
+      "turnoverValue": 376063220329.0,
+      "quoteTime": "2026-12-16 11:13:21",
       "source": "腾讯直连"
     },
     {
       "name": "深证成指",
-      "price": "10,771.87",
-      "changePct": 0.21,
-      "turnover": "7020亿",
-      "turnoverValue": 702039323838.0,
-      "quoteTime": "2026-12-15 16:14:12",
+      "price": "10,868.79",
+      "changePct": 0.9,
+      "turnover": "4230亿",
+      "turnoverValue": 422983499513.0,
+      "quoteTime": "2026-12-16 11:13:18",
       "source": "腾讯直连"
     },
     {
       "name": "创业板指",
-      "price": "2,329.16",
-      "changePct": 0.28,
-      "turnover": "3101亿",
-      "turnoverValue": 310105611881.0,
-      "quoteTime": "2026-12-15 16:14:27",
+      "price": "2,377.06",
+      "changePct": 2.06,
+      "turnover": "1897亿",
+      "turnoverValue": 189661886772.0,
+      "quoteTime": "2026-12-16 11:13:18",
       "source": "腾讯直连"
     },
     {
       "name": "科创50",
-      "price": "1,343.80",
-      "changePct": 0.8,
-      "turnover": "823亿",
-      "turnoverValue": 82276309569.0,
-      "quoteTime": "2026-12-15 16:14:09",
+      "price": "1,365.07",
+      "changePct": 1.58,
+      "turnover": "517亿",
+      "turnoverValue": 51741356170.0,
+      "quoteTime": "2026-12-16 11:13:21",
       "source": "腾讯直连"
     }
   ],
   "marketTurnover": {
     "label": "两市成交额",
-    "amount": "1.35万亿",
-    "amountValue": 1351545822128.0,
-    "shanghai": "6495亿",
-    "shenzhen": "7020亿",
+    "amount": "7990亿",
+    "amountValue": 799046719842.0,
+    "shanghai": "3761亿",
+    "shenzhen": "4230亿",
     "note": "沪市+深市；创业板、科创板已包含在对应市场，不重复累计。"
   },
   "emotion": {
-    "score": 8,
+    "score": 40,
     "tag": "偏弱",
     "title": "亏钱效应占优，先防守再进攻",
-    "brief": "涨停 40 家，跌停 31 家，炸板 28 家，连板 6 家，最高 3 板。",
+    "brief": "涨停 26 家，跌停 14 家，炸板 15 家，连板 5 家，最高 3 板。",
     "factors": [
       {
         "label": "涨停家数",
-        "value": "40",
+        "value": "26",
         "valueClass": "up"
       },
       {
         "label": "跌停家数",
-        "value": "31",
+        "value": "14",
         "valueClass": "down"
       },
       {
         "label": "连板家数",
-        "value": "6",
+        "value": "5",
         "valueClass": "up"
       },
       {
         "label": "炸板率",
-        "value": "41%",
+        "value": "37%",
         "valueClass": "down"
       }
     ]
   },
   "temperature": {
-    "limitUp": 40,
-    "limitDown": 31,
-    "failRate": 41,
+    "limitUp": 26,
+    "limitDown": 14,
+    "failRate": 37,
     "maxLadder": 3
   },
   "discipline": [
@@ -94,661 +94,436 @@
   ],
   "limitUps": [
     {
-      "code": "600719",
-      "name": "大连热电",
+      "code": "600376",
+      "name": "首开股份",
       "boards": 3,
       "tags": [
-        "电力",
+        "房地产开",
         "3连板",
         "涨停统计 3/3"
       ],
       "sealAmount": "1.1亿",
-      "turnover": "成交 8350.2万",
-      "reason": "电力方向涨停，涨停统计 3/3，首次封板 09:25:02，炸板 0 次。",
-      "firstSeal": "09:25:02",
-      "lastSeal": "09:25:02",
+      "turnover": "成交 1.4亿",
+      "reason": "房地产开方向涨停，涨停统计 3/3，首次封板 09:25:01，炸板 0 次。",
+      "firstSeal": "09:25:01",
+      "lastSeal": "09:25:01",
       "failCount": 0
     },
     {
-      "code": "001259",
-      "name": "利仁科技",
-      "boards": 2,
+      "code": "001212",
+      "name": "中旗新材",
+      "boards": 3,
       "tags": [
-        "小家电",
-        "2连板",
-        "涨停统计 2/2"
+        "装修建材",
+        "3连板",
+        "涨停统计 6/4"
       ],
-      "sealAmount": "4563.6万",
-      "turnover": "成交 2513.0万",
-      "reason": "小家电方向涨停，涨停统计 2/2，首次封板 09:30:00，炸板 0 次。",
-      "firstSeal": "09:30:00",
-      "lastSeal": "09:30:00",
+      "sealAmount": "1.2亿",
+      "turnover": "成交 5.3亿",
+      "reason": "装修建材方向涨停，涨停统计 6/4，首次封板 10:19:18，炸板 0 次。",
+      "firstSeal": "10:19:18",
+      "lastSeal": "10:19:18",
       "failCount": 0
     },
     {
-      "code": "600376",
-      "name": "首开股份",
+      "code": "002133",
+      "name": "广宇集团",
       "boards": 2,
       "tags": [
         "房地产开",
         "2连板",
         "涨停统计 2/2"
       ],
-      "sealAmount": "9731.9万",
-      "turnover": "成交 1.9亿",
-      "reason": "房地产开方向涨停，涨停统计 2/2，首次封板 09:30:07，炸板 0 次。",
-      "firstSeal": "09:30:07",
-      "lastSeal": "09:30:07",
+      "sealAmount": "2.8亿",
+      "turnover": "成交 1.2亿",
+      "reason": "房地产开方向涨停，涨停统计 2/2，首次封板 09:30:00，炸板 0 次。",
+      "firstSeal": "09:30:00",
+      "lastSeal": "09:30:00",
       "failCount": 0
-    },
-    {
-      "code": "000572",
-      "name": "海马汽车",
-      "boards": 2,
-      "tags": [
-        "乘用车",
-        "2连板",
-        "涨停统计 2/2"
-      ],
-      "sealAmount": "5989.3万",
-      "turnover": "成交 5.7亿",
-      "reason": "乘用车方向涨停，涨停统计 2/2，首次封板 09:30:09，炸板 1 次。",
-      "firstSeal": "09:30:09",
-      "lastSeal": "09:51:12",
-      "failCount": 1
-    },
-    {
-      "code": "001212",
-      "name": "中旗新材",
-      "boards": 2,
-      "tags": [
-        "装修建材",
-        "2连板",
-        "涨停统计 5/3"
-      ],
-      "sealAmount": "2490.6万",
-      "turnover": "成交 5.7亿",
-      "reason": "装修建材方向涨停，涨停统计 5/3，首次封板 10:12:06，炸板 3 次。",
-      "firstSeal": "10:12:06",
-      "lastSeal": "13:21:21",
-      "failCount": 3
-    },
-    {
-      "code": "002364",
-      "name": "中恒电气",
-      "boards": 2,
-      "tags": [
-        "其他电源",
-        "2连板",
-        "涨停统计 2/2"
-      ],
-      "sealAmount": "1.5亿",
-      "turnover": "成交 20.3亿",
-      "reason": "其他电源方向涨停，涨停统计 2/2，首次封板 11:19:24，炸板 0 次。",
-      "firstSeal": "11:19:24",
-      "lastSeal": "11:19:24",
-      "failCount": 0
-    },
-    {
-      "code": "600712",
-      "name": "南宁百货",
-      "boards": 1,
-      "tags": [
-        "一般零售",
-        "首板",
-        "涨停统计 6/4"
-      ],
-      "sealAmount": "1136.5万",
-      "turnover": "成交 5.6亿",
-      "reason": "一般零售方向涨停，涨停统计 6/4，首次封板 09:31:02，炸板 1 次。",
-      "firstSeal": "09:31:02",
-      "lastSeal": "14:05:26",
-      "failCount": 1
     },
     {
       "code": "600877",
       "name": "电科芯片",
-      "boards": 1,
+      "boards": 2,
       "tags": [
         "半导体",
-        "首板",
-        "涨停统计 1/1"
+        "2连板",
+        "涨停统计 2/2"
       ],
-      "sealAmount": "1.0亿",
-      "turnover": "成交 3.4亿",
-      "reason": "半导体方向涨停，涨停统计 1/1，首次封板 09:31:27，炸板 0 次。",
-      "firstSeal": "09:31:27",
-      "lastSeal": "09:31:27",
+      "sealAmount": "1.7亿",
+      "turnover": "成交 7.8亿",
+      "reason": "半导体方向涨停，涨停统计 2/2，首次封板 09:51:14，炸板 0 次。",
+      "firstSeal": "09:51:14",
+      "lastSeal": "09:51:14",
       "failCount": 0
     },
     {
-      "code": "600375",
-      "name": "汉马科技",
-      "boards": 1,
+      "code": "603926",
+      "name": "铁流股份",
+      "boards": 2,
       "tags": [
-        "商用车",
-        "首板",
-        "涨停统计 1/1"
+        "汽车零部",
+        "2连板",
+        "涨停统计 2/2"
       ],
-      "sealAmount": "6149.5万",
-      "turnover": "成交 1.1亿",
-      "reason": "商用车方向涨停，涨停统计 1/1，首次封板 09:31:30，炸板 1 次。",
-      "firstSeal": "09:31:30",
-      "lastSeal": "09:34:24",
+      "sealAmount": "7633.7万",
+      "turnover": "成交 5.0亿",
+      "reason": "汽车零部方向涨停，涨停统计 2/2，首次封板 10:44:18，炸板 1 次。",
+      "firstSeal": "10:44:18",
+      "lastSeal": "10:47:06",
       "failCount": 1
     },
     {
-      "code": "603400",
-      "name": "华之杰",
+      "code": "601777",
+      "name": "千里科技",
       "boards": 1,
       "tags": [
-        "通用设备",
+        "摩托车及",
         "首板",
         "涨停统计 1/1"
       ],
-      "sealAmount": "1713.3万",
+      "sealAmount": "2.0亿",
       "turnover": "成交 1.1亿",
-      "reason": "通用设备方向涨停，涨停统计 1/1，首次封板 09:42:10，炸板 2 次。",
-      "firstSeal": "09:42:10",
-      "lastSeal": "10:01:31",
-      "failCount": 2
-    },
-    {
-      "code": "603119",
-      "name": "浙江荣泰",
-      "boards": 1,
-      "tags": [
-        "汽车零部",
-        "首板",
-        "涨停统计 1/1"
-      ],
-      "sealAmount": "1.1亿",
-      "turnover": "成交 13.8亿",
-      "reason": "汽车零部方向涨停，涨停统计 1/1，首次封板 09:42:32，炸板 0 次。",
-      "firstSeal": "09:42:32",
-      "lastSeal": "09:42:32",
+      "reason": "摩托车及方向涨停，涨停统计 1/1，首次封板 09:25:01，炸板 0 次。",
+      "firstSeal": "09:25:01",
+      "lastSeal": "09:25:01",
       "failCount": 0
     },
     {
-      "code": "300278",
-      "name": "华昌达",
+      "code": "002045",
+      "name": "国光电器",
       "boards": 1,
       "tags": [
-        "自动化设",
+        "消费电子",
+        "首板",
+        "涨停统计 4/2"
+      ],
+      "sealAmount": "4.6亿",
+      "turnover": "成交 2.9亿",
+      "reason": "消费电子方向涨停，涨停统计 4/2，首次封板 09:30:00，炸板 0 次。",
+      "firstSeal": "09:30:00",
+      "lastSeal": "09:30:00",
+      "failCount": 0
+    },
+    {
+      "code": "000676",
+      "name": "智度股份",
+      "boards": 1,
+      "tags": [
+        "广告营销",
         "首板",
         "涨停统计 1/1"
       ],
-      "sealAmount": "3883.2万",
-      "turnover": "成交 5.1亿",
-      "reason": "自动化设方向涨停，涨停统计 1/1，首次封板 09:43:51，炸板 2 次。",
-      "firstSeal": "09:43:51",
-      "lastSeal": "10:13:27",
-      "failCount": 2
+      "sealAmount": "1.8亿",
+      "turnover": "成交 5.7亿",
+      "reason": "广告营销方向涨停，涨停统计 1/1，首次封板 09:32:48，炸板 1 次。",
+      "firstSeal": "09:32:48",
+      "lastSeal": "09:38:30",
+      "failCount": 1
     },
     {
-      "code": "002480",
-      "name": "新筑股份",
-      "boards": 1,
-      "tags": [
-        "电力",
-        "首板",
-        "涨停统计 1/1"
-      ],
-      "sealAmount": "2990.7万",
-      "turnover": "成交 1.9亿",
-      "reason": "电力方向涨停，涨停统计 1/1，首次封板 09:44:42，炸板 8 次。",
-      "firstSeal": "09:44:42",
-      "lastSeal": "14:15:00",
-      "failCount": 8
-    },
-    {
-      "code": "003021",
-      "name": "兆威机电",
+      "code": "603728",
+      "name": "鸣志电器",
       "boards": 1,
       "tags": [
         "电机Ⅱ",
         "首板",
         "涨停统计 1/1"
       ],
-      "sealAmount": "1.3亿",
-      "turnover": "成交 8.8亿",
-      "reason": "电机Ⅱ方向涨停，涨停统计 1/1，首次封板 09:44:48，炸板 0 次。",
-      "firstSeal": "09:44:48",
-      "lastSeal": "09:44:48",
-      "failCount": 0
-    },
-    {
-      "code": "002031",
-      "name": "巨轮智能",
-      "boards": 1,
-      "tags": [
-        "专用设备",
-        "首板",
-        "涨停统计 1/1"
-      ],
-      "sealAmount": "1.4亿",
-      "turnover": "成交 11.0亿",
-      "reason": "专用设备方向涨停，涨停统计 1/1，首次封板 09:45:54，炸板 1 次。",
-      "firstSeal": "09:45:54",
-      "lastSeal": "10:20:09",
+      "sealAmount": "3.1亿",
+      "turnover": "成交 11.2亿",
+      "reason": "电机Ⅱ方向涨停，涨停统计 1/1，首次封板 09:33:23，炸板 1 次。",
+      "firstSeal": "09:33:23",
+      "lastSeal": "10:47:05",
       "failCount": 1
     },
     {
-      "code": "603637",
-      "name": "镇海股份",
+      "code": "002692",
+      "name": "远程股份",
       "boards": 1,
       "tags": [
-        "专业工程",
+        "电网设备",
         "首板",
         "涨停统计 1/1"
       ],
-      "sealAmount": "7586.7万",
-      "turnover": "成交 1.2亿",
-      "reason": "专业工程方向涨停，涨停统计 1/1，首次封板 09:50:22，炸板 0 次。",
-      "firstSeal": "09:50:22",
-      "lastSeal": "09:50:22",
-      "failCount": 0
+      "sealAmount": "6502.5万",
+      "turnover": "成交 3.1亿",
+      "reason": "电网设备方向涨停，涨停统计 1/1，首次封板 09:34:30，炸板 4 次。",
+      "firstSeal": "09:34:30",
+      "lastSeal": "09:52:33",
+      "failCount": 4
     },
     {
-      "code": "002058",
-      "name": "紫竹高科",
-      "boards": 1,
-      "tags": [
-        "电池",
-        "首板",
-        "涨停统计 1/1"
-      ],
-      "sealAmount": "2671.5万",
-      "turnover": "成交 3.2亿",
-      "reason": "电池方向涨停，涨停统计 1/1，首次封板 09:54:45，炸板 0 次。",
-      "firstSeal": "09:54:45",
-      "lastSeal": "09:54:45",
-      "failCount": 0
-    },
-    {
-      "code": "600403",
-      "name": "大有能源",
-      "boards": 1,
-      "tags": [
-        "煤炭开采",
-        "首板",
-        "涨停统计 1/1"
-      ],
-      "sealAmount": "5635.2万",
-      "turnover": "成交 7.5亿",
-      "reason": "煤炭开采方向涨停，涨停统计 1/1，首次封板 09:55:02，炸板 1 次。",
-      "firstSeal": "09:55:02",
-      "lastSeal": "13:50:44",
-      "failCount": 1
-    },
-    {
-      "code": "002674",
-      "name": "兴业科技",
-      "boards": 1,
-      "tags": [
-        "纺织制造",
-        "首板",
-        "涨停统计 1/1"
-      ],
-      "sealAmount": "6521.1万",
-      "turnover": "成交 2.2亿",
-      "reason": "纺织制造方向涨停，涨停统计 1/1，首次封板 09:57:24，炸板 0 次。",
-      "firstSeal": "09:57:24",
-      "lastSeal": "09:57:24",
-      "failCount": 0
-    },
-    {
-      "code": "600903",
-      "name": "贵州燃气",
-      "boards": 1,
-      "tags": [
-        "燃气Ⅱ",
-        "首板",
-        "涨停统计 1/1"
-      ],
-      "sealAmount": "5917.6万",
-      "turnover": "成交 2.5亿",
-      "reason": "燃气Ⅱ方向涨停，涨停统计 1/1，首次封板 09:58:51，炸板 0 次。",
-      "firstSeal": "09:58:51",
-      "lastSeal": "09:58:51",
-      "failCount": 0
-    },
-    {
-      "code": "600854",
-      "name": "春兰股份",
-      "boards": 1,
-      "tags": [
-        "白色家电",
-        "首板",
-        "涨停统计 1/1"
-      ],
-      "sealAmount": "279.6万",
-      "turnover": "成交 1.8亿",
-      "reason": "白色家电方向涨停，涨停统计 1/1，首次封板 10:00:33，炸板 1 次。",
-      "firstSeal": "10:00:33",
-      "lastSeal": "10:55:45",
-      "failCount": 1
-    },
-    {
-      "code": "301513",
-      "name": "尚水智能",
-      "boards": 1,
-      "tags": [
-        "电池",
-        "首板",
-        "涨停统计 1/1"
-      ],
-      "sealAmount": "5860.8万",
-      "turnover": "成交 4.5亿",
-      "reason": "电池方向涨停，涨停统计 1/1，首次封板 10:00:51，炸板 1 次。",
-      "firstSeal": "10:00:51",
-      "lastSeal": "10:06:00",
-      "failCount": 1
-    },
-    {
-      "code": "603200",
-      "name": "上海洗霸",
+      "code": "000068",
+      "name": "华控赛格",
       "boards": 1,
       "tags": [
         "环境治理",
         "首板",
         "涨停统计 1/1"
       ],
-      "sealAmount": "4495.1万",
-      "turnover": "成交 6.9亿",
-      "reason": "环境治理方向涨停，涨停统计 1/1，首次封板 10:05:58，炸板 1 次。",
-      "firstSeal": "10:05:58",
-      "lastSeal": "13:04:58",
-      "failCount": 1
-    },
-    {
-      "code": "000593",
-      "name": "德龙汇能",
-      "boards": 1,
-      "tags": [
-        "燃气Ⅱ",
-        "首板",
-        "涨停统计 1/1"
-      ],
-      "sealAmount": "5068.4万",
-      "turnover": "成交 4.2亿",
-      "reason": "燃气Ⅱ方向涨停，涨停统计 1/1，首次封板 10:06:42，炸板 1 次。",
-      "firstSeal": "10:06:42",
-      "lastSeal": "10:07:57",
-      "failCount": 1
-    },
-    {
-      "code": "603203",
-      "name": "快克智能",
-      "boards": 1,
-      "tags": [
-        "自动化设",
-        "首板",
-        "涨停统计 5/3"
-      ],
-      "sealAmount": "2909.0万",
-      "turnover": "成交 11.0亿",
-      "reason": "自动化设方向涨停，涨停统计 5/3，首次封板 10:08:06，炸板 1 次。",
-      "firstSeal": "10:08:06",
-      "lastSeal": "11:22:09",
-      "failCount": 1
-    },
-    {
-      "code": "600171",
-      "name": "上海贝岭",
-      "boards": 1,
-      "tags": [
-        "半导体",
-        "首板",
-        "涨停统计 1/1"
-      ],
-      "sealAmount": "1.5亿",
-      "turnover": "成交 12.8亿",
-      "reason": "半导体方向涨停，涨停统计 1/1，首次封板 10:09:05，炸板 0 次。",
-      "firstSeal": "10:09:05",
-      "lastSeal": "10:09:05",
+      "sealAmount": "5051.5万",
+      "turnover": "成交 6411.1万",
+      "reason": "环境治理方向涨停，涨停统计 1/1，首次封板 09:35:42，炸板 0 次。",
+      "firstSeal": "09:35:42",
+      "lastSeal": "09:35:42",
       "failCount": 0
     },
     {
-      "code": "600658",
-      "name": "电子城",
+      "code": "603196",
+      "name": "璞源材料",
       "boards": 1,
       "tags": [
-        "房地产开",
+        "电池",
+        "首板",
+        "涨停统计 1/1"
+      ],
+      "sealAmount": "6935.5万",
+      "turnover": "成交 1.2亿",
+      "reason": "电池方向涨停，涨停统计 1/1，首次封板 09:38:38，炸板 1 次。",
+      "firstSeal": "09:38:38",
+      "lastSeal": "10:38:47",
+      "failCount": 1
+    },
+    {
+      "code": "002212",
+      "name": "天融信",
+      "boards": 1,
+      "tags": [
+        "软件开发",
+        "首板",
+        "涨停统计 1/1"
+      ],
+      "sealAmount": "2.6亿",
+      "turnover": "成交 6.5亿",
+      "reason": "软件开发方向涨停，涨停统计 1/1，首次封板 09:42:54，炸板 1 次。",
+      "firstSeal": "09:42:54",
+      "lastSeal": "09:46:45",
+      "failCount": 1
+    },
+    {
+      "code": "000818",
+      "name": "航锦科技",
+      "boards": 1,
+      "tags": [
+        "化学原料",
         "首板",
         "涨停统计 4/3"
       ],
-      "sealAmount": "687.3万",
-      "turnover": "成交 4.6亿",
-      "reason": "房地产开方向涨停，涨停统计 4/3，首次封板 10:17:32，炸板 3 次。",
-      "firstSeal": "10:17:32",
-      "lastSeal": "14:27:56",
-      "failCount": 3
-    },
-    {
-      "code": "000559",
-      "name": "万向钱潮",
-      "boards": 1,
-      "tags": [
-        "汽车零部",
-        "首板",
-        "涨停统计 1/1"
-      ],
-      "sealAmount": "1.0亿",
-      "turnover": "成交 18.3亿",
-      "reason": "汽车零部方向涨停，涨停统计 1/1，首次封板 10:25:54，炸板 0 次。",
-      "firstSeal": "10:25:54",
-      "lastSeal": "10:25:54",
-      "failCount": 0
-    },
-    {
-      "code": "002077",
-      "name": "大港股份",
-      "boards": 1,
-      "tags": [
-        "半导体",
-        "首板",
-        "涨停统计 1/1"
-      ],
-      "sealAmount": "6467.6万",
-      "turnover": "成交 8.1亿",
-      "reason": "半导体方向涨停，涨停统计 1/1，首次封板 10:27:27，炸板 0 次。",
-      "firstSeal": "10:27:27",
-      "lastSeal": "10:27:27",
-      "failCount": 0
-    },
-    {
-      "code": "603135",
-      "name": "中重科技",
-      "boards": 1,
-      "tags": [
-        "专用设备",
-        "首板",
-        "涨停统计 1/1"
-      ],
-      "sealAmount": "3481.6万",
-      "turnover": "成交 1.9亿",
-      "reason": "专用设备方向涨停，涨停统计 1/1，首次封板 10:34:00，炸板 2 次。",
-      "firstSeal": "10:34:00",
-      "lastSeal": "10:43:42",
-      "failCount": 2
-    },
-    {
-      "code": "605488",
-      "name": "福莱新材",
-      "boards": 1,
-      "tags": [
-        "塑料",
-        "首板",
-        "涨停统计 1/1"
-      ],
-      "sealAmount": "8497.3万",
-      "turnover": "成交 23.7亿",
-      "reason": "塑料方向涨停，涨停统计 1/1，首次封板 10:39:45，炸板 2 次。",
-      "firstSeal": "10:39:45",
-      "lastSeal": "13:07:03",
-      "failCount": 2
-    },
-    {
-      "code": "603926",
-      "name": "铁流股份",
-      "boards": 1,
-      "tags": [
-        "汽车零部",
-        "首板",
-        "涨停统计 1/1"
-      ],
-      "sealAmount": "5025.5万",
-      "turnover": "成交 2.5亿",
-      "reason": "汽车零部方向涨停，涨停统计 1/1，首次封板 10:47:06，炸板 1 次。",
-      "firstSeal": "10:47:06",
-      "lastSeal": "10:54:03",
+      "sealAmount": "1.5亿",
+      "turnover": "成交 5.4亿",
+      "reason": "化学原料方向涨停，涨停统计 4/3，首次封板 09:48:18，炸板 1 次。",
+      "firstSeal": "09:48:18",
+      "lastSeal": "09:49:03",
       "failCount": 1
     },
     {
-      "code": "002576",
-      "name": "通达动力",
+      "code": "000546",
+      "name": "金圆股份",
       "boards": 1,
       "tags": [
-        "电机Ⅱ",
+        "环境治理",
         "首板",
         "涨停统计 1/1"
       ],
-      "sealAmount": "2046.5万",
-      "turnover": "成交 2.0亿",
-      "reason": "电机Ⅱ方向涨停，涨停统计 1/1，首次封板 10:48:39，炸板 2 次。",
-      "firstSeal": "10:48:39",
-      "lastSeal": "10:55:57",
-      "failCount": 2
-    },
-    {
-      "code": "002133",
-      "name": "广宇集团",
-      "boards": 1,
-      "tags": [
-        "房地产开",
-        "首板",
-        "涨停统计 1/1"
-      ],
-      "sealAmount": "2939.1万",
-      "turnover": "成交 6658.0万",
-      "reason": "房地产开方向涨停，涨停统计 1/1，首次封板 13:00:27，炸板 0 次。",
-      "firstSeal": "13:00:27",
-      "lastSeal": "13:00:27",
+      "sealAmount": "8870.3万",
+      "turnover": "成交 5218.4万",
+      "reason": "环境治理方向涨停，涨停统计 1/1，首次封板 09:50:12，炸板 0 次。",
+      "firstSeal": "09:50:12",
+      "lastSeal": "09:50:12",
       "failCount": 0
     },
     {
-      "code": "301502",
-      "name": "华阳智能",
+      "code": "603933",
+      "name": "睿能科技",
       "boards": 1,
       "tags": [
-        "电机Ⅱ",
+        "其他电子",
         "首板",
         "涨停统计 1/1"
       ],
-      "sealAmount": "3296.8万",
-      "turnover": "成交 3.8亿",
-      "reason": "电机Ⅱ方向涨停，涨停统计 1/1，首次封板 13:06:12，炸板 0 次。",
-      "firstSeal": "13:06:12",
-      "lastSeal": "13:06:12",
+      "sealAmount": "7872.1万",
+      "turnover": "成交 9704.9万",
+      "reason": "其他电子方向涨停，涨停统计 1/1，首次封板 09:54:30，炸板 0 次。",
+      "firstSeal": "09:54:30",
+      "lastSeal": "09:54:30",
       "failCount": 0
     },
     {
-      "code": "601127",
-      "name": "赛力斯",
+      "code": "300608",
+      "name": "思特奇",
       "boards": 1,
       "tags": [
-        "乘用车",
+        "软件开发",
         "首板",
         "涨停统计 1/1"
       ],
       "sealAmount": "2.3亿",
-      "turnover": "成交 24.9亿",
-      "reason": "乘用车方向涨停，涨停统计 1/1，首次封板 13:09:24，炸板 1 次。",
-      "firstSeal": "13:09:24",
-      "lastSeal": "13:37:45",
+      "turnover": "成交 4.5亿",
+      "reason": "软件开发方向涨停，涨停统计 1/1，首次封板 09:54:36，炸板 0 次。",
+      "firstSeal": "09:54:36",
+      "lastSeal": "09:54:36",
+      "failCount": 0
+    },
+    {
+      "code": "603399",
+      "name": "永杉锂业",
+      "boards": 1,
+      "tags": [
+        "能源金属",
+        "首板",
+        "涨停统计 1/1"
+      ],
+      "sealAmount": "2.3亿",
+      "turnover": "成交 4.8亿",
+      "reason": "能源金属方向涨停，涨停统计 1/1，首次封板 09:59:52，炸板 1 次。",
+      "firstSeal": "09:59:52",
+      "lastSeal": "10:03:04",
       "failCount": 1
     },
     {
-      "code": "605555",
-      "name": "德昌股份",
-      "boards": 1,
-      "tags": [
-        "小家电",
-        "首板",
-        "涨停统计 1/1"
-      ],
-      "sealAmount": "3404.3万",
-      "turnover": "成交 1.2亿",
-      "reason": "小家电方向涨停，涨停统计 1/1，首次封板 13:12:58，炸板 0 次。",
-      "firstSeal": "13:12:58",
-      "lastSeal": "13:12:58",
-      "failCount": 0
-    },
-    {
-      "code": "603316",
-      "name": "诚邦股份",
+      "code": "603690",
+      "name": "至纯科技",
       "boards": 1,
       "tags": [
         "半导体",
         "首板",
-        "涨停统计 6/4"
-      ],
-      "sealAmount": "6500.3万",
-      "turnover": "成交 4.8亿",
-      "reason": "半导体方向涨停，涨停统计 6/4，首次封板 13:45:40，炸板 0 次。",
-      "firstSeal": "13:45:40",
-      "lastSeal": "13:45:40",
-      "failCount": 0
-    },
-    {
-      "code": "000890",
-      "name": "法尔胜",
-      "boards": 1,
-      "tags": [
-        "环保设备",
-        "首板",
         "涨停统计 1/1"
       ],
-      "sealAmount": "3580.9万",
+      "sealAmount": "4.3亿",
       "turnover": "成交 5.2亿",
-      "reason": "环保设备方向涨停，涨停统计 1/1，首次封板 13:46:15，炸板 0 次。",
-      "firstSeal": "13:46:15",
-      "lastSeal": "13:46:15",
+      "reason": "半导体方向涨停，涨停统计 1/1，首次封板 10:18:52，炸板 0 次。",
+      "firstSeal": "10:18:52",
+      "lastSeal": "10:18:52",
       "failCount": 0
     },
     {
-      "code": "600641",
-      "name": "先导基电",
+      "code": "002213",
+      "name": "大为股份",
       "boards": 1,
       "tags": [
         "半导体",
         "首板",
         "涨停统计 1/1"
       ],
-      "sealAmount": "1.5亿",
-      "turnover": "成交 31.4亿",
-      "reason": "半导体方向涨停，涨停统计 1/1，首次封板 13:53:53，炸板 3 次。",
-      "firstSeal": "13:53:53",
-      "lastSeal": "14:11:17",
-      "failCount": 3
+      "sealAmount": "2.8亿",
+      "turnover": "成交 4.0亿",
+      "reason": "半导体方向涨停，涨停统计 1/1，首次封板 10:46:51，炸板 0 次。",
+      "firstSeal": "10:46:51",
+      "lastSeal": "10:46:51",
+      "failCount": 0
+    },
+    {
+      "code": "601908",
+      "name": "京运通",
+      "boards": 1,
+      "tags": [
+        "电力",
+        "首板",
+        "涨停统计 1/1"
+      ],
+      "sealAmount": "1.1亿",
+      "turnover": "成交 2.1亿",
+      "reason": "电力方向涨停，涨停统计 1/1，首次封板 10:47:04，炸板 0 次。",
+      "firstSeal": "10:47:04",
+      "lastSeal": "10:47:04",
+      "failCount": 0
+    },
+    {
+      "code": "600103",
+      "name": "青山纸业",
+      "boards": 1,
+      "tags": [
+        "造纸",
+        "首板",
+        "涨停统计 1/1"
+      ],
+      "sealAmount": "10.2亿",
+      "turnover": "成交 8.2亿",
+      "reason": "造纸方向涨停，涨停统计 1/1，首次封板 11:01:47，炸板 0 次。",
+      "firstSeal": "11:01:47",
+      "lastSeal": "11:01:47",
+      "failCount": 0
+    },
+    {
+      "code": "000823",
+      "name": "超声电子",
+      "boards": 1,
+      "tags": [
+        "元件",
+        "首板",
+        "涨停统计 1/1"
+      ],
+      "sealAmount": "13.8亿",
+      "turnover": "成交 15.3亿",
+      "reason": "元件方向涨停，涨停统计 1/1，首次封板 11:02:48，炸板 1 次。",
+      "firstSeal": "11:02:48",
+      "lastSeal": "11:04:15",
+      "failCount": 1
+    },
+    {
+      "code": "000586",
+      "name": "汇源通信",
+      "boards": 1,
+      "tags": [
+        "通信设备",
+        "首板",
+        "涨停统计 1/1"
+      ],
+      "sealAmount": "2.4亿",
+      "turnover": "成交 1.1亿",
+      "reason": "通信设备方向涨停，涨停统计 1/1，首次封板 11:04:27，炸板 1 次。",
+      "firstSeal": "11:04:27",
+      "lastSeal": "11:05:30",
+      "failCount": 1
+    },
+    {
+      "code": "301629",
+      "name": "矽电股份",
+      "boards": 1,
+      "tags": [
+        "半导体",
+        "首板",
+        "涨停统计 1/1"
+      ],
+      "sealAmount": "6.0亿",
+      "turnover": "成交 5.9亿",
+      "reason": "半导体方向涨停，涨停统计 1/1，首次封板 11:10:33，炸板 0 次。",
+      "firstSeal": "11:10:33",
+      "lastSeal": "11:10:33",
+      "failCount": 0
+    },
+    {
+      "code": "605058",
+      "name": "澳弘电子",
+      "boards": 1,
+      "tags": [
+        "元件",
+        "首板",
+        "涨停统计 1/1"
+      ],
+      "sealAmount": "629.9万",
+      "turnover": "成交 3.1亿",
+      "reason": "元件方向涨停，涨停统计 1/1，首次封板 11:13:03，炸板 0 次。",
+      "firstSeal": "11:13:03",
+      "lastSeal": "11:13:03",
+      "failCount": 0
     }
   ],
   "ladder": [
     {
       "level": 3,
       "stocks": [
-        "大连热电"
+        "首开股份",
+        "中旗新材"
       ]
     },
     {
       "level": 2,
       "stocks": [
-        "利仁科技",
-        "首开股份",
-        "海马汽车",
-        "中旗新材",
-        "中恒电气"
+        "广宇集团",
+        "电科芯片",
+        "铁流股份"
       ]
     }
   ],
@@ -756,311 +531,311 @@
     "industries": [
       {
         "name": "半导体",
-        "netInflow": 719100.0,
-        "changePct": 1.74,
+        "netInflow": 368000.0,
+        "changePct": 2.28,
         "type": "行业",
-        "note": "涨跌幅 +1.74%，领涨 台基股份 +10.84%"
+        "note": "涨跌幅 +2.28%，领涨 矽电股份 +19.02%"
+      },
+      {
+        "name": "通信设备",
+        "netInflow": 327200.0,
+        "changePct": 1.55,
+        "type": "行业",
+        "note": "涨跌幅 +1.55%，领涨 汇源通信 +9.99%"
       },
       {
         "name": "IT服务",
-        "netInflow": -248200.0,
-        "changePct": -2.12,
+        "netInflow": 269100.0,
+        "changePct": -0.21,
         "type": "行业",
-        "note": "涨跌幅 -2.12%，领涨 华是科技 +3.63%"
-      },
-      {
-        "name": "汽车零部件",
-        "netInflow": 236200.0,
-        "changePct": 1.06,
-        "type": "行业",
-        "note": "涨跌幅 +1.06%，领涨 纳百川 +15.01%"
-      },
-      {
-        "name": "保险",
-        "netInflow": -200400.0,
-        "changePct": -2.76,
-        "type": "行业",
-        "note": "涨跌幅 -2.76%，领涨 新华保险 -1.22%"
-      },
-      {
-        "name": "自动化设备",
-        "netInflow": 187400.0,
-        "changePct": 2.11,
-        "type": "行业",
-        "note": "涨跌幅 +2.11%，领涨 华昌达 +20.06%"
-      },
-      {
-        "name": "电力",
-        "netInflow": -176600.0,
-        "changePct": -1.08,
-        "type": "行业",
-        "note": "涨跌幅 -1.08%，领涨 大连热电 +10.03%"
-      },
-      {
-        "name": "软件开发",
-        "netInflow": -162500.0,
-        "changePct": -1.82,
-        "type": "行业",
-        "note": "涨跌幅 -1.82%，领涨 信息发展 +8.71%"
-      },
-      {
-        "name": "化学制药",
-        "netInflow": -154800.0,
-        "changePct": -0.99,
-        "type": "行业",
-        "note": "涨跌幅 -0.99%，领涨 泰恩康 +2.96%"
-      },
-      {
-        "name": "零售",
-        "netInflow": -147000.0,
-        "changePct": -0.78,
-        "type": "行业",
-        "note": "涨跌幅 -0.78%，领涨 南宁百货 +9.96%"
-      },
-      {
-        "name": "银行",
-        "netInflow": -142500.0,
-        "changePct": -0.11,
-        "type": "行业",
-        "note": "涨跌幅 -0.11%，领涨 浦发银行 +1.38%"
+        "note": "涨跌幅 -0.21%，领涨 汉鑫科技 +11.90%"
       },
       {
         "name": "消费电子",
-        "netInflow": 104700.0,
-        "changePct": 0.03,
+        "netInflow": 156600.0,
+        "changePct": 1.76,
         "type": "行业",
-        "note": "涨跌幅 +0.03%，领涨 海能实业 +5.40%"
+        "note": "涨跌幅 +1.76%，领涨 国光电器 +9.98%"
       },
       {
-        "name": "证券",
-        "netInflow": -104700.0,
-        "changePct": -0.24,
+        "name": "电力",
+        "netInflow": -123700.0,
+        "changePct": -1.48,
         "type": "行业",
-        "note": "涨跌幅 -0.24%，领涨 西南证券 +0.54%"
+        "note": "涨跌幅 -1.48%，领涨 京运通 +10.00%"
+      },
+      {
+        "name": "零售",
+        "netInflow": -123200.0,
+        "changePct": -2.9,
+        "type": "行业",
+        "note": "涨跌幅 -2.90%，领涨 中央商场 +4.73%"
+      },
+      {
+        "name": "文化传媒",
+        "netInflow": -122300.0,
+        "changePct": -1.12,
+        "type": "行业",
+        "note": "涨跌幅 -1.12%，领涨 智度股份 +10.05%"
+      },
+      {
+        "name": "自动化设备",
+        "netInflow": 122200.0,
+        "changePct": 1.89,
+        "type": "行业",
+        "note": "涨跌幅 +1.89%，领涨 睿能科技 +9.98%"
+      },
+      {
+        "name": "元件",
+        "netInflow": 92400.0,
+        "changePct": 2.35,
+        "type": "行业",
+        "note": "涨跌幅 +2.35%，领涨 超声电子 +9.99%"
+      },
+      {
+        "name": "汽车整车",
+        "netInflow": -83400.0,
+        "changePct": -1.36,
+        "type": "行业",
+        "note": "涨跌幅 -1.36%，领涨 千里科技 +10.06%"
+      },
+      {
+        "name": "电网设备",
+        "netInflow": -83300.0,
+        "changePct": -0.78,
+        "type": "行业",
+        "note": "涨跌幅 -0.78%，领涨 远程股份 +10.03%"
+      },
+      {
+        "name": "电池",
+        "netInflow": 81200.0,
+        "changePct": 1.3,
+        "type": "行业",
+        "note": "涨跌幅 +1.30%，领涨 先惠技术 +6.84%"
       }
     ],
     "concepts": [
       {
         "name": "国企改革",
-        "netInflow": -1166800.0,
-        "changePct": -0.58,
+        "netInflow": -769800.0,
+        "changePct": -0.73,
         "type": "概念",
-        "note": "涨跌幅 -0.58%，领涨 厦钨新能 +14.24%"
-      },
-      {
-        "name": "DeepSeek概念",
-        "netInflow": -909400.0,
-        "changePct": -1.18,
-        "type": "概念",
-        "note": "涨跌幅 -1.18%，领涨 信息发展 +8.71%"
+        "note": "涨跌幅 -0.73%，领涨 华控赛格 +10.19%"
       },
       {
         "name": "芯片概念",
-        "netInflow": 854600.0,
-        "changePct": 0.35,
+        "netInflow": 626300.0,
+        "changePct": 0.78,
         "type": "概念",
-        "note": "涨跌幅 +0.35%，领涨 精测电子 +15.18%"
+        "note": "涨跌幅 +0.78%，领涨 矽电股份 +16.25%"
       },
       {
-        "name": "数字经济",
-        "netInflow": -807700.0,
-        "changePct": -1.45,
+        "name": "数据中心(AIDC)",
+        "netInflow": 599900.0,
+        "changePct": 0.5,
         "type": "概念",
-        "note": "涨跌幅 -1.45%，领涨 电子城 +10.03%"
+        "note": "涨跌幅 +0.50%，领涨 思特奇 +19.98%"
       },
       {
-        "name": "AI应用",
-        "netInflow": -700400.0,
-        "changePct": -1.44,
+        "name": "人民币贬值受益",
+        "netInflow": 533800.0,
+        "changePct": 0.3,
         "type": "概念",
-        "note": "涨跌幅 -1.44%，领涨 信息发展 +8.71%"
+        "note": "涨跌幅 +0.30%，领涨 国光电器 +9.98%"
       },
       {
-        "name": "机器人概念",
-        "netInflow": 686200.0,
-        "changePct": 0.44,
+        "name": "共封装光学(CPO)",
+        "netInflow": 523600.0,
+        "changePct": 1.51,
         "type": "概念",
-        "note": "涨跌幅 +0.44%，领涨 华昌达 +20.06%"
+        "note": "涨跌幅 +1.51%，领涨 迈信林 +12.00%"
       },
       {
-        "name": "人工智能",
-        "netInflow": -684100.0,
-        "changePct": -0.86,
+        "name": "央企国企改革",
+        "netInflow": -371400.0,
+        "changePct": -0.6,
         "type": "概念",
-        "note": "涨跌幅 -0.86%，领涨 隆盛科技 +10.60%"
-      },
-      {
-        "name": "人形机器人",
-        "netInflow": 672600.0,
-        "changePct": 1.11,
-        "type": "概念",
-        "note": "涨跌幅 +1.11%，领涨 华昌达 +20.06%"
-      },
-      {
-        "name": "腾讯概念",
-        "netInflow": -654900.0,
-        "changePct": -1.31,
-        "type": "概念",
-        "note": "涨跌幅 -1.31%，领涨 上海洗霸 +10.01%"
-      },
-      {
-        "name": "一带一路",
-        "netInflow": -635400.0,
-        "changePct": -0.52,
-        "type": "概念",
-        "note": "涨跌幅 -0.52%，领涨 朗信电气 +10.51%"
+        "note": "涨跌幅 -0.60%，领涨 电科芯片 +9.98%"
       },
       {
         "name": "信创",
-        "netInflow": -621500.0,
-        "changePct": -2.07,
+        "netInflow": 302300.0,
+        "changePct": 0.39,
         "type": "概念",
-        "note": "涨跌幅 -2.07%，领涨 信息发展 +8.71%"
+        "note": "涨跌幅 +0.39%，领涨 思特奇 +19.98%"
       },
       {
-        "name": "AI智能体",
-        "netInflow": -616800.0,
-        "changePct": -1.21,
+        "name": "物联网",
+        "netInflow": 292200.0,
+        "changePct": 0.47,
         "type": "概念",
-        "note": "涨跌幅 -1.21%，领涨 中重科技 +9.97%"
+        "note": "涨跌幅 +0.47%，领涨 思特奇 +19.98%"
+      },
+      {
+        "name": "一带一路",
+        "netInflow": -283400.0,
+        "changePct": -0.45,
+        "type": "概念",
+        "note": "涨跌幅 -0.45%，领涨 青山纸业 +10.06%"
+      },
+      {
+        "name": "消费电子概念",
+        "netInflow": 280200.0,
+        "changePct": 1.11,
+        "type": "概念",
+        "note": "涨跌幅 +1.11%，领涨 思特奇 +19.98%"
+      },
+      {
+        "name": "云计算",
+        "netInflow": 259500.0,
+        "changePct": 0.36,
+        "type": "概念",
+        "note": "涨跌幅 +0.36%，领涨 思特奇 +19.98%"
+      },
+      {
+        "name": "光纤概念",
+        "netInflow": 242000.0,
+        "changePct": 1.06,
+        "type": "概念",
+        "note": "涨跌幅 +1.06%，领涨 至纯科技 +10.03%"
       }
     ]
   },
   "againstMarket": {
     "benchmark": {
       "name": "上证指数",
-      "changePct": -0.14
+      "changePct": 0.17
     },
     "up": [
       {
-        "name": "自动化设备",
+        "name": "元件",
         "type": "行业",
-        "changePct": 2.11,
-        "excessPct": 2.25,
-        "netInflow": 187400.0,
-        "note": "涨跌幅 +2.11%，领涨 华昌达 +20.06%"
+        "changePct": 2.35,
+        "excessPct": 2.18,
+        "netInflow": 92400.0,
+        "note": "涨跌幅 +2.35%，领涨 超声电子 +9.99%"
       },
       {
         "name": "半导体",
         "type": "行业",
-        "changePct": 1.74,
-        "excessPct": 1.88,
-        "netInflow": 719100.0,
-        "note": "涨跌幅 +1.74%，领涨 台基股份 +10.84%"
+        "changePct": 2.28,
+        "excessPct": 2.11,
+        "netInflow": 368000.0,
+        "note": "涨跌幅 +2.28%，领涨 矽电股份 +19.02%"
       },
       {
-        "name": "人形机器人",
-        "type": "概念",
-        "changePct": 1.11,
-        "excessPct": 1.25,
-        "netInflow": 672600.0,
-        "note": "涨跌幅 +1.11%，领涨 华昌达 +20.06%"
-      },
-      {
-        "name": "汽车零部件",
+        "name": "自动化设备",
         "type": "行业",
-        "changePct": 1.06,
-        "excessPct": 1.2,
-        "netInflow": 236200.0,
-        "note": "涨跌幅 +1.06%，领涨 纳百川 +15.01%"
-      },
-      {
-        "name": "机器人概念",
-        "type": "概念",
-        "changePct": 0.44,
-        "excessPct": 0.58,
-        "netInflow": 686200.0,
-        "note": "涨跌幅 +0.44%，领涨 华昌达 +20.06%"
-      },
-      {
-        "name": "芯片概念",
-        "type": "概念",
-        "changePct": 0.35,
-        "excessPct": 0.49,
-        "netInflow": 854600.0,
-        "note": "涨跌幅 +0.35%，领涨 精测电子 +15.18%"
+        "changePct": 1.89,
+        "excessPct": 1.72,
+        "netInflow": 122200.0,
+        "note": "涨跌幅 +1.89%，领涨 睿能科技 +9.98%"
       },
       {
         "name": "消费电子",
         "type": "行业",
-        "changePct": 0.03,
-        "excessPct": 0.17,
-        "netInflow": 104700.0,
-        "note": "涨跌幅 +0.03%，领涨 海能实业 +5.40%"
+        "changePct": 1.76,
+        "excessPct": 1.59,
+        "netInflow": 156600.0,
+        "note": "涨跌幅 +1.76%，领涨 国光电器 +9.98%"
       },
       {
-        "name": "银行",
+        "name": "通信设备",
         "type": "行业",
-        "changePct": -0.11,
-        "excessPct": 0.03,
-        "netInflow": -142500.0,
-        "note": "涨跌幅 -0.11%，领涨 浦发银行 +1.38%"
+        "changePct": 1.55,
+        "excessPct": 1.38,
+        "netInflow": 327200.0,
+        "note": "涨跌幅 +1.55%，领涨 汇源通信 +9.99%"
+      },
+      {
+        "name": "共封装光学(CPO)",
+        "type": "概念",
+        "changePct": 1.51,
+        "excessPct": 1.34,
+        "netInflow": 523600.0,
+        "note": "涨跌幅 +1.51%，领涨 迈信林 +12.00%"
+      },
+      {
+        "name": "电池",
+        "type": "行业",
+        "changePct": 1.3,
+        "excessPct": 1.13,
+        "netInflow": 81200.0,
+        "note": "涨跌幅 +1.30%，领涨 先惠技术 +6.84%"
+      },
+      {
+        "name": "消费电子概念",
+        "type": "概念",
+        "changePct": 1.11,
+        "excessPct": 0.94,
+        "netInflow": 280200.0,
+        "note": "涨跌幅 +1.11%，领涨 思特奇 +19.98%"
       }
     ],
     "down": [
       {
-        "name": "保险",
+        "name": "零售",
         "type": "行业",
-        "changePct": -2.76,
-        "excessPct": -2.62,
-        "netInflow": -200400.0,
-        "note": "涨跌幅 -2.76%，领涨 新华保险 -1.22%"
+        "changePct": -2.9,
+        "excessPct": -3.07,
+        "netInflow": -123200.0,
+        "note": "涨跌幅 -2.90%，领涨 中央商场 +4.73%"
       },
       {
-        "name": "IT服务",
+        "name": "电力",
         "type": "行业",
-        "changePct": -2.12,
-        "excessPct": -1.98,
-        "netInflow": -248200.0,
-        "note": "涨跌幅 -2.12%，领涨 华是科技 +3.63%"
+        "changePct": -1.48,
+        "excessPct": -1.65,
+        "netInflow": -123700.0,
+        "note": "涨跌幅 -1.48%，领涨 京运通 +10.00%"
       },
       {
-        "name": "信创",
-        "type": "概念",
-        "changePct": -2.07,
-        "excessPct": -1.93,
-        "netInflow": -621500.0,
-        "note": "涨跌幅 -2.07%，领涨 信息发展 +8.71%"
-      },
-      {
-        "name": "软件开发",
+        "name": "汽车整车",
         "type": "行业",
-        "changePct": -1.82,
-        "excessPct": -1.68,
-        "netInflow": -162500.0,
-        "note": "涨跌幅 -1.82%，领涨 信息发展 +8.71%"
+        "changePct": -1.36,
+        "excessPct": -1.53,
+        "netInflow": -83400.0,
+        "note": "涨跌幅 -1.36%，领涨 千里科技 +10.06%"
       },
       {
-        "name": "数字经济",
-        "type": "概念",
-        "changePct": -1.45,
-        "excessPct": -1.31,
-        "netInflow": -807700.0,
-        "note": "涨跌幅 -1.45%，领涨 电子城 +10.03%"
+        "name": "文化传媒",
+        "type": "行业",
+        "changePct": -1.12,
+        "excessPct": -1.29,
+        "netInflow": -122300.0,
+        "note": "涨跌幅 -1.12%，领涨 智度股份 +10.05%"
       },
       {
-        "name": "AI应用",
-        "type": "概念",
-        "changePct": -1.44,
-        "excessPct": -1.3,
-        "netInflow": -700400.0,
-        "note": "涨跌幅 -1.44%，领涨 信息发展 +8.71%"
+        "name": "电网设备",
+        "type": "行业",
+        "changePct": -0.78,
+        "excessPct": -0.95,
+        "netInflow": -83300.0,
+        "note": "涨跌幅 -0.78%，领涨 远程股份 +10.03%"
       },
       {
-        "name": "腾讯概念",
+        "name": "国企改革",
         "type": "概念",
-        "changePct": -1.31,
-        "excessPct": -1.17,
-        "netInflow": -654900.0,
-        "note": "涨跌幅 -1.31%，领涨 上海洗霸 +10.01%"
+        "changePct": -0.73,
+        "excessPct": -0.9,
+        "netInflow": -769800.0,
+        "note": "涨跌幅 -0.73%，领涨 华控赛格 +10.19%"
       },
       {
-        "name": "AI智能体",
+        "name": "央企国企改革",
         "type": "概念",
-        "changePct": -1.21,
-        "excessPct": -1.07,
-        "netInflow": -616800.0,
-        "note": "涨跌幅 -1.21%，领涨 中重科技 +9.97%"
+        "changePct": -0.6,
+        "excessPct": -0.77,
+        "netInflow": -371400.0,
+        "note": "涨跌幅 -0.60%，领涨 电科芯片 +9.98%"
+      },
+      {
+        "name": "一带一路",
+        "type": "概念",
+        "changePct": -0.45,
+        "excessPct": -0.62,
+        "netInflow": -283400.0,
+        "note": "涨跌幅 -0.45%，领涨 青山纸业 +10.06%"
       }
     ]
   },
@@ -1069,101 +844,121 @@
       {
         "name": "半导体",
         "type": "行业",
-        "score": 56,
+        "score": 55,
         "labels": [
           "抗跌走强",
           "资金流入",
           "超额强势"
         ],
-        "changePct": 1.74,
-        "excessPct": 1.88,
-        "netInflow": 719100.0,
-        "reason": "大盘基准 -0.14%，该板块仍上涨 +1.74%；主力净流入 71.9亿",
-        "note": "涨跌幅 +1.74%，领涨 台基股份 +10.84%"
+        "changePct": 2.28,
+        "excessPct": 2.11,
+        "netInflow": 368000.0,
+        "reason": "大盘基准 +0.17%，该板块仍上涨 +2.28%；主力净流入 36.8亿",
+        "note": "涨跌幅 +2.28%，领涨 矽电股份 +19.02%"
       },
       {
-        "name": "人形机器人",
+        "name": "共封装光学(CPO)",
         "type": "概念",
-        "score": 50,
+        "score": 54,
         "labels": [
           "抗跌走强",
           "资金流入",
           "超额强势"
         ],
-        "changePct": 1.11,
-        "excessPct": 1.25,
-        "netInflow": 672600.0,
-        "reason": "大盘基准 -0.14%，该板块仍上涨 +1.11%；主力净流入 67.3亿",
-        "note": "涨跌幅 +1.11%，领涨 华昌达 +20.06%"
+        "changePct": 1.51,
+        "excessPct": 1.34,
+        "netInflow": 523600.0,
+        "reason": "大盘基准 +0.17%，该板块仍上涨 +1.51%；主力净流入 52.4亿",
+        "note": "涨跌幅 +1.51%，领涨 迈信林 +12.00%"
+      },
+      {
+        "name": "通信设备",
+        "type": "行业",
+        "score": 48,
+        "labels": [
+          "抗跌走强",
+          "资金流入",
+          "超额强势"
+        ],
+        "changePct": 1.55,
+        "excessPct": 1.38,
+        "netInflow": 327200.0,
+        "reason": "大盘基准 +0.17%，该板块仍上涨 +1.55%；主力净流入 32.7亿",
+        "note": "涨跌幅 +1.55%，领涨 汇源通信 +9.99%"
+      },
+      {
+        "name": "元件",
+        "type": "行业",
+        "score": 46,
+        "labels": [
+          "抗跌走强",
+          "资金流入",
+          "超额强势"
+        ],
+        "changePct": 2.35,
+        "excessPct": 2.18,
+        "netInflow": 92400.0,
+        "reason": "大盘基准 +0.17%，该板块仍上涨 +2.35%；主力净流入 9.2亿",
+        "note": "涨跌幅 +2.35%，领涨 超声电子 +9.99%"
       },
       {
         "name": "自动化设备",
         "type": "行业",
-        "score": 47,
+        "score": 44,
         "labels": [
           "抗跌走强",
           "资金流入",
           "超额强势"
         ],
-        "changePct": 2.11,
-        "excessPct": 2.25,
-        "netInflow": 187400.0,
-        "reason": "大盘基准 -0.14%，该板块仍上涨 +2.11%；主力净流入 18.7亿",
-        "note": "涨跌幅 +2.11%，领涨 华昌达 +20.06%"
-      },
-      {
-        "name": "汽车零部件",
-        "type": "行业",
-        "score": 41,
-        "labels": [
-          "抗跌走强",
-          "资金流入",
-          "超额强势"
-        ],
-        "changePct": 1.06,
-        "excessPct": 1.2,
-        "netInflow": 236200.0,
-        "reason": "大盘基准 -0.14%，该板块仍上涨 +1.06%；主力净流入 23.6亿",
-        "note": "涨跌幅 +1.06%，领涨 纳百川 +15.01%"
-      },
-      {
-        "name": "芯片概念",
-        "type": "概念",
-        "score": 18,
-        "labels": [
-          "资金流入"
-        ],
-        "changePct": 0.35,
-        "excessPct": 0.49,
-        "netInflow": 854600.0,
-        "reason": "主力净流入 85.5亿",
-        "note": "涨跌幅 +0.35%，领涨 精测电子 +15.18%"
-      },
-      {
-        "name": "机器人概念",
-        "type": "概念",
-        "score": 15,
-        "labels": [
-          "资金流入"
-        ],
-        "changePct": 0.44,
-        "excessPct": 0.58,
-        "netInflow": 686200.0,
-        "reason": "主力净流入 68.6亿",
-        "note": "涨跌幅 +0.44%，领涨 华昌达 +20.06%"
+        "changePct": 1.89,
+        "excessPct": 1.72,
+        "netInflow": 122200.0,
+        "reason": "大盘基准 +0.17%，该板块仍上涨 +1.89%；主力净流入 12.2亿",
+        "note": "涨跌幅 +1.89%，领涨 睿能科技 +9.98%"
       },
       {
         "name": "消费电子",
         "type": "行业",
-        "score": 2,
+        "score": 44,
         "labels": [
+          "抗跌走强",
+          "资金流入",
+          "超额强势"
+        ],
+        "changePct": 1.76,
+        "excessPct": 1.59,
+        "netInflow": 156600.0,
+        "reason": "大盘基准 +0.17%，该板块仍上涨 +1.76%；主力净流入 15.7亿",
+        "note": "涨跌幅 +1.76%，领涨 国光电器 +9.98%"
+      },
+      {
+        "name": "电池",
+        "type": "行业",
+        "score": 39,
+        "labels": [
+          "抗跌走强",
+          "资金流入",
+          "超额强势"
+        ],
+        "changePct": 1.3,
+        "excessPct": 1.13,
+        "netInflow": 81200.0,
+        "reason": "大盘基准 +0.17%，该板块仍上涨 +1.30%；主力净流入 8.1亿",
+        "note": "涨跌幅 +1.30%，领涨 先惠技术 +6.84%"
+      },
+      {
+        "name": "消费电子概念",
+        "type": "概念",
+        "score": 39,
+        "labels": [
+          "抗跌走强",
           "资金流入"
         ],
-        "changePct": 0.03,
-        "excessPct": 0.17,
-        "netInflow": 104700.0,
-        "reason": "主力净流入 10.5亿",
-        "note": "涨跌幅 +0.03%，领涨 海能实业 +5.40%"
+        "changePct": 1.11,
+        "excessPct": 0.94,
+        "netInflow": 280200.0,
+        "reason": "大盘基准 +0.17%，该板块仍上涨 +1.11%；主力净流入 28.0亿",
+        "note": "涨跌幅 +1.11%，领涨 思特奇 +19.98%"
       }
     ],
     "summary": [
@@ -1173,7 +968,7 @@
       },
       {
         "title": "抗跌线索",
-        "rule": "大盘基准 -0.14%，半导体仍明显走强，若指数回落可观察资金是否继续抱团。"
+        "rule": "大盘基准 +0.17%，半导体仍明显走强，若指数回落可观察资金是否继续抱团。"
       }
     ]
   },
@@ -1186,145 +981,145 @@
         "资金流入",
         "超额强势"
       ],
-      "ret5": 1.74,
-      "ret20": 1.88,
+      "ret5": 2.28,
+      "ret20": 2.11,
       "drawdown": 0,
-      "position": 56,
+      "position": 55,
       "trend": "强势结构",
       "chartType": "snapshot",
       "bars": [
         {
           "label": "涨幅",
-          "value": 1.74,
+          "value": 2.28,
           "max": 6
         },
         {
           "label": "超额",
-          "value": 1.88,
+          "value": 2.11,
           "max": 6
         },
         {
           "label": "资金",
-          "value": 1.44,
+          "value": 0.74,
           "max": 6
         },
         {
           "label": "评分",
-          "value": 4.67,
+          "value": 4.58,
           "max": 8
         }
       ],
       "points": []
     },
     {
-      "name": "人形机器人",
+      "name": "共封装光学(CPO)",
       "type": "概念",
       "labels": [
         "抗跌走强",
         "资金流入",
         "超额强势"
       ],
-      "ret5": 1.11,
-      "ret20": 1.25,
+      "ret5": 1.51,
+      "ret20": 1.34,
       "drawdown": 0,
-      "position": 50,
+      "position": 54,
       "trend": "强势结构",
       "chartType": "snapshot",
       "bars": [
         {
           "label": "涨幅",
-          "value": 1.11,
+          "value": 1.51,
           "max": 6
         },
         {
           "label": "超额",
-          "value": 1.25,
+          "value": 1.34,
           "max": 6
         },
         {
           "label": "资金",
-          "value": 1.35,
+          "value": 1.05,
           "max": 6
         },
         {
           "label": "评分",
-          "value": 4.17,
+          "value": 4.5,
           "max": 8
         }
       ],
       "points": []
     },
     {
-      "name": "自动化设备",
+      "name": "通信设备",
       "type": "行业",
       "labels": [
         "抗跌走强",
         "资金流入",
         "超额强势"
       ],
-      "ret5": 2.11,
-      "ret20": 2.25,
+      "ret5": 1.55,
+      "ret20": 1.38,
       "drawdown": 0,
-      "position": 47,
+      "position": 48,
       "trend": "强势结构",
       "chartType": "snapshot",
       "bars": [
         {
           "label": "涨幅",
-          "value": 2.11,
+          "value": 1.55,
           "max": 6
         },
         {
           "label": "超额",
-          "value": 2.25,
+          "value": 1.38,
           "max": 6
         },
         {
           "label": "资金",
-          "value": 0.37,
+          "value": 0.65,
           "max": 6
         },
         {
           "label": "评分",
-          "value": 3.92,
+          "value": 4.0,
           "max": 8
         }
       ],
       "points": []
     },
     {
-      "name": "汽车零部件",
+      "name": "元件",
       "type": "行业",
       "labels": [
         "抗跌走强",
         "资金流入",
         "超额强势"
       ],
-      "ret5": 1.06,
-      "ret20": 1.2,
+      "ret5": 2.35,
+      "ret20": 2.18,
       "drawdown": 0,
-      "position": 41,
+      "position": 46,
       "trend": "强势结构",
       "chartType": "snapshot",
       "bars": [
         {
           "label": "涨幅",
-          "value": 1.06,
+          "value": 2.35,
           "max": 6
         },
         {
           "label": "超额",
-          "value": 1.2,
+          "value": 2.18,
           "max": 6
         },
         {
           "label": "资金",
-          "value": 0.47,
+          "value": 0.18,
           "max": 6
         },
         {
           "label": "评分",
-          "value": 3.42,
+          "value": 3.83,
           "max": 8
         }
       ],
@@ -1332,290 +1127,137 @@
     }
   ],
   "risks": [
-    "今日炸板 28 只，追高前先看前排封单和回封质量。",
-    "今日跌停 31 只，负反馈未完全消失，后排题材容错率下降。",
+    "今日炸板 15 只，追高前先看前排封单和回封质量。",
+    "今日跌停 14 只，负反馈未完全消失，后排题材容错率下降。",
     "概念资金最活跃为 国企改革，若明日资金转负，相关后排股要防冲高回落。",
     "板块资金是短线情绪线索，不替代公告、财报和订单验证。"
   ],
   "limitDowns": [
     {
-      "code": "003040",
-      "name": "楚天龙",
-      "changePct": "-10.01",
+      "code": "000759",
+      "name": "中百集团",
+      "changePct": "-9.92",
       "tags": [
-        "通信设备"
+        "一般零售"
       ],
-      "reason": "连续跌停 1，封单 409.1万，开板 1 次"
+      "reason": "连续跌停 1，封单 75.6万，开板 21 次"
     },
     {
-      "code": "001201",
-      "name": "东瑞股份",
-      "changePct": "-10.01",
+      "code": "600467",
+      "name": "好当家",
+      "changePct": "-9.92",
       "tags": [
-        "养殖业"
+        "渔业"
       ],
-      "reason": "连续跌停 1，封单 487.6万，开板 0 次"
+      "reason": "连续跌停 1，封单 873.5万，开板 8 次"
     },
     {
-      "code": "001230",
-      "name": "劲旅环境",
+      "code": "600712",
+      "name": "南宁百货",
+      "changePct": "-9.96",
+      "tags": [
+        "一般零售"
+      ],
+      "reason": "连续跌停 1，封单 3135.0万，开板 0 次"
+    },
+    {
+      "code": "603137",
+      "name": "恒尚节能",
+      "changePct": "-10.03",
+      "tags": [
+        "装修装饰"
+      ],
+      "reason": "连续跌停 1，封单 3158.0万，开板 0 次"
+    },
+    {
+      "code": "601086",
+      "name": "国芳集团",
       "changePct": "-9.99",
       "tags": [
-        "环境治理"
+        "一般零售"
       ],
-      "reason": "连续跌停 1，封单 498.3万，开板 0 次"
+      "reason": "连续跌停 1，封单 3603.4万，开板 6 次"
     },
     {
-      "code": "000926",
-      "name": "福星股份",
-      "changePct": "-9.68",
+      "code": "600173",
+      "name": "卧龙新能",
+      "changePct": "-9.98",
       "tags": [
         "房地产开"
       ],
-      "reason": "连续跌停 1，封单 1105.6万，开板 0 次"
+      "reason": "连续跌停 1，封单 4879.8万，开板 1 次"
     },
     {
-      "code": "003005",
-      "name": "竞业达",
-      "changePct": "-10.00",
+      "code": "000555",
+      "name": "神州信息",
+      "changePct": "-9.96",
       "tags": [
         "IT服务Ⅱ"
       ],
-      "reason": "连续跌停 1，封单 1292.3万，开板 3 次"
-    },
-    {
-      "code": "600505",
-      "name": "西昌电力",
-      "changePct": "-10.01",
-      "tags": [
-        "电力"
-      ],
-      "reason": "连续跌停 1，封单 2016.0万，开板 0 次"
-    },
-    {
-      "code": "002104",
-      "name": "恒宝股份",
-      "changePct": "-9.96",
-      "tags": [
-        "通信设备"
-      ],
-      "reason": "连续跌停 1，封单 2194.1万，开板 0 次"
-    },
-    {
-      "code": "002696",
-      "name": "百洋股份",
-      "changePct": "-9.96",
-      "tags": [
-        "饲料"
-      ],
-      "reason": "连续跌停 1，封单 2241.0万，开板 5 次"
-    },
-    {
-      "code": "002146",
-      "name": "荣盛发展",
-      "changePct": "-10.11",
-      "tags": [
-        "房地产开"
-      ],
-      "reason": "连续跌停 1，封单 2523.9万，开板 4 次"
-    },
-    {
-      "code": "605577",
-      "name": "龙版传媒",
-      "changePct": "-9.98",
-      "tags": [
-        "出版"
-      ],
-      "reason": "连续跌停 1，封单 2726.8万，开板 10 次"
-    },
-    {
-      "code": "600198",
-      "name": "大唐电信",
-      "changePct": "-10.05",
-      "tags": [
-        "通信设备"
-      ],
-      "reason": "连续跌停 1，封单 2848.5万，开板 25 次"
+      "reason": "连续跌停 1，封单 6665.9万，开板 11 次"
     },
     {
       "code": "000530",
       "name": "冰山冷热",
-      "changePct": "-9.97",
+      "changePct": "-10.02",
       "tags": [
         "通用设备"
       ],
-      "reason": "连续跌停 1，封单 2935.6万，开板 13 次"
+      "reason": "连续跌停 2，封单 2.0亿，开板 5 次"
     },
     {
-      "code": "002724",
-      "name": "海洋王",
-      "changePct": "-10.03",
-      "tags": [
-        "照明设备"
-      ],
-      "reason": "连续跌停 1，封单 3230.3万，开板 16 次"
-    },
-    {
-      "code": "000409",
-      "name": "云鼎科技",
-      "changePct": "-9.97",
-      "tags": [
-        "IT服务Ⅱ"
-      ],
-      "reason": "连续跌停 1，封单 6288.4万，开板 6 次"
-    },
-    {
-      "code": "600571",
-      "name": "信雅达",
-      "changePct": "-9.97",
-      "tags": [
-        "IT服务Ⅱ"
-      ],
-      "reason": "连续跌停 1，封单 6843.0万，开板 4 次"
-    },
-    {
-      "code": "003029",
-      "name": "吉大正元",
-      "changePct": "-10.01",
-      "tags": [
-        "软件开发"
-      ],
-      "reason": "连续跌停 1，封单 7003.4万，开板 2 次"
-    },
-    {
-      "code": "605179",
-      "name": "一鸣食品",
-      "changePct": "-10.01",
-      "tags": [
-        "饮料乳品"
-      ],
-      "reason": "连续跌停 1，封单 7154.9万，开板 4 次"
-    },
-    {
-      "code": "000978",
-      "name": "桂林旅游",
+      "code": "000888",
+      "name": "峨眉山Ａ",
       "changePct": "-9.99",
       "tags": [
         "旅游及景"
       ],
-      "reason": "连续跌停 1，封单 7179.1万，开板 5 次"
+      "reason": "连续跌停 1，封单 2.4亿，开板 1 次"
     },
     {
-      "code": "002771",
-      "name": "真视通",
-      "changePct": "-9.99",
+      "code": "000721",
+      "name": "西安饮食",
+      "changePct": "-10.03",
       "tags": [
-        "IT服务Ⅱ"
+        "酒店餐饮"
       ],
-      "reason": "连续跌停 1，封单 7548.1万，开板 4 次"
+      "reason": "连续跌停 1，封单 3.3亿，开板 0 次"
     },
     {
-      "code": "603232",
-      "name": "格尔软件",
-      "changePct": "-9.98",
+      "code": "002015",
+      "name": "协鑫能科",
+      "changePct": "-9.97",
       "tags": [
-        "软件开发"
+        "电力"
       ],
-      "reason": "连续跌停 2，封单 8386.6万，开板 0 次"
+      "reason": "连续跌停 1，封单 3.5亿，开板 1 次"
     },
     {
-      "code": "000525",
-      "name": "红太阳",
-      "changePct": "-10.02",
-      "tags": [
-        "农化制品"
-      ],
-      "reason": "连续跌停 1，封单 1.2亿，开板 4 次"
-    },
-    {
-      "code": "002123",
-      "name": "梦网科技",
-      "changePct": "-9.94",
-      "tags": [
-        "通信服务"
-      ],
-      "reason": "连续跌停 1，封单 1.7亿，开板 1 次"
-    },
-    {
-      "code": "002017",
-      "name": "东信和平",
-      "changePct": "-9.99",
-      "tags": [
-        "通信设备"
-      ],
-      "reason": "连续跌停 1，封单 1.7亿，开板 7 次"
-    },
-    {
-      "code": "000521",
-      "name": "长虹美菱",
+      "code": "002506",
+      "name": "协鑫集成",
       "changePct": "-9.95",
       "tags": [
-        "白色家电"
+        "光伏设备"
       ],
-      "reason": "连续跌停 1，封单 1.7亿，开板 10 次"
-    },
-    {
-      "code": "600156",
-      "name": "华升股份",
-      "changePct": "-9.94",
-      "tags": [
-        "纺织制造"
-      ],
-      "reason": "连续跌停 2，封单 2.2亿，开板 0 次"
-    },
-    {
-      "code": "002197",
-      "name": "证通电子",
-      "changePct": "-10.01",
-      "tags": [
-        "计算机设"
-      ],
-      "reason": "连续跌停 1，封单 2.5亿，开板 2 次"
-    },
-    {
-      "code": "601579",
-      "name": "会稽山",
-      "changePct": "-9.99",
-      "tags": [
-        "非白酒"
-      ],
-      "reason": "连续跌停 1，封单 2.7亿，开板 2 次"
-    },
-    {
-      "code": "002642",
-      "name": "荣联科技",
-      "changePct": "-9.99",
-      "tags": [
-        "IT服务Ⅱ"
-      ],
-      "reason": "连续跌停 1，封单 3.1亿，开板 8 次"
-    },
-    {
-      "code": "000656",
-      "name": "金科股份",
-      "changePct": "-10.26",
-      "tags": [
-        "房地产开"
-      ],
-      "reason": "连续跌停 2，封单 6.4亿，开板 0 次"
+      "reason": "连续跌停 1，封单 5.9亿，开板 0 次"
     },
     {
       "code": "002685",
       "name": "华东重机",
-      "changePct": "-10.01",
+      "changePct": "-10.04",
       "tags": [
         "工程机械"
       ],
-      "reason": "连续跌停 1，封单 7.2亿，开板 3 次"
+      "reason": "连续跌停 2，封单 8.9亿，开板 0 次"
     },
     {
-      "code": "000158",
-      "name": "常山北明",
-      "changePct": "-10.01",
+      "code": "000656",
+      "name": "金科股份",
+      "changePct": "-10.00",
       "tags": [
-        "IT服务Ⅱ"
+        "房地产开"
       ],
-      "reason": "连续跌停 1，封单 17.1亿，开板 1 次"
+      "reason": "连续跌停 3，封单 13.5亿，开板 0 次"
     }
   ],
   "watchPlan": [
@@ -1629,7 +1271,7 @@
     },
     {
       "title": "情绪条件",
-      "rule": "最高连板 3 板，炸板率 41%。只在情绪、资金、个股承接共振时加仓。"
+      "rule": "最高连板 3 板，炸板率 37%。只在情绪、资金、个股承接共振时加仓。"
     }
   ],
   "candidatePools": {
@@ -159094,18 +158736,19 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "冰",
-    "emotionScore": 8,
+    "emotionScore": 40,
     "totalPosition": "0%-25%",
     "singlePosition": "10%-15%",
-    "stance": "空仓或极轻仓观察，先等亏钱效应收敛。",
+    "stance": "不开新仓优先，等待情绪修复。",
     "focusThemes": [
       "半导体",
-      "人形机器人",
-      "自动化设备"
+      "共封装光学(CPO)",
+      "通信设备"
     ],
     "topWatch": [
       "钛能化学(91/技91)",
@@ -159133,7 +158776,6 @@
       "候选股没有触发买点，不临盘幻想买入。",
       "一致高开且板块后排乱涨，不追非核心。",
       "买入前说不清止损位，不开仓。",
-      "跌停数量仍高，若负反馈继续扩散，停止开新仓。",
       "炸板率偏高，接力票必须先看回封质量。"
     ],
     "items": [
@@ -159267,24 +158909,34 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-16",
-    "generatedAt": "2026-12-16 07:51:09",
+    "generatedAt": "2026-12-16 11:14:27",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 7 条；主题映射集中在 金融、有色稀土、AI算力。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 12 条，风险 5 条；主题映射集中在 金融、半导体、AI算力。",
     "themes": [
       {
         "name": "金融",
-        "score": 31,
+        "score": 19,
+        "isFocusBoard": false
+      },
+      {
+        "name": "半导体",
+        "score": 15,
+        "isFocusBoard": true
+      },
+      {
+        "name": "AI算力",
+        "score": 12,
         "isFocusBoard": false
       },
       {
         "name": "有色稀土",
-        "score": 14,
+        "score": 11,
         "isFocusBoard": false
       },
       {
-        "name": "AI算力",
-        "score": 13,
+        "name": "医药",
+        "score": 6,
         "isFocusBoard": false
       },
       {
@@ -159293,28 +158945,55 @@
         "isFocusBoard": false
       },
       {
-        "name": "半导体",
-        "score": 5,
-        "isFocusBoard": true
-      },
-      {
         "name": "新能源",
-        "score": 3,
+        "score": 5,
         "isFocusBoard": false
       },
       {
-        "name": "医药",
+        "name": "汽车链",
         "score": 2,
         "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "重庆港:重庆港回复上海证券交易所关于资产收购暨关联交易监管问询函的公告",
-        "summary": "重庆港(600279)：重庆港:重庆港回复上海证券交易所关于资产收购暨关联交易监管问询函的公告",
+        "title": "洁美科技:金证(上海)资产评估有限公司关于浙江洁美电子科技股份有限公司发行股份购买资产并募集配套资金申请的审核问询函中有关评估事项的回复",
+        "summary": "洁美科技(002859)：洁美科技:金证(上海)资产评估有限公司关于浙江洁美电子科技股份有限公司发行股份购买资产并募集配套资金申请的审核问询函中有关评估事项的回复",
         "publishedAt": "2026-12-16",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600279/AN202612151832751086.html",
+        "url": "https://data.eastmoney.com/notices/detail/002859/AN202612161832761100.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "洁美科技(002859)"
+        ],
+        "importance": 1,
+        "noticeType": "问询函其他公告"
+      },
+      {
+        "title": "洁美科技:北京国枫律师事务所关于浙江洁美电子科技股份有限公司发行股份购买资产并募集配套资金申请的审核问询函的补充法律意见(四)",
+        "summary": "洁美科技(002859)：洁美科技:北京国枫律师事务所关于浙江洁美电子科技股份有限公司发行股份购买资产并募集配套资金申请的审核问询函的补充法律意见(四)",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002859/AN202612161832761105.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "洁美科技(002859)"
+        ],
+        "importance": 1,
+        "noticeType": "法律意见书"
+      },
+      {
+        "title": "洁美科技:中信证券股份有限公司关于深圳证券交易所《关于浙江洁美电子科技股份有限公司发行股份购买资产并募集配套资金申请的审核问询函》的回复之核查意见",
+        "summary": "洁美科技(002859)：洁美科技:中信证券股份有限公司关于深圳证券交易所《关于浙江洁美电子科技股份有限公司发行股份购买资产并募集配套资金申请的审核问询函》的回复之核查意见",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002859/AN202612161832761111.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
@@ -159322,108 +159001,149 @@
           "金融"
         ],
         "tickers": [
-          "重庆港(600279)"
+          "洁美科技(002859)"
+        ],
+        "importance": 1,
+        "noticeType": "保荐/核查意见"
+      },
+      {
+        "title": "洁美科技:浙江洁美电子科技股份有限公司关于对深圳证券交易所《关于浙江洁美电子科技股份有限公司发行股份购买资产并募集配套资金申请的审核问询函》的回复",
+        "summary": "洁美科技(002859)：洁美科技:浙江洁美电子科技股份有限公司关于对深圳证券交易所《关于浙江洁美电子科技股份有限公司发行股份购买资产并募集配套资金申请的审核问询函》的回复",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002859/AN202612161832761099.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "洁美科技(002859)"
         ],
         "importance": 1,
         "noticeType": "回复问询函公告"
       },
       {
-        "title": "倍轻松:关于公司银行账户部分资金被冻结的公告",
-        "summary": "倍轻松(688793)：倍轻松:关于公司银行账户部分资金被冻结的公告",
+        "title": "洁美科技:天健会计师事务所(特殊普通合伙)关于浙江洁美电子科技股份有限公司发行股份购买资产并募集配套资金申请的审核问询函中有关财务事项的说明",
+        "summary": "洁美科技(002859)：洁美科技:天健会计师事务所(特殊普通合伙)关于浙江洁美电子科技股份有限公司发行股份购买资产并募集配套资金申请的审核问询函中有关财务事项的说明",
         "publishedAt": "2026-12-16",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688793/AN202612151832749039.html",
+        "url": "https://data.eastmoney.com/notices/detail/002859/AN202612161832761113.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "洁美科技(002859)"
+        ],
+        "importance": 1,
+        "noticeType": "保荐/核查意见"
+      },
+      {
+        "title": "关于广东热立方科技股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
+        "summary": "热立方(A26259)：关于广东热立方科技股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/A26259/AN202612161832752495.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
         "themes": [
           "金融"
         ],
         "tickers": [
-          "倍轻松(688793)"
+          "热立方(A26259)"
         ],
         "importance": 1,
-        "noticeType": "其他"
+        "noticeType": "辅导工作总结报告"
       },
       {
-        "title": "*ST泉为:第五届董事会第十一次会议决议公告",
-        "summary": "*ST泉为(300716)：*ST泉为:第五届董事会第十一次会议决议公告",
+        "title": "关于南京海融医药科技股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
+        "summary": "海融医药(A26261)：关于南京海融医药科技股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
         "publishedAt": "2026-12-16",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300716/AN202612151832749016.html",
+        "url": "https://data.eastmoney.com/notices/detail/A26261/AN202612161832752494.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "*ST泉为(300716)"
-        ],
-        "importance": 1,
-        "noticeType": "董事会决议公告"
-      },
-      {
-        "title": "*ST泉为:关于公司接受现金捐赠的公告(六)",
-        "summary": "*ST泉为(300716)：*ST泉为:关于公司接受现金捐赠的公告(六)",
-        "publishedAt": "2026-12-16",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300716/AN202612151832749027.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "*ST泉为(300716)"
-        ],
-        "importance": 1,
-        "noticeType": "其他"
-      },
-      {
-        "title": "*ST泉为:2026年第二次临时股东会决议公告",
-        "summary": "*ST泉为(300716)：*ST泉为:2026年第二次临时股东会决议公告",
-        "publishedAt": "2026-12-16",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300716/AN202612151832749023.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "*ST泉为(300716)"
-        ],
-        "importance": 1,
-        "noticeType": "股东大会决议公告"
-      },
-      {
-        "title": "沪铝期价创逾两年新低 市场交易重心转向累库",
-        "summary": "【沪铝期价创逾两年新低 市场交易重心转向累库】近期，沪铝期货跌破20000元/吨，一度失守19000元/吨。业内人士认为，此轮沪铝期价下跌主要是因为市场提前交易2027年全球电解铝供应增加的预期。与此同时，宏观环境偏空、有色板块整体走弱，进一步放大了沪铝期价跌幅。展望后市，随着国内库存逐步累积，市场交易逻辑或从远期供应宽松预期转向现实累库，铝价短期仍面临压…",
-        "publishedAt": "2026-12-16 07:44:05",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163956209068.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
+        "impact": "催化",
         "themes": [
-          "有色稀土"
+          "医药",
+          "金融"
         ],
-        "tickers": [],
+        "tickers": [
+          "海融医药(A26261)"
+        ],
         "importance": 1,
-        "noticeType": ""
+        "noticeType": "辅导工作总结报告"
       },
       {
-        "title": "教皇警告AI战争风险：部分科技公司实力已超过许多国家政府",
-        "summary": "【教皇警告AI战争风险：部分科技公司实力已超过许多国家政府】北京时间12月16日，据路透社报道，当地时间周二，教皇利奥十四世谴责在战争中使用人工智能辅助的自动目标瞄准系统，称此类技术可能公然违反国际法，并呼吁各国领导人共同建立人工智能监管框架，防止AI让世界陷入无休止的战争循环。",
-        "publishedAt": "2026-12-16 07:43:10",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163956257025.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [
-          "AI算力"
+        "title": "洁美科技:本次重大资产重组涉及的拟购买资产最近两年及一期的财务报告和审计报告",
+        "summary": "洁美科技(002859)：洁美科技:本次重大资产重组涉及的拟购买资产最近两年及一期的财务报告和审计报告",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002859/AN202612161832761112.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "洁美科技(002859)"
         ],
-        "tickers": [],
         "importance": 1,
-        "noticeType": ""
+        "noticeType": "重组进展公告"
+      },
+      {
+        "title": "洁美科技:根据本次重大资产重组完成后的架构编制的上市公司最近一年及一期的备考财务报告及其审阅报告",
+        "summary": "洁美科技(002859)：洁美科技:根据本次重大资产重组完成后的架构编制的上市公司最近一年及一期的备考财务报告及其审阅报告",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002859/AN202612161832761101.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "洁美科技(002859)"
+        ],
+        "importance": 1,
+        "noticeType": "保荐/核查意见"
+      },
+      {
+        "title": "九典制药:投资者关系活动记录表",
+        "summary": "九典制药(300705)：九典制药:投资者关系活动记录表",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300705/AN202612161832761107.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "九典制药(300705)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "关于江阴燎原新能源装备股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
+        "summary": "燎原装备(A26281)：关于江阴燎原新能源装备股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
+        "publishedAt": "2026-12-16",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/A26281/AN202612161832752492.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "新能源",
+          "金融",
+          "能源"
+        ],
+        "tickers": [
+          "燎原装备(A26281)"
+        ],
+        "importance": 1,
+        "noticeType": "辅导工作总结报告"
       },
       {
         "title": "关于浙江明禾新能科技股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导备案报告",
@@ -159444,129 +159164,11 @@
         "noticeType": "辅导企业基本情况"
       },
       {
-        "title": "长鑫科技:关于以集中竞价交易方式回购公司股份的回购报告书",
-        "summary": "长鑫科技(688825)：长鑫科技:关于以集中竞价交易方式回购公司股份的回购报告书",
-        "publishedAt": "2026-12-16",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688825/AN202612151832749741.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "长鑫科技(688825)"
-        ],
-        "importance": 1,
-        "noticeType": "回购报告书"
-      },
-      {
-        "title": "长鑫科技:关于回购股份部分用于注销并减少注册资本暨通知债权人的公告",
-        "summary": "长鑫科技(688825)：长鑫科技:关于回购股份部分用于注销并减少注册资本暨通知债权人的公告",
-        "publishedAt": "2026-12-16",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688825/AN202612151832749740.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "长鑫科技(688825)"
-        ],
-        "importance": 1,
-        "noticeType": "公司注册资本变更"
-      },
-      {
-        "title": "宸展光电:关于宸展光电(厦门)股份有限公司2024年限制性股票激励计划回购注销部分限制性股票的法律意见",
-        "summary": "宸展光电(003019)：宸展光电:关于宸展光电(厦门)股份有限公司2024年限制性股票激励计划回购注销部分限制性股票的法律意见",
-        "publishedAt": "2026-12-16",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/003019/AN202612151832749019.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "宸展光电(003019)"
-        ],
-        "importance": 1,
-        "noticeType": "法律意见书"
-      },
-      {
-        "title": "诺普信:投资者活动关系记录表",
-        "summary": "诺普信(002215)：诺普信:投资者活动关系记录表",
-        "publishedAt": "2026-12-16",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002215/AN202612151832749018.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "诺普信(002215)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "宸展光电:关于2027年度使用部分闲置自有资金购买理财产品的公告",
-        "summary": "宸展光电(003019)：宸展光电:关于2027年度使用部分闲置自有资金购买理财产品的公告",
-        "publishedAt": "2026-12-16",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/003019/AN202612151832749026.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "宸展光电(003019)"
-        ],
-        "importance": 1,
-        "noticeType": "投资理财"
-      },
-      {
-        "title": "宸展光电:董事会薪酬与考核委员会关于公司回购注销2024年限制性股票激励计划部分限制性股票的核查意见",
-        "summary": "宸展光电(003019)：宸展光电:董事会薪酬与考核委员会关于公司回购注销2024年限制性股票激励计划部分限制性股票的核查意见",
-        "publishedAt": "2026-12-16",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/003019/AN202612151832749025.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "宸展光电(003019)"
-        ],
-        "importance": 1,
-        "noticeType": "专项说明/独立意见"
-      },
-      {
-        "title": "中金零售美妆板块2027年度展望：聚焦情绪消费主线，静待景气修复",
-        "summary": "【中金零售美妆板块2027年度展望：聚焦情绪消费主线，静待景气修复】中金零售美妆板块2027年度展望指出，展望2027年，在消费环境整体弱复苏的基础假设下，认为零售美妆行业投资宜把握结构性机会，重点围绕三条主线。全面修复仍需静待政策托底。",
-        "publishedAt": "2026-12-16 07:44:00",
+        "title": "高盛：上调台积电目标价至700美元 维持“买入”评级",
+        "summary": "【高盛：上调台积电目标价至700美元 维持“买入”评级】12月16日，高盛发表报告指，随着更广泛AI资本开支忧虑引发的科技股抛售，台积电估值下调，该行认为现时以2028年预期市盈率10.8倍交易，为投资者提供具吸引力的合理价格增长(GARP)进场点，并维持“买入”评级，台股目标价由3300元新台币上调至3500元新台币，ADR目标价由660美元上调至700…",
+        "publishedAt": "2026-12-16 11:12:16",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163956272190.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "Anthropic呼吁明年立法 强制第三方监督机构进驻AI巨头",
-        "summary": "【Anthropic呼吁明年立法 强制第三方监督机构进驻AI巨头】北京时间12月16日，当地时间12月15日，AI公司Anthropic发布一份政策建议，呼吁立法者在2027年通过相关法律，强制要求前沿AI企业接受第三方独立评估机构常驻监督，并赋予评估人员与企业内部安全团队相近的访问权限。",
-        "publishedAt": "2026-12-16 07:42:23",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163956250477.html",
+        "url": "https://finance.eastmoney.com/a/202612163956723996.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
@@ -159578,245 +159180,194 @@
         "noticeType": ""
       },
       {
-        "title": "政策红利叠加订单落地 智算中心储能配套需求释放",
-        "summary": "【政策红利叠加订单落地 智算中心储能配套需求释放】今年以来，A股锂电池公司加速切入AIDC（智算中心）供电赛道，陆续推出适配的储能电芯及成套系统方案，部分公司释放订单放量、业绩高增信号，AIDC储能板块由此获得市场持续关注。",
-        "publishedAt": "2026-12-16 07:40:00",
+        "title": "梁汝波：豆包工作日活破1200万 飞书与豆包工作企业客户ARR合计超过65亿元",
+        "summary": "【梁汝波：豆包工作日活破1200万 飞书与豆包工作企业客户ARR合计超过65亿元】记者获悉，12月16日，字节跳动CEO梁汝波在火山引擎FORCE大会上披露，豆包工作上线4个月，日活跃用户已突破1200万，飞书与豆包工作的企业客户ARR（年度经常性收入）合计超过65亿元人民币。",
+        "publishedAt": "2026-12-16 11:08:15",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163956161292.html",
+        "url": "https://finance.eastmoney.com/a/202612163956722513.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "金科股份在重庆投资成立新公司，含AI相关业务",
+        "summary": "【金科股份在重庆投资成立新公司，含AI相关业务】企查查APP显示，近日，重庆承知略信息技术咨询服务有限公司成立，经营范围包含：商务代理代办服务；个人商务服务；商务秘书服务；人工智能基础资源与技术平台等。企查查股权穿透显示，该公司由金科股份旗下金科智慧服务集团股份有限公司全资持股。",
+        "publishedAt": "2026-12-16 11:05:58",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612163956719896.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
-          "AI算力",
-          "新能源",
-          "有色稀土"
+          "AI算力"
         ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "广发证券机械板块2027年投资策略：稳健为盾，成长为矛",
-        "summary": "【广发证券机械板块2027年投资策略：稳健为盾，成长为矛】广发证券机械板块2027年投资策略指出，展望2027年，AI叙事从供给端高速扩张走向需求端商业化验证，地缘和能源溢价逐渐下降，稳健类、长期叙事类资产的投资价值正在提升；而金融条件从收紧走向边际缓和，可能导致成长股从单边趋势切换为更高波动、更依赖景气确认的结构性行情，需要关注国产链和新技术的变化等。",
-        "publishedAt": "2026-12-16 07:39:27",
+        "title": "天保基建等投资成立康养服务公司",
+        "summary": "【天保基建等投资成立康养服务公司】企查查APP显示，近日，天津乐老汇康养服务有限公司成立，经营范围包含：养老服务；第一类医疗器械销售；食用农产品零售；第二类医疗器械销售等。企查查股权穿透显示，该公司由天保基建等共同持股。",
+        "publishedAt": "2026-12-16 11:01:58",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612163956243385.html",
+        "url": "https://finance.eastmoney.com/a/202612163956716481.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
-          "AI算力",
-          "金融",
-          "能源"
+          "医药"
         ],
         "tickers": [],
         "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "士泽生物完成逾3亿元D轮融资",
+        "summary": "【士泽生物完成逾3亿元D轮融资】12月16日消息，士泽生物宣布完成逾3亿元人民币D轮融资。本轮融资由上海国投先导与深创投联合领投，其中深创投以创新资本携手社保湾区科创基金联合投资；国信弘盛、一桥基金、复容投资、临港蓝湾资本、毅准资本、清元资本等市场化投资机构跟投；上海国投先导子基金生态圈合伙伙伴峰瑞资本、信熹资本、启明创投及礼来亚洲基金共同追加投资；凯莱英…",
+        "publishedAt": "2026-12-16 10:58:15",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612163956714756.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "美国10月外资净买入长期证券(亿美元)",
+        "summary": "美国10月外资净买入长期证券(亿美元)；公布 -137.0，预期 nan，前值 1553.0。",
+        "publishedAt": "2026-12-16 05:00",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [],
+        "importance": 2,
         "noticeType": ""
       }
     ]
   },
   "brokenBoards": [
     {
-      "code": "000715",
-      "name": "中兴商业",
-      "changePct": 5.23,
-      "industry": "一般零售",
-      "failCount": 5
+      "code": "603400",
+      "name": "华之杰",
+      "changePct": 5.84,
+      "industry": "通用设备",
+      "failCount": 1
     },
     {
-      "code": "002467",
-      "name": "二六三",
-      "changePct": 6.22,
-      "industry": "通信服务",
-      "failCount": 3
-    },
-    {
-      "code": "600396",
-      "name": "华电辽能",
-      "changePct": -0.69,
+      "code": "600719",
+      "name": "大连热电",
+      "changePct": 2.01,
       "industry": "电力",
       "failCount": 1
     },
     {
-      "code": "605580",
-      "name": "恒盛能源",
-      "changePct": 0.59,
-      "industry": "电力",
-      "failCount": 1
-    },
-    {
-      "code": "600797",
-      "name": "浙大网新",
-      "changePct": 2.24,
-      "industry": "IT服务Ⅱ",
-      "failCount": 4
-    },
-    {
-      "code": "000888",
-      "name": "峨眉山Ａ",
-      "changePct": 5.85,
-      "industry": "旅游及景",
-      "failCount": 7
-    },
-    {
-      "code": "002908",
-      "name": "德生科技",
-      "changePct": 1.23,
-      "industry": "IT服务Ⅱ",
-      "failCount": 1
-    },
-    {
-      "code": "603191",
-      "name": "望变电气",
-      "changePct": -0.59,
-      "industry": "电网设备",
-      "failCount": 2
-    },
-    {
-      "code": "600828",
-      "name": "茂业商业",
-      "changePct": 2.93,
-      "industry": "一般零售",
-      "failCount": 1
-    },
-    {
-      "code": "603137",
-      "name": "恒尚节能",
-      "changePct": 6.64,
-      "industry": "装修装饰",
-      "failCount": 2
-    },
-    {
-      "code": "603809",
-      "name": "豪能股份",
-      "changePct": 6.38,
-      "industry": "汽车零部",
-      "failCount": 1
-    },
-    {
-      "code": "605011",
-      "name": "杭州热电",
-      "changePct": 2.68,
-      "industry": "电力",
-      "failCount": 1
-    },
-    {
-      "code": "603803",
-      "name": "瑞斯康达",
-      "changePct": 2.21,
-      "industry": "通信设备",
-      "failCount": 1
-    },
-    {
-      "code": "000868",
-      "name": "安凯客车",
-      "changePct": 2.59,
-      "industry": "商用车",
-      "failCount": 1
-    },
-    {
-      "code": "600223",
-      "name": "福瑞达",
-      "changePct": 0.0,
-      "industry": "化妆品",
-      "failCount": 1
-    },
-    {
-      "code": "000759",
-      "name": "中百集团",
-      "changePct": 6.44,
-      "industry": "一般零售",
-      "failCount": 1
-    },
-    {
-      "code": "600857",
-      "name": "宁波中百",
-      "changePct": 6.33,
-      "industry": "一般零售",
-      "failCount": 1
-    },
-    {
-      "code": "002162",
-      "name": "悦心健康",
-      "changePct": 3.09,
-      "industry": "家居用品",
-      "failCount": 1
-    },
-    {
-      "code": "600173",
-      "name": "卧龙新能",
-      "changePct": -0.18,
-      "industry": "房地产开",
-      "failCount": 2
-    },
-    {
-      "code": "301667",
-      "name": "纳百川",
-      "changePct": 15.01,
-      "industry": "汽车零部",
-      "failCount": 1
-    },
-    {
-      "code": "002992",
-      "name": "宝明科技",
-      "changePct": 3.46,
-      "industry": "光学光电",
-      "failCount": 2
-    },
-    {
-      "code": "000407",
-      "name": "胜利股份",
-      "changePct": 7.92,
-      "industry": "燃气Ⅱ",
-      "failCount": 3
-    },
-    {
-      "code": "603370",
-      "name": "华新精科",
-      "changePct": 10.02,
+      "code": "002576",
+      "name": "通达动力",
+      "changePct": 1.43,
       "industry": "电机Ⅱ",
-      "failCount": 17
-    },
-    {
-      "code": "605208",
-      "name": "永茂泰",
-      "changePct": 8.56,
-      "industry": "工业金属",
       "failCount": 1
     },
     {
-      "code": "603319",
-      "name": "美湖股份",
-      "changePct": 7.26,
+      "code": "600280",
+      "name": "中央商场",
+      "changePct": 4.73,
+      "industry": "一般零售",
+      "failCount": 2
+    },
+    {
+      "code": "003021",
+      "name": "兆威机电",
+      "changePct": 8.98,
+      "industry": "电机Ⅱ",
+      "failCount": 1
+    },
+    {
+      "code": "300508",
+      "name": "维宏股份",
+      "changePct": 13.95,
+      "industry": "计算机设",
+      "failCount": 1
+    },
+    {
+      "code": "603337",
+      "name": "杰克科技",
+      "changePct": 7.62,
+      "industry": "专用设备",
+      "failCount": 2
+    },
+    {
+      "code": "600130",
+      "name": "波导股份",
+      "changePct": 5.01,
+      "industry": "消费电子",
+      "failCount": 1
+    },
+    {
+      "code": "002728",
+      "name": "特一药业",
+      "changePct": 5.57,
+      "industry": "中药Ⅱ",
+      "failCount": 1
+    },
+    {
+      "code": "002472",
+      "name": "双环传动",
+      "changePct": 9.86,
+      "industry": "汽车零部",
+      "failCount": 3
+    },
+    {
+      "code": "603163",
+      "name": "圣晖集成",
+      "changePct": 3.0,
+      "industry": "专业工程",
+      "failCount": 1
+    },
+    {
+      "code": "002406",
+      "name": "远东传动",
+      "changePct": 4.51,
       "industry": "汽车零部",
       "failCount": 1
     },
     {
-      "code": "603080",
-      "name": "新疆火炬",
-      "changePct": 8.58,
-      "industry": "燃气Ⅱ",
-      "failCount": 5
-    },
-    {
-      "code": "002281",
-      "name": "光迅科技",
-      "changePct": 5.02,
-      "industry": "通信设备",
+      "code": "002888",
+      "name": "惠威科技",
+      "changePct": 3.28,
+      "industry": "消费电子",
       "failCount": 1
     },
     {
-      "code": "002371",
-      "name": "北方华创",
-      "changePct": 7.87,
-      "industry": "半导体",
-      "failCount": 1
+      "code": "603232",
+      "name": "格尔软件",
+      "changePct": 7.07,
+      "industry": "软件开发",
+      "failCount": 2
+    },
+    {
+      "code": "002058",
+      "name": "紫竹高科",
+      "changePct": 6.65,
+      "industry": "电池",
+      "failCount": 2
     }
   ],
   "reports": {
     "active": "noon",
     "marketLevel": "冰",
-    "emotionCycle": "退潮/冰点",
+    "emotionCycle": "分歧",
     "positionRule": {
       "total": "0%-25%",
       "single": "10%-15%"
@@ -159827,15 +159378,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-16 07:51:09",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 7 条；主题映射集中在 金融、有色稀土、AI算力。",
+        "generatedAt": "2026-12-16 11:14:27",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 12 条，风险 5 条；主题映射集中在 金融、半导体、AI算力。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为冰，总仓位按0%-25%控制。",
-              "主线候选：半导体、人形机器人、自动化设备；首看 半导体 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、有色稀土、AI算力；需要与板块资金、前排承接和成交额共同验证。"
+              "主线候选：半导体、共封装光学(CPO)、通信设备；首看 半导体 的前排承接和中军量能。",
+              "新闻/公告映射主题：金融、半导体、AI算力；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -159858,7 +159409,7 @@
           },
           {
             "title": "情绪条件",
-            "rule": "最高连板 3 板，炸板率 41%。只在情绪、资金、个股承接共振时加仓。"
+            "rule": "最高连板 3 板，炸板率 37%。只在情绪、资金、个股承接共振时加仓。"
           }
         ]
       },
@@ -159866,15 +159417,15 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-16 07:50:20",
-        "summary": "上午情绪分 8，涨停 40 家，跌停 31 家，炸板 28 家，连板 6 家，最高 3 板。",
+        "generatedAt": "2026-12-16 11:13:34",
+        "summary": "上午情绪分 40，涨停 26 家，跌停 14 家，炸板 15 家，连板 5 家，最高 3 板。",
         "sections": [
           {
             "title": "上午盘面",
             "items": [
-              "涨停 40 家，跌停 31 家，炸板率 41%，最高连板 3 板。",
-              "主线候选：半导体、人形机器人、自动化设备；首看 半导体 的前排承接和中军量能。",
-              "弱势方向：保险、IT服务、信创，相关后排不做反包幻想。"
+              "涨停 26 家，跌停 14 家，炸板率 37%，最高连板 3 板。",
+              "主线候选：半导体、共封装光学(CPO)、通信设备；首看 半导体 的前排承接和中军量能。",
+              "弱势方向：零售、电力、汽车整车，相关后排不做反包幻想。"
             ]
           },
           {
@@ -159897,7 +159448,7 @@
           },
           {
             "title": "情绪条件",
-            "rule": "最高连板 3 板，炸板率 41%。只在情绪、资金、个股承接共振时加仓。"
+            "rule": "最高连板 3 板，炸板率 37%。只在情绪、资金、个股承接共振时加仓。"
           }
         ]
       },
@@ -159905,22 +159456,22 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-16 07:50:20",
-        "summary": "市场温度 冰，情绪周期偏退潮/冰点。亏钱效应占优，先防守再进攻",
+        "generatedAt": "2026-12-16 11:13:34",
+        "summary": "市场温度 冰，情绪周期偏分歧。亏钱效应占优，先防守再进攻",
         "sections": [
           {
             "title": "市场温度",
             "items": [
-              "情绪分 8，涨停 40，跌停 31，炸板 28。",
+              "情绪分 40，涨停 26，跌停 14，炸板 15。",
               "连板高度 3 板，当前仓位纪律：总仓位 0%-25%，单票 10%-15%。",
-              "今日负反馈：跌停 31 只，炸板 28 只。"
+              "今日负反馈：跌停 14 只，炸板 15 只。"
             ]
           },
           {
             "title": "主线与候选",
             "items": [
-              "主线候选：半导体、人形机器人、自动化设备；首看 半导体 的前排承接和中军量能。",
-              "连板前排：大连热电3板、利仁科技2板、首开股份2板、海马汽车2板、中旗新材2板。只看换手承接和板块带动，不追一致后排。",
+              "主线候选：半导体、共封装光学(CPO)、通信设备；首看 半导体 的前排承接和中军量能。",
+              "连板前排：首开股份3板、中旗新材3板、广宇集团2板、电科芯片2板、铁流股份2板。只看换手承接和板块带动，不追一致后排。",
               "明日候选观察：沪深主板 >60：钛能化学、宏辉果蔬；创业板 >60：聚灿光电、新恒汇。",
               "明日执行首看：钛能化学(首看)、聚灿光电(首看)、宏辉果蔬(首看)、国邦医药(首看)；总仓位上限 0%-25%。"
             ]
@@ -159928,10 +159479,10 @@
           {
             "title": "风险与纪律",
             "items": [
-              "今日炸板 28 只，追高前先看前排封单和回封质量。",
-              "今日跌停 31 只，负反馈未完全消失，后排题材容错率下降。",
+              "今日炸板 15 只，追高前先看前排封单和回封质量。",
+              "今日跌停 14 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 国企改革，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：重庆港:重庆港回复上海证券交易所关于资产收购暨关联交易监管问询函的公告；倍轻松:关于公司银行账户部分资金被冻结的公告。",
+              "新闻/公告风险：洁美科技:金证(上海)资产评估有限公司关于浙江洁美电子科技股份有限公司发行股份购买资产并募集配套资金申请的审核问询函中有关评估事项的回复；洁美科技:北京国枫律师事务所关于浙江洁美电子科技股份有限公司发行股份购买资产并募集配套资金申请的审核问询函的补充法律意见(四)。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
@@ -159947,7 +159498,7 @@
           },
           {
             "title": "情绪条件",
-            "rule": "最高连板 3 板，炸板率 41%。只在情绪、资金、个股承接共振时加仓。"
+            "rule": "最高连板 3 板，炸板率 37%。只在情绪、资金、个股承接共振时加仓。"
           }
         ]
       }
