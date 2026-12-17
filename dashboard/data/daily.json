@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-17",
     "phase": "盘后复盘",
-    "generatedAt": "2026-12-17 18:18:25",
+    "generatedAt": "2026-12-17 18:34:03",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -156934,19 +156934,24 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-17",
-    "generatedAt": "2026-12-17 18:19:09",
+    "generatedAt": "2026-12-17 18:34:53",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 14 条，风险 4 条；主题映射集中在 金融、有色稀土、AI算力。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 5 条；主题映射集中在 金融、有色稀土、医药。",
     "themes": [
       {
         "name": "金融",
-        "score": 15,
+        "score": 13,
         "isFocusBoard": false
       },
       {
         "name": "有色稀土",
-        "score": 11,
+        "score": 9,
+        "isFocusBoard": false
+      },
+      {
+        "name": "医药",
+        "score": 5,
         "isFocusBoard": false
       },
       {
@@ -156955,96 +156960,101 @@
         "isFocusBoard": false
       },
       {
-        "name": "军工",
+        "name": "半导体",
+        "score": 3,
+        "isFocusBoard": false
+      },
+      {
+        "name": "能源",
         "score": 2,
         "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "同星科技:关于变更保荐机构后重新签订募集资金三方监管协议的公告",
-        "summary": "同星科技(301252)：同星科技:关于变更保荐机构后重新签订募集资金三方监管协议的公告",
+        "title": "和晶科技:无锡和晶科技股份有限公司关于股东股份拍卖进展暨第一大股东提起诉讼事项的进展公告",
+        "summary": "和晶科技(300279)：和晶科技:无锡和晶科技股份有限公司关于股东股份拍卖进展暨第一大股东提起诉讼事项的进展公告",
         "publishedAt": "2026-12-17",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301252/AN202612171832834164.html",
+        "url": "https://data.eastmoney.com/notices/detail/300279/AN202612171832832911.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "同星科技(301252)"
+          "和晶科技(300279)"
         ],
         "importance": 1,
-        "noticeType": "保荐代表人（机构）变更"
+        "noticeType": "诉讼仲裁"
       },
       {
-        "title": "亿纬锂能:关于控股股东部分股份解除质押及质押的公告",
-        "summary": "亿纬锂能(300014)：亿纬锂能:关于控股股东部分股份解除质押及质押的公告",
+        "title": "艾融软件:持股5%以上股东减持股份结果公告",
+        "summary": "艾融软件(920799)：艾融软件:持股5%以上股东减持股份结果公告",
         "publishedAt": "2026-12-17",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300014/AN202612171832833955.html",
+        "url": "https://data.eastmoney.com/notices/detail/920799/AN202612171832832593.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
-        "themes": [
-          "有色稀土"
-        ],
+        "themes": [],
         "tickers": [
-          "亿纬锂能(300014)"
+          "艾融软件(920799)"
+        ],
+        "importance": 1,
+        "noticeType": "股东/实际控制人股份减持"
+      },
+      {
+        "title": "精锻科技:关于控股股东股份质押的公告",
+        "summary": "精锻科技(300258)：精锻科技:关于控股股东股份质押的公告",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300258/AN202612171832832284.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "精锻科技(300258)"
         ],
         "importance": 1,
         "noticeType": "股份质押、冻结"
       },
       {
-        "title": "涉“幽灵外卖” 快手平台被罚没4.17亿元",
-        "summary": "【涉“幽灵外卖” 快手平台被罚没4.17亿元】依据《中华人民共和国食品安全法》第一百三十一条及《中华人民共和国食品安全法实施条例》第七十五条等规定，市场监管总局组织对快手平台和相关责任人依法实施行政处罚。其中，对快手平台责令暂停新增网络餐饮外卖店铺业务3个月，并处以罚没款共计4.17亿元；对平台企业法定代表人和食品安全总监处以罚款合计327.29万元。案件…",
-        "publishedAt": "2026-12-17 18:00:25",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612173958015690.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "荣盛发展：实控人耿建明累计增持金额已达933.59万元",
-        "summary": "【荣盛发展：实控人耿建明累计增持金额已达933.59万元】荣盛发展(002146.SZ)披露公司董事长、实控人耿建明增持股份计划的实施进展，截至目前累计增持金额已达933.59万元。此前，为推进公司经营的持续发展，支持公司风险化解及债务化解工作，耿建明计划自12月16日起3个月内，以集中竞价方式对公司股票进行增持，此次增持计划不设价格区间，增持金额合计不低…",
-        "publishedAt": "2026-12-17 17:58:21",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612173958015275.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "振宏股份:对外投资进展暨购买土地使用权的公告",
-        "summary": "振宏股份(920200)：振宏股份:对外投资进展暨购买土地使用权的公告",
+        "title": "邦泽创科:关于签署募集资金三方监管协议的公告",
+        "summary": "邦泽创科(920113)：邦泽创科:关于签署募集资金三方监管协议的公告",
         "publishedAt": "2026-12-17",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920200/AN202612171832832194.html",
+        "url": "https://data.eastmoney.com/notices/detail/920113/AN202612171832832128.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
-        "impact": "催化",
+        "impact": "风险",
         "themes": [],
         "tickers": [
-          "振宏股份(920200)"
+          "邦泽创科(920113)"
         ],
         "importance": 1,
-        "noticeType": "对外项目投资"
+        "noticeType": "签订协议"
       },
       {
-        "title": "菊乐股份:中信建投证券股份有限公司关于四川菊乐食品股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市超额配售选择权实施情况的核查意见",
-        "summary": "菊乐股份(920309)：菊乐股份:中信建投证券股份有限公司关于四川菊乐食品股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市超额配售选择权实施情况的核查意见",
+        "title": "ST龙元：存在可能因股价低于1元被终止上市的风险",
+        "summary": "【ST龙元：存在可能因股价低于1元被终止上市的风险】ST龙元(600491)12月17日公告，公司股票2026年12月17日收盘价为0.96元/股，首次低于1元。公司股票存在可能因股价低于1元被终止上市的风险。",
+        "publishedAt": "2026-12-17 18:26:00",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612173958026779.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "花园生物:关于取得金融机构股票回购专项贷款承诺函的公告",
+        "summary": "花园生物(300401)：花园生物:关于取得金融机构股票回购专项贷款承诺函的公告",
         "publishedAt": "2026-12-17",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920309/AN202612171832834254.html",
+        "url": "https://data.eastmoney.com/notices/detail/300401/AN202612171832832897.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
@@ -157052,149 +157062,151 @@
           "金融"
         ],
         "tickers": [
-          "菊乐股份(920309)"
+          "花园生物(300401)"
+        ],
+        "importance": 1,
+        "noticeType": "借贷"
+      },
+      {
+        "title": "长城证券:长城证券股份有限公司2023年面向专业投资者公开发行公司债券(第六期)(品种二)付息兑付暨摘牌公告",
+        "summary": "长城证券(002939)：长城证券:长城证券股份有限公司2023年面向专业投资者公开发行公司债券(第六期)(品种二)付息兑付暨摘牌公告",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002939/AN202612171832832684.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "长城证券(002939)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
+      },
+      {
+        "title": "博瑞医药:2026年12月15日投资者调研报告",
+        "summary": "博瑞医药(688166)：博瑞医药:2026年12月15日投资者调研报告",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688166/AN202612171832832537.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "医药"
+        ],
+        "tickers": [
+          "博瑞医药(688166)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "TCL科技:2025年面向专业投资者公开发行科技创新公司债券(数字经济)(第一期)(品种二)2026年付息公告",
+        "summary": "TCL科技(000100)：TCL科技:2025年面向专业投资者公开发行科技创新公司债券(数字经济)(第一期)(品种二)2026年付息公告",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/000100/AN202612171832832361.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "TCL科技(000100)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
+      },
+      {
+        "title": "广厦环能:关于使用自有资金购买理财产品的公告",
+        "summary": "广厦环能(920703)：广厦环能:关于使用自有资金购买理财产品的公告",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920703/AN202612171832832195.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "广厦环能(920703)"
+        ],
+        "importance": 1,
+        "noticeType": "投资理财"
+      },
+      {
+        "title": "广厦环能:中信建投证券股份有限公司关于北京广厦环能科技股份有限公司拟与关联方共同投资设立参股公司暨关联交易的核查意见",
+        "summary": "广厦环能(920703)：广厦环能:中信建投证券股份有限公司关于北京广厦环能科技股份有限公司拟与关联方共同投资设立参股公司暨关联交易的核查意见",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920703/AN202612171832832193.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "广厦环能(920703)"
         ],
         "importance": 1,
         "noticeType": "保荐/核查意见"
       },
       {
-        "title": "菊乐股份:北京德恒律师事务所关于四川菊乐食品股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市超额配售选择权实施情况的法律意见",
-        "summary": "菊乐股份(920309)：菊乐股份:北京德恒律师事务所关于四川菊乐食品股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市超额配售选择权实施情况的法律意见",
+        "title": "广厦环能:关于拟与关联方共同投资设立参股公司暨关联交易的公告",
+        "summary": "广厦环能(920703)：广厦环能:关于拟与关联方共同投资设立参股公司暨关联交易的公告",
         "publishedAt": "2026-12-17",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920309/AN202612171832834252.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "菊乐股份(920309)"
-        ],
-        "importance": 1,
-        "noticeType": "法律意见书"
-      },
-      {
-        "title": "丰立智能:投资者关系活动记录表",
-        "summary": "丰立智能(301368)：丰立智能:投资者关系活动记录表",
-        "publishedAt": "2026-12-17",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301368/AN202612171832834163.html",
+        "url": "https://data.eastmoney.com/notices/detail/920703/AN202612171832832196.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "丰立智能(301368)"
+          "广厦环能(920703)"
         ],
         "importance": 1,
-        "noticeType": "调研活动"
+        "noticeType": "投资设立公司"
       },
       {
-        "title": "宏裕包材:关于注销回购股份减少注册资本暨通知债权人的公告",
-        "summary": "宏裕包材(920274)：宏裕包材:关于注销回购股份减少注册资本暨通知债权人的公告",
+        "title": "广厦环能:关于使用部分闲置募集资金进行现金管理的公告",
+        "summary": "广厦环能(920703)：广厦环能:关于使用部分闲置募集资金进行现金管理的公告",
         "publishedAt": "2026-12-17",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920274/AN202612171832834160.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "宏裕包材(920274)"
-        ],
-        "importance": 1,
-        "noticeType": "公司注册资本变更"
-      },
-      {
-        "title": "艾能聚:关于2027年度使用闲置自有资金购买理财产品的公告",
-        "summary": "艾能聚(920770)：艾能聚:关于2027年度使用闲置自有资金购买理财产品的公告",
-        "publishedAt": "2026-12-17",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920770/AN202612171832833945.html",
+        "url": "https://data.eastmoney.com/notices/detail/920703/AN202612171832832198.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "艾能聚(920770)"
+          "广厦环能(920703)"
         ],
         "importance": 1,
         "noticeType": "投资理财"
       },
       {
-        "title": "万达轴承:募投项目延期公告",
-        "summary": "万达轴承(920002)：万达轴承:募投项目延期公告",
-        "publishedAt": "2026-12-17",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920002/AN202612171832833897.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "万达轴承(920002)"
-        ],
-        "importance": 1,
-        "noticeType": "变更募集资金投资项目"
-      },
-      {
-        "title": "万达轴承:关于使用闲置募集资金进行现金管理的公告",
-        "summary": "万达轴承(920002)：万达轴承:关于使用闲置募集资金进行现金管理的公告",
-        "publishedAt": "2026-12-17",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920002/AN202612171832833895.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "万达轴承(920002)"
-        ],
-        "importance": 1,
-        "noticeType": "投资理财"
-      },
-      {
-        "title": "万达轴承:关于使用闲置自有资金进行现金管理的公告",
-        "summary": "万达轴承(920002)：万达轴承:关于使用闲置自有资金进行现金管理的公告",
-        "publishedAt": "2026-12-17",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920002/AN202612171832833900.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "万达轴承(920002)"
-        ],
-        "importance": 1,
-        "noticeType": "投资理财"
-      },
-      {
-        "title": "方盛制药:投资者关系活动记录表(2026-024、025)",
-        "summary": "方盛制药(603998)：方盛制药:投资者关系活动记录表(2026-024、025)",
-        "publishedAt": "2026-12-17",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603998/AN202612171832833694.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "方盛制药(603998)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "博敏电子：拟追加新一代电子信息产业投资扩建项目投资额度",
-        "summary": "【博敏电子：拟追加新一代电子信息产业投资扩建项目投资额度】博敏电子(603936.SH)公告称，公司拟向博敏电子新一代电子信息产业投资扩建项目（二期）追加不超过6亿元投资额度，用于二期厂房基建装修及购买设备等。截至公告披露日，博敏电子新一代电子信息产业投资扩建项目（一期）已经建设完成，达到了预计可使用状态。",
-        "publishedAt": "2026-12-17 17:57:20",
+        "title": "中国中车：调整中低压功率器件产业化(株洲)建设项目投资金额至69.77亿元",
+        "summary": "【中国中车：调整中低压功率器件产业化(株洲)建设项目投资金额至69.77亿元】中国中车(601766.SH)公告称，公司第四届董事会第十四次会议同意全资子公司株洲所下属中车时代半导体将中低压功率器件产业化(株洲)建设项目投资金额由52.93亿元调整至69.77亿元，资金由中车时代半导体自筹。",
+        "publishedAt": "2026-12-17 18:22:36",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612173958015443.html",
+        "url": "https://finance.eastmoney.com/a/202612173958026321.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [
+          "半导体"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "汇洲智能：机床业务订单规模充足 产能利用率维持在100%",
+        "summary": "【汇洲智能：机床业务订单规模充足 产能利用率维持在100%】汇洲智能接待机构调研和现场参观时表示，公司机床板块现有生产基地坐落于齐齐哈尔、上海、常州等地。机床业务订单规模充足、增长态势良好，产能利用率维持在100%。",
+        "publishedAt": "2026-12-17 18:22:12",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612173958026538.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
@@ -157204,49 +157216,45 @@
         "noticeType": ""
       },
       {
-        "title": "瑞鹄模具：拟5000万元-1亿元回购公司股份 回购价不超35.38元/股",
-        "summary": "【瑞鹄模具：拟5000万元-1亿元回购公司股份 回购价不超35.38元/股】瑞鹄模具12月17日公告，拟以集中竞价交易方式回购公司股份，回购总金额不低于5000万元且不超过1亿元，回购价格不超过35.38元/股。回购股份将用于注销、股权激励或员工持股计划。回购期限为自股东会审议通过之日起不超过12个月。",
-        "publishedAt": "2026-12-17 17:55:47",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612173958014495.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "*ST利源：控股股东计划不低于5000万元增持公司股份",
-        "summary": "【*ST利源：控股股东计划不低于5000万元增持公司股份】*ST利源(002501.SZ)公告称，公司控股股东倍有智能科技（长春）有限公司计划6个月内，以集中竞价、大宗交易等方式增持公司股份，增持金额合计不低于5000万元，增持价格不超过2元/股。",
-        "publishedAt": "2026-12-17 17:53:57",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612173958014072.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
+        "title": "新西兰第三季度GDP季率-生产法季调后(%)",
+        "summary": "新西兰第三季度GDP季率-生产法季调后(%)；公布 0.3，预期 0.5，前值 0.2。",
+        "publishedAt": "2026-12-17 05:45",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "ST嘉澳：取得9000万元股票回购专项贷款承诺函",
-        "summary": "【ST嘉澳：取得9000万元股票回购专项贷款承诺函】ST嘉澳(603822.SH)公告称，公司近日取得中国银行桐乡支行出具的《贷款承诺函》，该行承诺向公司提供不超过9000万元回购股份专项贷款，贷款期限不超过3年，专项用于回购公司股票。",
-        "publishedAt": "2026-12-17 17:48:55",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612173958013952.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
+        "title": "新西兰第三季度GDP年率-生产法季调后(%)",
+        "summary": "新西兰第三季度GDP年率-生产法季调后(%)；公布 1.7，预期 2.1，前值 2.6。",
+        "publishedAt": "2026-12-17 05:45",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月16日iShares白银持仓-每日更新(吨)",
+        "summary": "美国12月16日iShares白银持仓-每日更新(吨)；公布 15434.86，预期 nan，前值 15434.86。",
+        "publishedAt": "2026-12-17 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
+        "tickers": [],
+        "importance": 2,
         "noticeType": ""
       }
     ]
@@ -157456,15 +157464,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-17 18:19:09",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 14 条，风险 4 条；主题映射集中在 金融、有色稀土、AI算力。",
+        "generatedAt": "2026-12-17 18:34:53",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 5 条；主题映射集中在 金融、有色稀土、医药。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "主线候选：消费电子、贵金属、元件；首看 消费电子 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、有色稀土、AI算力；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、有色稀土、医药；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -157495,7 +157503,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-17 18:18:25",
+        "generatedAt": "2026-12-17 18:34:03",
         "summary": "上午情绪分 64，涨停 48 家，跌停 8 家，炸板 27 家，连板 8 家，最高 4 板。",
         "sections": [
           {
@@ -157534,7 +157542,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-17 18:18:25",
+        "generatedAt": "2026-12-17 18:34:03",
         "summary": "市场温度 中，情绪周期偏修复。题材活跃，等分歧后的承接",
         "sections": [
           {
@@ -157560,7 +157568,7 @@
               "今日炸板 27 只，追高前先看前排封单和回封质量。",
               "今日跌停 8 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 国企改革，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：同星科技:关于变更保荐机构后重新签订募集资金三方监管协议的公告；亿纬锂能:关于控股股东部分股份解除质押及质押的公告。",
+              "新闻/公告风险：和晶科技:无锡和晶科技股份有限公司关于股东股份拍卖进展暨第一大股东提起诉讼事项的进展公告；艾融软件:持股5%以上股东减持股份结果公告。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
