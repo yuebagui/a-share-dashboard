@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-18",
     "phase": "盘中快照",
-    "generatedAt": "2026-12-18 02:17:09",
+    "generatedAt": "2026-12-18 02:28:06",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -160001,11 +160001,16 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-18",
-    "generatedAt": "2026-12-18 02:17:43",
+    "generatedAt": "2026-12-18 02:28:43",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 4 条，风险 8 条；主题映射集中在 有色稀土、AI算力、金融。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 8 条；主题映射集中在 金融、有色稀土、AI算力。",
     "themes": [
+      {
+        "name": "金融",
+        "score": 9,
+        "isFocusBoard": false
+      },
       {
         "name": "有色稀土",
         "score": 9,
@@ -160013,11 +160018,6 @@
       },
       {
         "name": "AI算力",
-        "score": 6,
-        "isFocusBoard": false
-      },
-      {
-        "name": "金融",
         "score": 6,
         "isFocusBoard": false
       },
@@ -160227,6 +160227,22 @@
         "noticeType": "权益变动报告书"
       },
       {
+        "title": "周四美联储隔夜逆回购协议（RRP）使用规模为195.02亿美元",
+        "summary": "周四（12月17日），美联储隔夜逆回购协议（RRP）使用规模为195.02亿美元。",
+        "publishedAt": "2026-12-18 02:16:26",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612183958317978.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
         "title": "美国截至12月16日美联储资产负债表(万亿美元)",
         "summary": "美国截至12月16日美联储资产负债表(万亿美元)；公布 nan，预期 nan，前值 6.81。",
         "publishedAt": "2026-12-18 05:30",
@@ -160298,20 +160314,6 @@
         "themes": [
           "有色稀土"
         ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月17日iShares白银持仓-每日更新(吨)",
-        "summary": "美国12月17日iShares白银持仓-每日更新(吨)；公布 nan，预期 nan，前值 15434.86。",
-        "publishedAt": "2026-12-18 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
         "tickers": [],
         "importance": 2,
         "noticeType": ""
@@ -160523,15 +160525,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-18 02:17:43",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 4 条，风险 8 条；主题映射集中在 有色稀土、AI算力、金融。",
+        "generatedAt": "2026-12-18 02:28:43",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 8 条；主题映射集中在 金融、有色稀土、AI算力。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "主线候选：消费电子、贵金属、元件；首看 消费电子 的前排承接和中军量能。",
-              "新闻/公告映射主题：有色稀土、AI算力、金融；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、有色稀土、AI算力；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -160562,7 +160564,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-18 02:17:09",
+        "generatedAt": "2026-12-18 02:28:06",
         "summary": "上午情绪分 64，涨停 48 家，跌停 8 家，炸板 27 家，连板 8 家，最高 4 板。",
         "sections": [
           {
@@ -160601,7 +160603,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-18 02:17:09",
+        "generatedAt": "2026-12-18 02:28:06",
         "summary": "市场温度 中，情绪周期偏修复。题材活跃，等分歧后的承接",
         "sections": [
           {
