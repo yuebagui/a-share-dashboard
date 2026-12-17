@@ -1,10 +1,12 @@
 {
   "meta": {
     "tradeDate": "2026-12-17",
-    "phase": "盘中快照",
+    "phase": "盘前简报",
     "generatedAt": "2026-12-17 05:46:33",
     "source": "akshare: eastmoney/ths public data",
-    "errors": []
+    "errors": [],
+    "marketGeneratedAt": "2026-12-17 05:46:33",
+    "lastNewsAt": "2026-12-17 14:25:49"
   },
   "indices": [
     {
@@ -156948,38 +156950,48 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-17",
-    "generatedAt": "2026-12-17 05:47:17",
+    "generatedAt": "2026-12-17 14:25:49",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 6 条；主题映射集中在 AI算力、有色稀土、半导体。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 12 条，风险 5 条；主题映射集中在 金融、有色稀土、医药。",
     "themes": [
       {
-        "name": "AI算力",
-        "score": 13,
+        "name": "金融",
+        "score": 11,
         "isFocusBoard": false
       },
       {
         "name": "有色稀土",
+        "score": 11,
+        "isFocusBoard": false
+      },
+      {
+        "name": "医药",
         "score": 9,
         "isFocusBoard": false
       },
       {
+        "name": "AI算力",
+        "score": 8,
+        "isFocusBoard": false
+      },
+      {
         "name": "半导体",
-        "score": 8,
+        "score": 4,
         "isFocusBoard": false
       },
       {
-        "name": "金融",
-        "score": 8,
+        "name": "汽车链",
+        "score": 4,
         "isFocusBoard": false
       },
       {
-        "name": "能源",
-        "score": 6,
+        "name": "机器人",
+        "score": 4,
         "isFocusBoard": false
       },
       {
-        "name": "军工",
+        "name": "新能源",
         "score": 2,
         "isFocusBoard": false
       }
@@ -157002,90 +157014,201 @@
         "noticeType": "股票交易异常波动"
       },
       {
-        "title": "*ST特迅:广东华商律师事务所关于深圳奥特迅电力设备股份有限公司2026年第二次临时股东会的法律意见书",
-        "summary": "*ST特迅(002227)：*ST特迅:广东华商律师事务所关于深圳奥特迅电力设备股份有限公司2026年第二次临时股东会的法律意见书",
-        "publishedAt": "2026-12-17",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002227/AN202612161832797709.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [
-          "能源"
-        ],
-        "tickers": [
-          "*ST特迅(002227)"
-        ],
-        "importance": 1,
-        "noticeType": "法律意见书"
-      },
-      {
-        "title": "爱仕达:关于2027年度使用自有资金进行低风险理财产品投资的公告",
-        "summary": "爱仕达(002403)：爱仕达:关于2027年度使用自有资金进行低风险理财产品投资的公告",
-        "publishedAt": "2026-12-17",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002403/AN202612161832797705.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "爱仕达(002403)"
-        ],
-        "importance": 1,
-        "noticeType": "投资理财"
-      },
-      {
-        "title": "*ST特迅:深圳奥特迅电力设备股份有限公司2026年度股东会第二次临时股东会决议公告",
-        "summary": "*ST特迅(002227)：*ST特迅:深圳奥特迅电力设备股份有限公司2026年度股东会第二次临时股东会决议公告",
-        "publishedAt": "2026-12-17",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002227/AN202612161832797699.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [
-          "能源"
-        ],
-        "tickers": [
-          "*ST特迅(002227)"
-        ],
-        "importance": 1,
-        "noticeType": "股东大会决议公告"
-      },
-      {
-        "title": "ST能特:关于收到中国证券监督管理委员会湖北监管局《行政处罚事先告知书》的公告",
-        "summary": "ST能特(002102)：ST能特:关于收到中国证券监督管理委员会湖北监管局《行政处罚事先告知书》的公告",
-        "publishedAt": "2026-12-17",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002102/AN202612161832797637.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
+        "title": "巴西股市结束四连跌 雷亚尔小幅走低",
+        "summary": "【巴西股市结束四连跌 雷亚尔小幅走低】受银行股走强及美国股市上涨带动，巴西圣保罗证券交易所博维斯帕指数16日上涨0.70%，收于163610点，结束连续四个交易日的下跌走势。巴西货币雷亚尔对美元汇率小幅走低。",
+        "publishedAt": "2026-12-17 14:21:05",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612173957857893.html",
+        "category": "market",
+        "credibility": "公开快讯",
         "impact": "风险",
         "themes": [
           "金融"
         ],
-        "tickers": [
-          "ST能特(002102)"
-        ],
+        "tickers": [],
         "importance": 1,
-        "noticeType": "处罚"
+        "noticeType": ""
       },
       {
-        "title": "ST能特:关于公司股票交易被叠加实施其他风险警示的公告",
-        "summary": "ST能特(002102)：ST能特:关于公司股票交易被叠加实施其他风险警示的公告",
-        "publishedAt": "2026-12-17",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002102/AN202612161832797636.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
+        "title": "260万辆新能源车到脱保期！电池“换不起修不了”困局求解",
+        "summary": "【260万辆新能源车到脱保期！电池“换不起修不了”困局求解】一系列不断收紧的监管政策背后，是已经扑面而来的新能源汽车电池“退役潮”。2018-2020年，国内新能源车销量出现首轮大爆发，按国家最低8年/12万公里三电质保推算，这批车将在2026-2028年陆续走出原厂质保保护范围，进入“脱保期”。乘联分会负责人崔东树表示，依据公安部上牌保有量、乘联分会上险…",
+        "publishedAt": "2026-12-17 14:16:00",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612173957568758.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "新能源",
+          "汽车链",
+          "能源"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "十三部门：推动西北地区在辐射源应用、核医学诊疗等优势领域培育产业增长点",
+        "summary": "【十三部门：推动西北地区在辐射源应用、核医学诊疗等优势领域培育产业增长点】国家原子能机构等十三部门印发《核技术应用产业发展指导意见》，其中提出，深化央地协同，优化支持有条件的地区结合核科技基础设施布局、专业人才、监管能力、资源禀赋与产业需求，在安全可控前提下加快差异化发展，因地制宜培育特色产业集群。",
+        "publishedAt": "2026-12-17 14:13:00",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612173957859486.html",
+        "category": "market",
+        "credibility": "公开快讯",
         "impact": "风险",
         "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "美国四州起诉Anthropic等AI巨头 指控高风险技术或威胁公共安全",
+        "summary": "【美国四州起诉Anthropic等AI巨头 指控高风险技术或威胁公共安全】当地时间周三（12月16日），美国罗德岛州、肯塔基州、新墨西哥州和新罕布什尔州的四位总检察长在罗德岛联邦地区法院联合提起诉讼，将Anthropic、OpenAI、Meta、SpaceX（包括其人工智能业务，原xAI）、Alphabet及其子公司谷歌等告上法庭，指控这些人工智能企业在缺…",
+        "publishedAt": "2026-12-17 14:09:25",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612173957842279.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "AI算力"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "永顺泰:投资者活动关系记录表",
+        "summary": "永顺泰(001338)：永顺泰:投资者活动关系记录表",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/001338/AN202612171832817775.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
         "tickers": [
-          "ST能特(002102)"
+          "永顺泰(001338)"
         ],
         "importance": 1,
-        "noticeType": "其它风险提示公告"
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "永顺泰:投资者活动关系记录表",
+        "summary": "永顺泰(001338)：永顺泰:投资者活动关系记录表",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/001338/AN202612171832817425.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "永顺泰(001338)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "关于贝普医疗科技股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
+        "summary": "贝普医疗(A26250)：关于贝普医疗科技股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/A26250/AN202612171832800774.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "医药",
+          "金融"
+        ],
+        "tickers": [
+          "贝普医疗(A26250)"
+        ],
+        "importance": 1,
+        "noticeType": "辅导工作总结报告"
+      },
+      {
+        "title": "关于深圳市道元工业股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
+        "summary": "道元工业(A26054)：关于深圳市道元工业股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/A26054/AN202612171832800780.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "道元工业(A26054)"
+        ],
+        "importance": 1,
+        "noticeType": "辅导工作总结报告"
+      },
+      {
+        "title": "安利股份:投资者关系活动记录表",
+        "summary": "安利股份(300218)：安利股份:投资者关系活动记录表",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300218/AN202612171832807445.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "安利股份(300218)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "安利股份:投资者关系活动记录表",
+        "summary": "安利股份(300218)：安利股份:投资者关系活动记录表",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300218/AN202612171832807411.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "安利股份(300218)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "罗博特科:投资者关系活动记录表",
+        "summary": "罗博特科(300757)：罗博特科:投资者关系活动记录表",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300757/AN202612171832806563.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "罗博特科(300757)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "罗博特科:投资者关系活动记录表",
+        "summary": "罗博特科(300757)：罗博特科:投资者关系活动记录表",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300757/AN202612171832806529.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "罗博特科(300757)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
       },
       {
         "title": "久日新材:天津久日新材料股份有限公司关于参与设立的投资基金增资、延长存续期暨关联交易的进展公告",
@@ -157138,105 +157261,11 @@
         "noticeType": "调研活动"
       },
       {
-        "title": "盛龙股份:投资者活动关系记录表",
-        "summary": "盛龙股份(001257)：盛龙股份:投资者活动关系记录表",
-        "publishedAt": "2026-12-17",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/001257/AN202612161832797717.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "盛龙股份(001257)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "慧翰股份:投资者关系活动记录表",
-        "summary": "慧翰股份(301600)：慧翰股份:投资者关系活动记录表",
-        "publishedAt": "2026-12-17",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301600/AN202612161832797362.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "慧翰股份(301600)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "新里程:关于控股股东增持公司股份计划实施完成的公告",
-        "summary": "新里程(002219)：新里程:关于控股股东增持公司股份计划实施完成的公告",
-        "publishedAt": "2026-12-17",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002219/AN202612161832797089.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "新里程(002219)"
-        ],
-        "importance": 1,
-        "noticeType": "股东/实际控制人股份增持"
-      },
-      {
-        "title": "据悉OpenAI最新一轮融资仍未完成",
-        "summary": "【据悉OpenAI最新一轮融资仍未完成】据报道，投资者和OpenAI前员工透露，OpenAI最新一轮融资仍未完成。OpenAI正寻求以1.25万亿美元的估值融资至多200亿美元。这一估值目标此前曾被下调，此前公司的目标估值至少为1.4万亿美元。一名投资者透露，OpenAI已于11月初完成本轮融资中的110亿美元，但目前仍难以筹集剩余资金，越来越多的投资者开…",
-        "publishedAt": "2026-12-17 05:20:38",
+        "title": "胜宏科技：多款高端产品已实现大规模量产 良率处于行业第一梯队",
+        "summary": "【胜宏科技：多款高端产品已实现大规模量产 良率处于行业第一梯队】近日，有投资者在互动平台向胜宏科技提问：请问asic主要客户板子的良率是否处于行业第一梯队？港股募集用来扩张的计划在正常进行吗？12月17日，胜宏科技回应称，公司始终高度重视产品品质与制程能力，依托成熟、稳定的生产工艺体系与质量管控标准。目前公司生产经营正常，多款高端产品已实现大规模量产，良率…",
+        "publishedAt": "2026-12-17 14:20:40",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612173957271262.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "AI算力"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "上市券商中期分红迎来集中落地期 板块或步入政策底市场底交汇阶段",
-        "summary": "【上市券商中期分红迎来集中落地期 板块或步入政策底市场底交汇阶段】上市券商2026年中期分红稳步推进。Choice数据显示，截至12月16日，已有24家券商完成分红实施，累计派现金额约187亿元。其中，头部券商派现规模领跑，不少中小券商分红比率同样亮眼。随着中期分红集中落地，券商的红利属性成为市场热议话题。部分业内人士表示，头部券商已具备红利股的估值表征，…",
-        "publishedAt": "2026-12-17 04:36:57",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612173957253775.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "促消费政策向“系统发力”升级 释放内需潜力",
-        "summary": "【促消费政策向“系统发力”升级 释放内需潜力】中央经济工作会议将“培育和激发内需潜力”列为做好明年经济工作要把握的几个重大问题之首，提出“要整体优化扩大内需政策，推动消费扩容提质”。近日，国家发展改革委、财政部等多部门分别召开会议，传达学习贯彻中央经济工作会议精神，部署明年重点工作。优化支持政策，推动消费扩容提质成为多部门发力方向之一。",
-        "publishedAt": "2026-12-17 04:16:09",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612173957255369.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "美国财长贝森特表示：美国股市大跌是两个因素共同作用的结果 希望美联储不要过度收紧政策",
-        "summary": "美国财长贝森特表示，美国股市大跌是两个因素共同作用的结果，希望美联储不要过度收紧政策。",
-        "publishedAt": "2026-12-17 03:35:45",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612173957258747.html",
+        "url": "https://finance.eastmoney.com/a/202612173957859232.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
@@ -157247,21 +157276,7 @@
       },
       {
         "title": "新西兰第三季度GDP季率-生产法季调后(%)",
-        "summary": "新西兰第三季度GDP季率-生产法季调后(%)；公布 nan，预期 0.5，前值 0.2。",
-        "publishedAt": "2026-12-17 05:45",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "新西兰第三季度GDP年率-生产法季调后(%)",
-        "summary": "新西兰第三季度GDP年率-生产法季调后(%)；公布 nan，预期 2.1，前值 2.6。",
+        "summary": "新西兰第三季度GDP季率-生产法季调后(%)；公布 0.3，预期 0.5，前值 0.2。",
         "publishedAt": "2026-12-17 05:45",
         "source": "百度财经日历",
         "url": "",
@@ -157425,7 +157440,7 @@
     }
   ],
   "reports": {
-    "active": "noon",
+    "active": "pre-market",
     "marketLevel": "冰",
     "emotionCycle": "退潮/冰点",
     "positionRule": {
@@ -157438,15 +157453,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-17 05:47:17",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 6 条；主题映射集中在 AI算力、有色稀土、半导体。",
+        "generatedAt": "2026-12-17 14:25:49",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 12 条，风险 5 条；主题映射集中在 金融、有色稀土、医药。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为冰，总仓位按0%-25%控制。",
               "主线候选：共封装光学(CPO)、人形机器人、通信设备；首看 共封装光学(CPO) 的前排承接和中军量能。",
-              "新闻/公告映射主题：AI算力、有色稀土、半导体；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、有色稀土、医药；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -157542,7 +157557,7 @@
               "今日炸板 21 只，追高前先看前排封单和回封质量。",
               "今日跌停 25 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 数据中心(AIDC)，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：汉马科技:汉马科技股票交易异常波动公告；*ST特迅:广东华商律师事务所关于深圳奥特迅电力设备股份有限公司2026年第二次临时股东会的法律意见书。",
+              "新闻/公告风险：汉马科技:汉马科技股票交易异常波动公告；巴西股市结束四连跌 雷亚尔小幅走低。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
