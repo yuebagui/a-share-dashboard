@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-17",
     "phase": "盘后复盘",
-    "generatedAt": "2026-12-17 22:30:33",
+    "generatedAt": "2026-12-17 22:58:37",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -159835,7 +159835,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "中",
@@ -160000,16 +160001,19 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-17",
-    "generatedAt": "2026-12-17 22:31:35",
+    "generatedAt": "2026-12-17 22:59:31",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
-    "errors": [
-      "macro-calendar: Failed to obtain Baidu cookies: Network request failed: Failed to perform, curl: (28) Connection timed out after 10000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
-    ],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 7 条；主题映射集中在 AI算力、金融、半导体。",
+    "errors": [],
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 8 条；主题映射集中在 AI算力、有色稀土、金融。",
     "themes": [
       {
         "name": "AI算力",
-        "score": 7,
+        "score": 11,
+        "isFocusBoard": false
+      },
+      {
+        "name": "有色稀土",
+        "score": 9,
         "isFocusBoard": false
       },
       {
@@ -160019,7 +160023,17 @@
       },
       {
         "name": "半导体",
-        "score": 3,
+        "score": 5,
+        "isFocusBoard": false
+      },
+      {
+        "name": "能源",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "汽车链",
+        "score": 2,
         "isFocusBoard": false
       }
     ],
@@ -160119,6 +160133,24 @@
         ],
         "importance": 1,
         "noticeType": "股份质押、冻结"
+      },
+      {
+        "title": "美股纳指高开1.8% 英伟达大涨超6%",
+        "summary": "【美股纳指高开1.8% 英伟达大涨超6%】美股三大指数集体高开，道琼斯指数涨0.51%，标普500指数涨1.30%，纳斯达克综合指数涨1.84%。芯片股走强，费城半导体指数涨4.4%，ARM涨超7%，英伟达涨超6%，希捷科技涨超5%，拉姆研究、应用材料、闪迪、西部数据涨超4%，台积电、AMD、阿斯麦涨超3%。Wolfspeed涨超29%，公司与美光宣布一项…",
+        "publishedAt": "2026-12-17 22:31:11",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612173958244240.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "半导体",
+          "AI算力",
+          "汽车链"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
       },
       {
         "title": "欧洲央行行长：资产价格急剧下跌可能构成稳定风险",
@@ -160289,22 +160321,6 @@
         "credibility": "公开快讯",
         "impact": "催化",
         "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "OpenAI设备发布会推迟至明年3月或4月",
-        "summary": "【OpenAI设备发布会推迟至明年3月或4月】据报道，OpenAI首款AI硬件设备的发布时间已从明年2月推迟到最早明年3月或4月。",
-        "publishedAt": "2026-12-17 22:26:53",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612173958239171.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [
-          "AI算力"
-        ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
@@ -160516,15 +160532,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-17 22:31:35",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 7 条；主题映射集中在 AI算力、金融、半导体。",
+        "generatedAt": "2026-12-17 22:59:31",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 8 条；主题映射集中在 AI算力、有色稀土、金融。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "主线候选：消费电子、贵金属、元件；首看 消费电子 的前排承接和中军量能。",
-              "新闻/公告映射主题：AI算力、金融、半导体；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：AI算力、有色稀土、金融；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -160555,7 +160571,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-17 22:30:33",
+        "generatedAt": "2026-12-17 22:58:37",
         "summary": "上午情绪分 64，涨停 48 家，跌停 8 家，炸板 27 家，连板 8 家，最高 4 板。",
         "sections": [
           {
@@ -160594,7 +160610,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-17 22:30:33",
+        "generatedAt": "2026-12-17 22:58:37",
         "summary": "市场温度 中，情绪周期偏修复。题材活跃，等分歧后的承接",
         "sections": [
           {
