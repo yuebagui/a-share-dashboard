@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-17",
     "phase": "盘后复盘",
-    "generatedAt": "2026-12-17 18:34:03",
+    "generatedAt": "2026-12-17 22:30:33",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -156934,113 +156934,132 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-17",
-    "generatedAt": "2026-12-17 18:34:53",
+    "generatedAt": "2026-12-17 22:31:35",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
-    "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 5 条；主题映射集中在 金融、有色稀土、医药。",
+    "errors": [
+      "macro-calendar: Failed to obtain Baidu cookies: Network request failed: Failed to perform, curl: (28) Connection timed out after 10000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+    ],
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 7 条；主题映射集中在 AI算力、金融、半导体。",
     "themes": [
       {
-        "name": "金融",
-        "score": 13,
-        "isFocusBoard": false
-      },
-      {
-        "name": "有色稀土",
-        "score": 9,
-        "isFocusBoard": false
-      },
-      {
-        "name": "医药",
-        "score": 5,
-        "isFocusBoard": false
-      },
-      {
         "name": "AI算力",
-        "score": 4,
+        "score": 7,
+        "isFocusBoard": false
+      },
+      {
+        "name": "金融",
+        "score": 6,
         "isFocusBoard": false
       },
       {
         "name": "半导体",
         "score": 3,
         "isFocusBoard": false
-      },
-      {
-        "name": "能源",
-        "score": 2,
-        "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "和晶科技:无锡和晶科技股份有限公司关于股东股份拍卖进展暨第一大股东提起诉讼事项的进展公告",
-        "summary": "和晶科技(300279)：和晶科技:无锡和晶科技股份有限公司关于股东股份拍卖进展暨第一大股东提起诉讼事项的进展公告",
+        "title": "同星科技:关于变更保荐机构后重新签订募集资金三方监管协议的公告",
+        "summary": "同星科技(301252)：同星科技:关于变更保荐机构后重新签订募集资金三方监管协议的公告",
         "publishedAt": "2026-12-17",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300279/AN202612171832832911.html",
+        "url": "https://data.eastmoney.com/notices/detail/301252/AN202612171832834164.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "和晶科技(300279)"
+          "同星科技(301252)"
         ],
         "importance": 1,
-        "noticeType": "诉讼仲裁"
+        "noticeType": "保荐代表人（机构）变更"
       },
       {
-        "title": "艾融软件:持股5%以上股东减持股份结果公告",
-        "summary": "艾融软件(920799)：艾融软件:持股5%以上股东减持股份结果公告",
+        "title": "思特奇:股票交易异常波动公告",
+        "summary": "思特奇(300608)：思特奇:股票交易异常波动公告",
         "publishedAt": "2026-12-17",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920799/AN202612171832832593.html",
+        "url": "https://data.eastmoney.com/notices/detail/300608/AN202612171832838359.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "艾融软件(920799)"
+          "思特奇(300608)"
+        ],
+        "importance": 1,
+        "noticeType": "股票交易异常波动"
+      },
+      {
+        "title": "信濠光电:关于持股5%以上股东的一致行动人减持股份触及1%倍数的提示性公告",
+        "summary": "信濠光电(301051)：信濠光电:关于持股5%以上股东的一致行动人减持股份触及1%倍数的提示性公告",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301051/AN202612171832836938.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "信濠光电(301051)"
         ],
         "importance": 1,
         "noticeType": "股东/实际控制人股份减持"
       },
       {
-        "title": "精锻科技:关于控股股东股份质押的公告",
-        "summary": "精锻科技(300258)：精锻科技:关于控股股东股份质押的公告",
+        "title": "*ST香雪:上海锦天城(广州)律师事务所关于广州市香雪制药股份有限公司出资人组会议之法律意见书",
+        "summary": "*ST香雪(300147)：*ST香雪:上海锦天城(广州)律师事务所关于广州市香雪制药股份有限公司出资人组会议之法律意见书",
         "publishedAt": "2026-12-17",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300258/AN202612171832832284.html",
+        "url": "https://data.eastmoney.com/notices/detail/300147/AN202612171832836774.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "精锻科技(300258)"
+          "*ST香雪(300147)"
+        ],
+        "importance": 1,
+        "noticeType": "法律意见书"
+      },
+      {
+        "title": "*ST香雪:出资人组会议决议公告",
+        "summary": "*ST香雪(300147)：*ST香雪:出资人组会议决议公告",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300147/AN202612171832836779.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST香雪(300147)"
+        ],
+        "importance": 1,
+        "noticeType": "股东大会决议公告"
+      },
+      {
+        "title": "宇信科技:关于控股股东部分股份解除质押的公告",
+        "summary": "宇信科技(300674)：宇信科技:关于控股股东部分股份解除质押的公告",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300674/AN202612171832836212.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "宇信科技(300674)"
         ],
         "importance": 1,
         "noticeType": "股份质押、冻结"
       },
       {
-        "title": "邦泽创科:关于签署募集资金三方监管协议的公告",
-        "summary": "邦泽创科(920113)：邦泽创科:关于签署募集资金三方监管协议的公告",
-        "publishedAt": "2026-12-17",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920113/AN202612171832832128.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "邦泽创科(920113)"
-        ],
-        "importance": 1,
-        "noticeType": "签订协议"
-      },
-      {
-        "title": "ST龙元：存在可能因股价低于1元被终止上市的风险",
-        "summary": "【ST龙元：存在可能因股价低于1元被终止上市的风险】ST龙元(600491)12月17日公告，公司股票2026年12月17日收盘价为0.96元/股，首次低于1元。公司股票存在可能因股价低于1元被终止上市的风险。",
-        "publishedAt": "2026-12-17 18:26:00",
+        "title": "欧洲央行行长：资产价格急剧下跌可能构成稳定风险",
+        "summary": "【欧洲央行行长：资产价格急剧下跌可能构成稳定风险】欧洲央行行长拉加德表示，资产价格急剧下跌可能构成稳定风险。",
+        "publishedAt": "2026-12-17 22:05:00",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612173958026779.html",
+        "url": "https://finance.eastmoney.com/a/202612173958208417.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
@@ -157050,97 +157069,43 @@
         "noticeType": ""
       },
       {
-        "title": "花园生物:关于取得金融机构股票回购专项贷款承诺函的公告",
-        "summary": "花园生物(300401)：花园生物:关于取得金融机构股票回购专项贷款承诺函的公告",
+        "title": "振宏股份:对外投资进展暨购买土地使用权的公告",
+        "summary": "振宏股份(920200)：振宏股份:对外投资进展暨购买土地使用权的公告",
         "publishedAt": "2026-12-17",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300401/AN202612171832832897.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "花园生物(300401)"
-        ],
-        "importance": 1,
-        "noticeType": "借贷"
-      },
-      {
-        "title": "长城证券:长城证券股份有限公司2023年面向专业投资者公开发行公司债券(第六期)(品种二)付息兑付暨摘牌公告",
-        "summary": "长城证券(002939)：长城证券:长城证券股份有限公司2023年面向专业投资者公开发行公司债券(第六期)(品种二)付息兑付暨摘牌公告",
-        "publishedAt": "2026-12-17",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002939/AN202612171832832684.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "长城证券(002939)"
-        ],
-        "importance": 1,
-        "noticeType": "其他"
-      },
-      {
-        "title": "博瑞医药:2026年12月15日投资者调研报告",
-        "summary": "博瑞医药(688166)：博瑞医药:2026年12月15日投资者调研报告",
-        "publishedAt": "2026-12-17",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688166/AN202612171832832537.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "医药"
-        ],
-        "tickers": [
-          "博瑞医药(688166)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "TCL科技:2025年面向专业投资者公开发行科技创新公司债券(数字经济)(第一期)(品种二)2026年付息公告",
-        "summary": "TCL科技(000100)：TCL科技:2025年面向专业投资者公开发行科技创新公司债券(数字经济)(第一期)(品种二)2026年付息公告",
-        "publishedAt": "2026-12-17",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000100/AN202612171832832361.html",
+        "url": "https://data.eastmoney.com/notices/detail/920200/AN202612171832832194.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "TCL科技(000100)"
+          "振宏股份(920200)"
         ],
         "importance": 1,
-        "noticeType": "其他"
+        "noticeType": "对外项目投资"
       },
       {
-        "title": "广厦环能:关于使用自有资金购买理财产品的公告",
-        "summary": "广厦环能(920703)：广厦环能:关于使用自有资金购买理财产品的公告",
+        "title": "深交所并购重组审核委员会2026年第27次审议会议结果公告",
+        "summary": "雅创电子(301099)：深交所并购重组审核委员会2026年第27次审议会议结果公告",
         "publishedAt": "2026-12-17",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920703/AN202612171832832195.html",
+        "url": "https://data.eastmoney.com/notices/detail/301099/AN202612171832839631.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "广厦环能(920703)"
+          "雅创电子(301099)"
         ],
         "importance": 1,
-        "noticeType": "投资理财"
+        "noticeType": "创业板并购重组委会议结果公告"
       },
       {
-        "title": "广厦环能:中信建投证券股份有限公司关于北京广厦环能科技股份有限公司拟与关联方共同投资设立参股公司暨关联交易的核查意见",
-        "summary": "广厦环能(920703)：广厦环能:中信建投证券股份有限公司关于北京广厦环能科技股份有限公司拟与关联方共同投资设立参股公司暨关联交易的核查意见",
+        "title": "开能健康:关于首次回购公司股份的公告",
+        "summary": "开能健康(300272)：开能健康:关于首次回购公司股份的公告",
         "publishedAt": "2026-12-17",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920703/AN202612171832832193.html",
+        "url": "https://data.eastmoney.com/notices/detail/300272/AN202612171832837973.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
@@ -157148,65 +157113,84 @@
           "金融"
         ],
         "tickers": [
-          "广厦环能(920703)"
+          "开能健康(300272)"
+        ],
+        "importance": 1,
+        "noticeType": "回购实施公告"
+      },
+      {
+        "title": "宁德时代:关于注销部分已授予尚未行权的股票期权的公告",
+        "summary": "宁德时代(300750)：宁德时代:关于注销部分已授予尚未行权的股票期权的公告",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300750/AN202612171832836216.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "宁德时代(300750)"
+        ],
+        "importance": 1,
+        "noticeType": "股权激励进展公告"
+      },
+      {
+        "title": "宁德时代:关于参股公司股权重组暨关联交易的公告",
+        "summary": "宁德时代(300750)：宁德时代:关于参股公司股权重组暨关联交易的公告",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300750/AN202612171832836228.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "宁德时代(300750)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
+      },
+      {
+        "title": "宇信科技:华泰联合证券有限责任公司关于北京宇信科技集团股份有限公司募集资金投资项目建设期延期的核查意见(1)",
+        "summary": "宇信科技(300674)：宇信科技:华泰联合证券有限责任公司关于北京宇信科技集团股份有限公司募集资金投资项目建设期延期的核查意见(1)",
+        "publishedAt": "2026-12-17",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300674/AN202612171832836224.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "宇信科技(300674)"
         ],
         "importance": 1,
         "noticeType": "保荐/核查意见"
       },
       {
-        "title": "广厦环能:关于拟与关联方共同投资设立参股公司暨关联交易的公告",
-        "summary": "广厦环能(920703)：广厦环能:关于拟与关联方共同投资设立参股公司暨关联交易的公告",
-        "publishedAt": "2026-12-17",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920703/AN202612171832832196.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "广厦环能(920703)"
-        ],
-        "importance": 1,
-        "noticeType": "投资设立公司"
-      },
-      {
-        "title": "广厦环能:关于使用部分闲置募集资金进行现金管理的公告",
-        "summary": "广厦环能(920703)：广厦环能:关于使用部分闲置募集资金进行现金管理的公告",
-        "publishedAt": "2026-12-17",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920703/AN202612171832832198.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "广厦环能(920703)"
-        ],
-        "importance": 1,
-        "noticeType": "投资理财"
-      },
-      {
-        "title": "中国中车：调整中低压功率器件产业化(株洲)建设项目投资金额至69.77亿元",
-        "summary": "【中国中车：调整中低压功率器件产业化(株洲)建设项目投资金额至69.77亿元】中国中车(601766.SH)公告称，公司第四届董事会第十四次会议同意全资子公司株洲所下属中车时代半导体将中低压功率器件产业化(株洲)建设项目投资金额由52.93亿元调整至69.77亿元，资金由中车时代半导体自筹。",
-        "publishedAt": "2026-12-17 18:22:36",
+        "title": "美光与Wolfspeed宣布一项总额6亿美元的战略合作",
+        "summary": "【美光与Wolfspeed宣布一项总额6亿美元的战略合作】美光与Wolfspeed宣布一项总额6亿美元的战略合作，包含2亿美元股权投资，旨在推进下一代半导体技术并加速面向AI数据中心的创新。",
+        "publishedAt": "2026-12-17 22:23:51",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612173958026321.html",
+        "url": "https://finance.eastmoney.com/a/202612173958237439.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
-          "半导体"
+          "半导体",
+          "AI算力"
         ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "汇洲智能：机床业务订单规模充足 产能利用率维持在100%",
-        "summary": "【汇洲智能：机床业务订单规模充足 产能利用率维持在100%】汇洲智能接待机构调研和现场参观时表示，公司机床板块现有生产基地坐落于齐齐哈尔、上海、常州等地。机床业务订单规模充足、增长态势良好，产能利用率维持在100%。",
-        "publishedAt": "2026-12-17 18:22:12",
+        "title": "美光计划在纽约州投资250亿美元",
+        "summary": "【美光计划在纽约州投资250亿美元】美光计划在纽约州投资250亿美元，用于建设高带宽内存（HBM）生产基地。",
+        "publishedAt": "2026-12-17 22:22:19",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612173958026538.html",
+        "url": "https://finance.eastmoney.com/a/202612173958235467.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
@@ -157216,45 +157200,47 @@
         "noticeType": ""
       },
       {
-        "title": "新西兰第三季度GDP季率-生产法季调后(%)",
-        "summary": "新西兰第三季度GDP季率-生产法季调后(%)；公布 0.3，预期 0.5，前值 0.2。",
-        "publishedAt": "2026-12-17 05:45",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
+        "title": "国产冰雪装备热销海外 2026年我国冰雪装备市场有望破千亿元",
+        "summary": "【国产冰雪装备热销海外 2026年我国冰雪装备市场有望破千亿元】浙江是滑雪杖、雪盔、雪镜等冰雪运动装备的主要生产地，产品不但满足内销，还大量出口。记者了解到，以往浙江冰雪装备企业的生产具有“反季节性”特征：生产大多集中在夏季，冬季是销售旺季，但今年订单却全程排满，产线直到年底仍然很忙碌。负责人告诉记者，今年以来，企业出口欧美的滑雪装备达到220万件，其中雪…",
+        "publishedAt": "2026-12-17 22:14:28",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612173958229864.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
         "themes": [],
         "tickers": [],
-        "importance": 2,
+        "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "新西兰第三季度GDP年率-生产法季调后(%)",
-        "summary": "新西兰第三季度GDP年率-生产法季调后(%)；公布 1.7，预期 2.1，前值 2.6。",
-        "publishedAt": "2026-12-17 05:45",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
+        "title": "欧洲央行行长：欧洲央行目前应继续采取审慎稳健的政策方针",
+        "summary": "【欧洲央行行长：欧洲央行目前应继续采取审慎稳健的政策方针】欧洲央行行长拉加德表示，欧洲央行目前应继续采取审慎稳健的政策方针。",
+        "publishedAt": "2026-12-17 22:12:13",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612173958226167.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
         "themes": [],
         "tickers": [],
-        "importance": 2,
+        "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "美国12月16日iShares白银持仓-每日更新(吨)",
-        "summary": "美国12月16日iShares白银持仓-每日更新(吨)；公布 15434.86，预期 nan，前值 15434.86。",
-        "publishedAt": "2026-12-17 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
+        "title": "OpenAI设备发布会推迟至明年3月或4月",
+        "summary": "【OpenAI设备发布会推迟至明年3月或4月】据报道，OpenAI首款AI硬件设备的发布时间已从明年2月推迟到最早明年3月或4月。",
+        "publishedAt": "2026-12-17 22:26:53",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612173958239171.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "中性",
+        "themes": [
+          "AI算力"
+        ],
         "tickers": [],
-        "importance": 2,
+        "importance": 1,
         "noticeType": ""
       }
     ]
@@ -157464,15 +157450,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-17 18:34:53",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 5 条；主题映射集中在 金融、有色稀土、医药。",
+        "generatedAt": "2026-12-17 22:31:35",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 7 条；主题映射集中在 AI算力、金融、半导体。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "主线候选：消费电子、贵金属、元件；首看 消费电子 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、有色稀土、医药；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：AI算力、金融、半导体；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -157503,7 +157489,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-17 18:34:03",
+        "generatedAt": "2026-12-17 22:30:33",
         "summary": "上午情绪分 64，涨停 48 家，跌停 8 家，炸板 27 家，连板 8 家，最高 4 板。",
         "sections": [
           {
@@ -157542,7 +157528,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-17 18:34:03",
+        "generatedAt": "2026-12-17 22:30:33",
         "summary": "市场温度 中，情绪周期偏修复。题材活跃，等分歧后的承接",
         "sections": [
           {
@@ -157568,7 +157554,7 @@
               "今日炸板 27 只，追高前先看前排封单和回封质量。",
               "今日跌停 8 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 国企改革，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：和晶科技:无锡和晶科技股份有限公司关于股东股份拍卖进展暨第一大股东提起诉讼事项的进展公告；艾融软件:持股5%以上股东减持股份结果公告。",
+              "新闻/公告风险：同星科技:关于变更保荐机构后重新签订募集资金三方监管协议的公告；思特奇:股票交易异常波动公告。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
