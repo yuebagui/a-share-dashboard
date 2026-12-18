@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-18",
     "phase": "盘后复盘",
-    "generatedAt": "2026-12-18 22:11:03",
+    "generatedAt": "2026-12-18 22:26:52",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -149336,24 +149336,24 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-18",
-    "generatedAt": "2026-12-18 22:11:48",
+    "generatedAt": "2026-12-18 22:27:18",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 5 条；主题映射集中在 有色稀土、金融、AI算力。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 5 条；主题映射集中在 金融、有色稀土、AI算力。",
     "themes": [
+      {
+        "name": "金融",
+        "score": 10,
+        "isFocusBoard": false
+      },
       {
         "name": "有色稀土",
         "score": 9,
         "isFocusBoard": false
       },
       {
-        "name": "金融",
-        "score": 8,
-        "isFocusBoard": false
-      },
-      {
         "name": "AI算力",
-        "score": 7,
+        "score": 5,
         "isFocusBoard": false
       },
       {
@@ -149798,15 +149798,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-18 22:11:48",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 5 条；主题映射集中在 有色稀土、金融、AI算力。",
+        "generatedAt": "2026-12-18 22:27:18",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 5 条；主题映射集中在 金融、有色稀土、AI算力。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "暂无清晰主线，优先等待资金和前排共振确认。",
-              "新闻/公告映射主题：有色稀土、金融、AI算力；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、有色稀土、AI算力；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -149837,7 +149837,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-18 22:11:03",
+        "generatedAt": "2026-12-18 22:26:52",
         "summary": "上午情绪分 61，涨停 50 家，跌停 12 家，炸板 17 家，连板 10 家，最高 3 板。",
         "sections": [
           {
@@ -149876,7 +149876,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-18 22:11:03",
+        "generatedAt": "2026-12-18 22:26:52",
         "summary": "市场温度 中，情绪周期偏修复。题材活跃，等分歧后的承接",
         "sections": [
           {
