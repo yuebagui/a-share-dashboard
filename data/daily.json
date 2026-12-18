@@ -1,10 +1,12 @@
 {
   "meta": {
     "tradeDate": "2026-12-18",
-    "phase": "盘中快照",
+    "phase": "盘前简报",
     "generatedAt": "2026-12-18 02:28:06",
     "source": "akshare: eastmoney/ths public data",
-    "errors": []
+    "errors": [],
+    "marketGeneratedAt": "2026-12-18 02:28:06",
+    "lastNewsAt": "2026-12-18 13:47:03"
   },
   "indices": [
     {
@@ -160001,29 +160003,44 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-18",
-    "generatedAt": "2026-12-18 02:28:43",
+    "generatedAt": "2026-12-18 13:47:03",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 8 条；主题映射集中在 金融、有色稀土、AI算力。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 7 条，风险 7 条；主题映射集中在 有色稀土、AI算力、金融。",
     "themes": [
       {
-        "name": "金融",
-        "score": 9,
-        "isFocusBoard": false
-      },
-      {
         "name": "有色稀土",
-        "score": 9,
+        "score": 11,
         "isFocusBoard": false
       },
       {
         "name": "AI算力",
-        "score": 6,
+        "score": 8,
+        "isFocusBoard": false
+      },
+      {
+        "name": "金融",
+        "score": 7,
+        "isFocusBoard": false
+      },
+      {
+        "name": "机器人",
+        "score": 4,
         "isFocusBoard": false
       },
       {
         "name": "半导体",
         "score": 4,
+        "isFocusBoard": false
+      },
+      {
+        "name": "能源",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "新能源",
+        "score": 2,
         "isFocusBoard": false
       }
     ],
@@ -160129,38 +160146,88 @@
         "noticeType": "保荐/核查意见"
       },
       {
-        "title": "金科股份:关于公司股票存在可能因股价低于面值被终止上市的第九次风险提示公告",
-        "summary": "金科股份(000656)：金科股份:关于公司股票存在可能因股价低于面值被终止上市的第九次风险提示公告",
-        "publishedAt": "2026-12-18",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000656/AN202612171832838001.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
+        "title": "创业板指跌逾1% 下跌个股近4000只",
+        "summary": "【创业板指跌逾1% 下跌个股近4000只】指数冲高回落，创业板指下挫跌逾1%，沪指跌0.12%，深成指跌0.82%。算力硬件、机器人、房地产、光伏等方向跌幅居前，沪深京三市下跌个股近4000只。",
+        "publishedAt": "2026-12-18 13:29:36",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612183958922335.html",
+        "category": "market",
+        "credibility": "公开快讯",
         "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "金科股份(000656)"
+        "themes": [
+          "AI算力",
+          "机器人",
+          "新能源"
         ],
+        "tickers": [],
         "importance": 1,
-        "noticeType": "终止上市风险提示"
+        "noticeType": ""
       },
       {
-        "title": "珠海中富:关于回复深圳证券交易所《关于对珠海中富实业股份有限公司重大资产出售的问询函》的公告",
-        "summary": "珠海中富(000659)：珠海中富:关于回复深圳证券交易所《关于对珠海中富实业股份有限公司重大资产出售的问询函》的公告",
+        "title": "东南网架:投资者活动关系记录表",
+        "summary": "东南网架(002135)：东南网架:投资者活动关系记录表",
         "publishedAt": "2026-12-18",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000659/AN202612171832837984.html",
+        "url": "https://data.eastmoney.com/notices/detail/002135/AN202612181832860236.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
-        "impact": "风险",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "东南网架(002135)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "东南网架:投资者活动关系记录表",
+        "summary": "东南网架(002135)：东南网架:投资者活动关系记录表",
+        "publishedAt": "2026-12-18",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002135/AN202612181832859926.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "东南网架(002135)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "新和成:投资者活动关系记录表",
+        "summary": "新和成(002001)：新和成:投资者活动关系记录表",
+        "publishedAt": "2026-12-18",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002001/AN202612181832859925.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "新和成(002001)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "雅创电子:关于公司发行股份及支付现金购买资产并募集配套资金事项获深圳证券交易所并购重组审核委员会审核通过的公告",
+        "summary": "雅创电子(301099)：雅创电子:关于公司发行股份及支付现金购买资产并募集配套资金事项获深圳证券交易所并购重组审核委员会审核通过的公告",
+        "publishedAt": "2026-12-18",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301099/AN202612181832847924.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
         "themes": [
           "金融"
         ],
         "tickers": [
-          "珠海中富(000659)"
+          "雅创电子(301099)"
         ],
         "importance": 1,
-        "noticeType": "回复问询函公告"
+        "noticeType": "增发获准公告"
       },
       {
         "title": "吉鑫科技:北京市中伦(上海)律师事务所关于中证中小投资者服务中心有限责任公司公开征集江苏吉鑫风能科技股份有限公司投票权的法律意见书",
@@ -160195,56 +160262,22 @@
         "noticeType": "法律意见书"
       },
       {
-        "title": "贝特利:《北京市中伦(上海)律师事务所关于中证中小投资者服务中心有限责任公司公开征集苏州市贝特利高分子材料股份有限公司表决权的法律意见书》",
-        "summary": "贝特利(301697)：贝特利:《北京市中伦(上海)律师事务所关于中证中小投资者服务中心有限责任公司公开征集苏州市贝特利高分子材料股份有限公司表决权的法律意见书》",
-        "publishedAt": "2026-12-18",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301697/AN202612171832837995.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "贝特利(301697)"
-        ],
-        "importance": 1,
-        "noticeType": "法律意见书"
-      },
-      {
-        "title": "声迅股份:简式权益变动报告书(聂蓉、谭天、广西天福投资有限公司)",
-        "summary": "声迅股份(003004)：声迅股份:简式权益变动报告书(聂蓉、谭天、广西天福投资有限公司)",
-        "publishedAt": "2026-12-18",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/003004/AN202612171832837991.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "声迅股份(003004)"
-        ],
-        "importance": 1,
-        "noticeType": "权益变动报告书"
-      },
-      {
-        "title": "周四美联储隔夜逆回购协议（RRP）使用规模为195.02亿美元",
-        "summary": "周四（12月17日），美联储隔夜逆回购协议（RRP）使用规模为195.02亿美元。",
-        "publishedAt": "2026-12-18 02:16:26",
+        "title": "打破国外长期技术垄断！400吨级矿卡核心零部件，顺利交付",
+        "summary": "【打破国外长期技术垄断！400吨级矿卡核心零部件，顺利交付】17日，记者从瓦房店轴承集团有限责任公司获悉，日前，瓦轴集团自主研发的400吨级矿卡轮毂轴承顺利交付，实现国内该吨位矿卡配套轴承国产化零的突破，打破国外长期技术垄断，为超大型矿山装备核心零部件自主可控筑牢坚实支撑。",
+        "publishedAt": "2026-12-18 13:40:15",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612183958317978.html",
+        "url": "https://finance.eastmoney.com/a/202612183958931033.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
-        "themes": [
-          "金融"
-        ],
+        "themes": [],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
         "title": "美国截至12月16日美联储资产负债表(万亿美元)",
-        "summary": "美国截至12月16日美联储资产负债表(万亿美元)；公布 nan，预期 nan，前值 6.81。",
+        "summary": "美国截至12月16日美联储资产负债表(万亿美元)；公布 6.8，预期 nan，前值 6.81。",
         "publishedAt": "2026-12-18 05:30",
         "source": "百度财经日历",
         "url": "",
@@ -160258,7 +160291,7 @@
       },
       {
         "title": "新西兰11月贸易帐(亿纽元)",
-        "summary": "新西兰11月贸易帐(亿纽元)；公布 nan，预期 nan，前值 -27.72。",
+        "summary": "新西兰11月贸易帐(亿纽元)；公布 -13.41，预期 nan，前值 -27.72。",
         "publishedAt": "2026-12-18 05:45",
         "source": "百度财经日历",
         "url": "",
@@ -160272,7 +160305,7 @@
       },
       {
         "title": "美国12月17日iShares黄金持仓-每日更新(吨)",
-        "summary": "美国12月17日iShares黄金持仓-每日更新(吨)；公布 nan，预期 nan，前值 459.28。",
+        "summary": "美国12月17日iShares黄金持仓-每日更新(吨)；公布 459.28，预期 nan，前值 459.28。",
         "publishedAt": "2026-12-18 06:30",
         "source": "百度财经日历",
         "url": "",
@@ -160288,23 +160321,7 @@
       },
       {
         "title": "美国12月16日COMEX黄金库存-每日更新(百盎司)",
-        "summary": "美国12月16日COMEX黄金库存-每日更新(百盎司)；公布 nan，预期 nan，前值 219015.87。",
-        "publishedAt": "2026-12-18 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月17日SPDR黄金持仓-每日更新(吨)",
-        "summary": "美国12月17日SPDR黄金持仓-每日更新(吨)；公布 nan，预期 nan，前值 1028.74。",
+        "summary": "美国12月16日COMEX黄金库存-每日更新(百盎司)；公布 219015.87，预期 nan，前值 219015.87。",
         "publishedAt": "2026-12-18 06:30",
         "source": "百度财经日历",
         "url": "",
@@ -160512,7 +160529,7 @@
     }
   ],
   "reports": {
-    "active": "noon",
+    "active": "pre-market",
     "marketLevel": "中",
     "emotionCycle": "修复",
     "positionRule": {
@@ -160525,15 +160542,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-18 02:28:43",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 8 条；主题映射集中在 金融、有色稀土、AI算力。",
+        "generatedAt": "2026-12-18 13:47:03",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 7 条，风险 7 条；主题映射集中在 有色稀土、AI算力、金融。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "主线候选：消费电子、贵金属、元件；首看 消费电子 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、有色稀土、AI算力；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：有色稀土、AI算力、金融；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
