@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-18",
     "phase": "盘后复盘",
-    "generatedAt": "2026-12-18 18:03:22",
+    "generatedAt": "2026-12-18 22:11:03",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -149175,7 +149175,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "中",
@@ -149335,29 +149336,29 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-18",
-    "generatedAt": "2026-12-18 18:03:44",
+    "generatedAt": "2026-12-18 22:11:48",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 13 条，风险 4 条；主题映射集中在 金融、医药、有色稀土。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 5 条；主题映射集中在 有色稀土、金融、AI算力。",
     "themes": [
-      {
-        "name": "金融",
-        "score": 16,
-        "isFocusBoard": false
-      },
-      {
-        "name": "医药",
-        "score": 10,
-        "isFocusBoard": false
-      },
       {
         "name": "有色稀土",
         "score": 9,
         "isFocusBoard": false
       },
       {
-        "name": "新能源",
-        "score": 2,
+        "name": "金融",
+        "score": 8,
+        "isFocusBoard": false
+      },
+      {
+        "name": "AI算力",
+        "score": 7,
+        "isFocusBoard": false
+      },
+      {
+        "name": "军工",
+        "score": 4,
         "isFocusBoard": false
       },
       {
@@ -149366,12 +149367,7 @@
         "isFocusBoard": false
       },
       {
-        "name": "AI算力",
-        "score": 2,
-        "isFocusBoard": false
-      },
-      {
-        "name": "军工",
+        "name": "能源",
         "score": 2,
         "isFocusBoard": false
       }
@@ -149394,50 +149390,136 @@
         "noticeType": "会计师事务所问询函回复公告"
       },
       {
-        "title": "公共秩序“面临高风险” 中国驻法国大使馆提醒",
-        "summary": "【公共秩序“面临高风险”，中国驻法国大使馆提醒】中国驻法国大使馆12月18日发布关于12月19日游行示威的领事提醒。中国驻法国使领馆提醒在法中国公民进一步提高风险防范意识，密切关注当地形势，远离游行示威地区，周边店铺经营者请提前做好防护措施。如遇突发情况，请服从警察指挥，在确保自身安全前提下及时报警并联系中国驻法国使领馆寻求协助。",
-        "publishedAt": "2026-12-18 17:57:34",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612183959130915.html",
-        "category": "market",
-        "credibility": "公开快讯",
+        "title": "深交所:唯特偶_监管函",
+        "summary": "唯特偶(301319)：深交所:唯特偶_监管函",
+        "publishedAt": "2026-12-18",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301319/AN202612181832884714.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
-        "tickers": [],
+        "tickers": [
+          "唯特偶(301319)"
+        ],
         "importance": 1,
-        "noticeType": ""
+        "noticeType": "深交所股票监管函"
       },
       {
-        "title": "广东省支持小微企业融资协调工作机制专题培训在广州举办",
-        "summary": "【广东省支持小微企业融资协调工作机制专题培训在广州举办】12月15—16日，广东省发展改革委、广东金融监管局在广州召开广东省支持小微企业融资协调工作机制专题培训。",
-        "publishedAt": "2026-12-18 17:56:00",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612183959132363.html",
-        "category": "market",
-        "credibility": "公开快讯",
+        "title": "ST华谊:关于华人文化增持公司股份计划的公告",
+        "summary": "ST华谊(300027)：ST华谊:关于华人文化增持公司股份计划的公告",
+        "publishedAt": "2026-12-18",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300027/AN202612181832884349.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "ST华谊(300027)"
+        ],
+        "importance": 1,
+        "noticeType": "股东/实际控制人股份增持"
+      },
+      {
+        "title": "海希通讯:关于公司及相关当事人收到中国证券监督管理委员会上海监管局行政处罚事先告知书的公告",
+        "summary": "海希通讯(920405)：海希通讯:关于公司及相关当事人收到中国证券监督管理委员会上海监管局行政处罚事先告知书的公告",
+        "publishedAt": "2026-12-18",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920405/AN202612181832883968.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [
           "金融"
         ],
-        "tickers": [],
+        "tickers": [
+          "海希通讯(920405)"
+        ],
         "importance": 1,
-        "noticeType": ""
+        "noticeType": "处罚"
       },
       {
-        "title": "美团创始人王兴连续四日减持理想汽车 套现约3.8亿港元",
-        "summary": "【美团创始人王兴连续四日减持理想汽车 套现约3.8亿港元】根据香港交易所披露信息，美团创始人、理想汽车非执行董事王兴于12月14日至17日连续四天合计出售837万股理想汽车普通股，交易总金额约为3.797亿港元。披露信息显示，王兴所持理想汽车普通股比例从20.36%降至19.87%。",
-        "publishedAt": "2026-12-18 17:50:08",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612183959124270.html",
-        "category": "market",
-        "credibility": "公开快讯",
+        "title": "*ST赛为:关于法院裁定准许撤回对公司的重整申请暨终止公司预重整暨风险提示的公告",
+        "summary": "*ST赛为(300044)：*ST赛为:关于法院裁定准许撤回对公司的重整申请暨终止公司预重整暨风险提示的公告",
+        "publishedAt": "2026-12-18",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300044/AN202612181832883545.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
         "impact": "风险",
-        "themes": [
-          "汽车链"
+        "themes": [],
+        "tickers": [
+          "*ST赛为(300044)"
         ],
-        "tickers": [],
         "importance": 1,
-        "noticeType": ""
+        "noticeType": "其它风险提示公告"
+      },
+      {
+        "title": "科源制药:关于2026年中期分红方案的公告",
+        "summary": "科源制药(301281)：科源制药:关于2026年中期分红方案的公告",
+        "publishedAt": "2026-12-18",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301281/AN202612181832883538.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "科源制药(301281)"
+        ],
+        "importance": 1,
+        "noticeType": "分配预案"
+      },
+      {
+        "title": "广东建科:投资者活动关系记录表",
+        "summary": "广东建科(301632)：广东建科:投资者活动关系记录表",
+        "publishedAt": "2026-12-18",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301632/AN202612181832882576.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "广东建科(301632)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "景嘉微:投资者关系活动记录表",
+        "summary": "景嘉微(300474)：景嘉微:投资者关系活动记录表",
+        "publishedAt": "2026-12-18",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300474/AN202612181832878103.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "景嘉微(300474)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "瑞尔竞达:关于与专业投资机构共同投资的进展公告",
+        "summary": "瑞尔竞达(920191)：瑞尔竞达:关于与专业投资机构共同投资的进展公告",
+        "publishedAt": "2026-12-18",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920191/AN202612181832878919.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "瑞尔竞达(920191)"
+        ],
+        "importance": 1,
+        "noticeType": "投资设立公司"
       },
       {
         "title": "宋城演艺:关于首次回购公司股份的公告",
@@ -149474,182 +149556,46 @@
         "noticeType": "投资设立公司"
       },
       {
-        "title": "鹿得医疗:关于使用自有闲置资金购买理财产品的公告",
-        "summary": "鹿得医疗(920278)：鹿得医疗:关于使用自有闲置资金购买理财产品的公告",
+        "title": "达威股份:关于拟变更与展翔投资的合同条款暨关联交易的公告",
+        "summary": "达威股份(300535)：达威股份:关于拟变更与展翔投资的合同条款暨关联交易的公告",
         "publishedAt": "2026-12-18",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920278/AN202612181832878817.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "医药"
-        ],
-        "tickers": [
-          "鹿得医疗(920278)"
-        ],
-        "importance": 1,
-        "noticeType": "投资理财"
-      },
-      {
-        "title": "鹿得医疗:关于使用闲置募集资金购买理财产品的公告",
-        "summary": "鹿得医疗(920278)：鹿得医疗:关于使用闲置募集资金购买理财产品的公告",
-        "publishedAt": "2026-12-18",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920278/AN202612181832878818.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "医药"
-        ],
-        "tickers": [
-          "鹿得医疗(920278)"
-        ],
-        "importance": 1,
-        "noticeType": "投资理财"
-      },
-      {
-        "title": "望变电气:2026-007投资者交流活动记录表",
-        "summary": "望变电气(603191)：望变电气:2026-007投资者交流活动记录表",
-        "publishedAt": "2026-12-18",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603191/AN202612181832877160.html",
+        "url": "https://data.eastmoney.com/notices/detail/300535/AN202612181832883512.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "望变电气(603191)"
+          "达威股份(300535)"
         ],
         "importance": 1,
-        "noticeType": "调研活动"
+        "noticeType": "关联交易"
       },
       {
-        "title": "豪江智能:关于募集资金投资项目延期及新增实施地点的公告",
-        "summary": "豪江智能(301320)：豪江智能:关于募集资金投资项目延期及新增实施地点的公告",
-        "publishedAt": "2026-12-18",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301320/AN202612181832878542.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "豪江智能(301320)"
-        ],
-        "importance": 1,
-        "noticeType": "变更募集资金投资项目"
-      },
-      {
-        "title": "豪江智能:北京证券有限责任公司关于青岛豪江智能科技股份有限公司部分募集资金投资项目延期及新增募集资金投资项目实施地点的核查意见",
-        "summary": "豪江智能(301320)：豪江智能:北京证券有限责任公司关于青岛豪江智能科技股份有限公司部分募集资金投资项目延期及新增募集资金投资项目实施地点的核查意见",
-        "publishedAt": "2026-12-18",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301320/AN202612181832878540.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "豪江智能(301320)"
-        ],
-        "importance": 1,
-        "noticeType": "保荐/核查意见"
-      },
-      {
-        "title": "骏创科技:2025年股票期权激励计划预留授予结果公告",
-        "summary": "骏创科技(920533)：骏创科技:2025年股票期权激励计划预留授予结果公告",
-        "publishedAt": "2026-12-18",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920533/AN202612181832878532.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "骏创科技(920533)"
-        ],
-        "importance": 1,
-        "noticeType": "股权激励进展公告"
-      },
-      {
-        "title": "西磁科技:关于使用闲置募集资金进行现金管理的公告",
-        "summary": "西磁科技(920061)：西磁科技:关于使用闲置募集资金进行现金管理的公告",
-        "publishedAt": "2026-12-18",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920061/AN202612181832878366.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "西磁科技(920061)"
-        ],
-        "importance": 1,
-        "noticeType": "投资理财"
-      },
-      {
-        "title": "西磁科技:2026年股票期权激励计划激励对象名单",
-        "summary": "西磁科技(920061)：西磁科技:2026年股票期权激励计划激励对象名单",
-        "publishedAt": "2026-12-18",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920061/AN202612181832878358.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "西磁科技(920061)"
-        ],
-        "importance": 1,
-        "noticeType": "股权激励对象名单"
-      },
-      {
-        "title": "西磁科技:2026年股票期权激励计划(草案)",
-        "summary": "西磁科技(920061)：西磁科技:2026年股票期权激励计划(草案)",
-        "publishedAt": "2026-12-18",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920061/AN202612181832878365.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "西磁科技(920061)"
-        ],
-        "importance": 1,
-        "noticeType": "股权激励计划"
-      },
-      {
-        "title": "泡泡玛特斥资约3994万港元回购29万股",
-        "summary": "【泡泡玛特斥资约3994万港元回购29万股】12月18日，泡泡玛特在港交所回购29万股，回购价格为每股136.6至140港元，耗资约3994.3万港元。",
-        "publishedAt": "2026-12-18 17:53:34",
+        "title": "俄罗斯据悉正考虑将粮食出口零关税政策延长至2027年第一季度",
+        "summary": "俄罗斯据悉正考虑将粮食出口零关税政策延长至2027年第一季度。",
+        "publishedAt": "2026-12-18 22:04:23",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612183959124173.html",
+        "url": "https://finance.eastmoney.com/a/202612183959361066.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
-        "themes": [
-          "金融"
-        ],
+        "themes": [],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "日辰股份：拟变更回购股份用途并注销",
-        "summary": "【日辰股份：拟变更回购股份用途并注销】日辰股份(603755)12月18日晚间公告，公司拟将存放于回购专用证券账户中的142万股股份的回购用途进行调整，由“用于维护公司价值及股东权益，所回购股份将按照有关规定进行出售”变更为“用于注销并减少注册资本”。",
-        "publishedAt": "2026-12-18 17:39:57",
+        "title": "美联储威廉姆斯：AI投资前景存在大量不确定性 但近期AI投资料将延续",
+        "summary": "【美联储威廉姆斯：AI投资前景存在大量不确定性 但近期AI投资料将延续】美联储威廉姆斯表示，围绕AI投资前景存在大量不确定性，但预计近期大部分AI投资将会延续。",
+        "publishedAt": "2026-12-18 21:40:05",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612183959108138.html",
+        "url": "https://finance.eastmoney.com/a/202612183959318962.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
-          "金融"
+          "AI算力"
         ],
         "tickers": [],
         "importance": 1,
@@ -149665,6 +149611,52 @@
         "credibility": "财经日历",
         "impact": "宏观关注",
         "themes": [],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "新西兰11月贸易帐(亿纽元)",
+        "summary": "新西兰11月贸易帐(亿纽元)；公布 -13.41，预期 nan，前值 -27.72。",
+        "publishedAt": "2026-12-18 05:45",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月17日iShares黄金持仓-每日更新(吨)",
+        "summary": "美国12月17日iShares黄金持仓-每日更新(吨)；公布 459.28，预期 nan，前值 459.28。",
+        "publishedAt": "2026-12-18 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月16日COMEX黄金库存-每日更新(百盎司)",
+        "summary": "美国12月16日COMEX黄金库存-每日更新(百盎司)；公布 219015.87，预期 nan，前值 219015.87。",
+        "publishedAt": "2026-12-18 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
         "tickers": [],
         "importance": 2,
         "noticeType": ""
@@ -149806,15 +149798,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-18 18:03:44",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 13 条，风险 4 条；主题映射集中在 金融、医药、有色稀土。",
+        "generatedAt": "2026-12-18 22:11:48",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 5 条；主题映射集中在 有色稀土、金融、AI算力。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "暂无清晰主线，优先等待资金和前排共振确认。",
-              "新闻/公告映射主题：金融、医药、有色稀土；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：有色稀土、金融、AI算力；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -149845,7 +149837,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-18 18:03:22",
+        "generatedAt": "2026-12-18 22:11:03",
         "summary": "上午情绪分 61，涨停 50 家，跌停 12 家，炸板 17 家，连板 10 家，最高 3 板。",
         "sections": [
           {
@@ -149884,7 +149876,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-18 18:03:22",
+        "generatedAt": "2026-12-18 22:11:03",
         "summary": "市场温度 中，情绪周期偏修复。题材活跃，等分歧后的承接",
         "sections": [
           {
@@ -149910,7 +149902,7 @@
               "今日炸板 17 只，追高前先看前排封单和回封质量。",
               "今日跌停 12 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 机器人概念，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：XD国航远:中审众环会计师事务所(特殊普通合伙)关于福建国航远洋运输(集团)股份有限公司向特定对象发行股票申请文件的审核问询函的回复；公共秩序“面临高风险” 中国驻法国大使馆提醒。",
+              "新闻/公告风险：XD国航远:中审众环会计师事务所(特殊普通合伙)关于福建国航远洋运输(集团)股份有限公司向特定对象发行股票申请文件的审核问询函的回复；深交所:唯特偶_监管函。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
