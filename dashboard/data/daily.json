@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-18",
     "phase": "盘后复盘",
-    "generatedAt": "2026-12-18 22:50:35",
+    "generatedAt": "2026-12-19 02:01:36",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -149336,35 +149336,48 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-18",
-    "generatedAt": "2026-12-18 22:51:24",
+    "generatedAt": "2026-12-19 02:02:03",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
-    "errors": [
-      "macro-calendar: Failed to obtain Baidu cookies: Network request failed: Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
-    ],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 6 条；主题映射集中在 金融、军工、AI算力。",
+    "errors": [],
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 5 条；主题映射集中在 AI算力、有色稀土、金融。",
     "themes": [
       {
+        "name": "AI算力",
+        "score": 12,
+        "isFocusBoard": false
+      },
+      {
+        "name": "有色稀土",
+        "score": 11,
+        "isFocusBoard": false
+      },
+      {
         "name": "金融",
-        "score": 10,
+        "score": 8,
+        "isFocusBoard": false
+      },
+      {
+        "name": "能源",
+        "score": 3,
         "isFocusBoard": false
       },
       {
         "name": "军工",
-        "score": 6,
-        "isFocusBoard": false
-      },
-      {
-        "name": "AI算力",
-        "score": 5,
+        "score": 2,
         "isFocusBoard": false
       },
       {
         "name": "汽车链",
-        "score": 4,
+        "score": 2,
         "isFocusBoard": false
       },
       {
         "name": "半导体",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "机器人",
         "score": 2,
         "isFocusBoard": false
       }
@@ -149451,24 +149464,6 @@
         ],
         "importance": 1,
         "noticeType": "其它风险提示公告"
-      },
-      {
-        "title": "美股纳指小幅低开 芯片股回落 存储板块领跌",
-        "summary": "【美股纳指小幅低开 芯片股回落 存储板块领跌】美股三大指数开盘涨跌不一，道琼斯指数涨0.47%，标普500指数涨0.16%，纳斯达克综合指数跌0.02%。芯片股回落，存储板块领跌，闪迪、美光科技跌超7%，海力士跌超5%，英特尔跌超2%，ARM、应用材料、拉姆研究、台积电、博通跌超1%。美股“科技七巨头”涨跌不一，苹果股价上涨1.01%，谷歌-C股价下跌0.…",
-        "publishedAt": "2026-12-18 22:31:22",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612183959392542.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [
-          "半导体",
-          "AI算力",
-          "汽车链"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
       },
       {
         "title": "科源制药:关于2026年中期分红方案的公告",
@@ -149587,77 +149582,95 @@
         "noticeType": "关联交易"
       },
       {
-        "title": "俄罗斯据悉正考虑将粮食出口零关税政策延长至2027年第一季度",
-        "summary": "俄罗斯据悉正考虑将粮食出口零关税政策延长至2027年第一季度。",
-        "publishedAt": "2026-12-18 22:04:23",
+        "title": "古巴外长：愿通过严肃、负责、相互尊重的对话解决古美分歧",
+        "summary": "【古巴外长：愿通过严肃、负责、相互尊重的对话解决古美分歧】古巴外长罗德里格斯当地时间12月18日在社交媒体上表示，古巴愿意通过严肃、负责、相互尊重的对话，解决古巴与美国之间的双边分歧。他表示，古巴不干涉美国内政，也不接受美国干预古巴内政。他指出，军事侵略的可能性、战争与经济扼杀政策、能源围困，以及所谓泄密和心理战，都不能取代真正有助于解决问题根源的对话。他…",
+        "publishedAt": "2026-12-19 01:23:12",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612183959361066.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "美联储威廉姆斯：AI投资前景存在大量不确定性 但近期AI投资料将延续",
-        "summary": "【美联储威廉姆斯：AI投资前景存在大量不确定性 但近期AI投资料将延续】美联储威廉姆斯表示，围绕AI投资前景存在大量不确定性，但预计近期大部分AI投资将会延续。",
-        "publishedAt": "2026-12-18 21:40:05",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612183959318962.html",
+        "url": "https://finance.eastmoney.com/a/202612193959464529.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
-          "AI算力"
+          "能源"
         ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "耐克盘初跌幅扩大至4%",
-        "summary": "【行情】耐克盘初跌幅扩大至4%，最新总市值约480亿美元。",
-        "publishedAt": "2026-12-18 22:35:36",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612183959396586.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
+        "title": "美国截至12月16日美联储资产负债表(万亿美元)",
+        "summary": "美国截至12月16日美联储资产负债表(万亿美元)；公布 6.8，预期 nan，前值 6.81。",
+        "publishedAt": "2026-12-18 05:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "也门胡塞武装：已对沙特阿拉伯首都利雅得及吉赞地区的发电站发动袭击",
-        "summary": "【也门胡塞武装：已对沙特阿拉伯首都利雅得及吉赞地区的发电站发动袭击】也门胡塞武装表示，已对沙特阿拉伯首都利雅得及吉赞地区的发电站发动袭击。",
-        "publishedAt": "2026-12-18 22:34:11",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612183959396395.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
+        "title": "新西兰11月贸易帐(亿纽元)",
+        "summary": "新西兰11月贸易帐(亿纽元)；公布 -13.41，预期 nan，前值 -27.72。",
+        "publishedAt": "2026-12-18 05:45",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "德国航空发动机制造商MTU Aero Engines据悉正在考虑对英国航空航天集团Melrose Industries提出竞争性收购报价",
-        "summary": "德国航空发动机制造商MTU Aero Engines据悉正在考虑对英国航空航天集团Melrose Industries提出竞争性收购报价。",
-        "publishedAt": "2026-12-18 22:33:30",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612183959396833.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
+        "title": "美国12月17日iShares黄金持仓-每日更新(吨)",
+        "summary": "美国12月17日iShares黄金持仓-每日更新(吨)；公布 459.28，预期 nan，前值 459.28。",
+        "publishedAt": "2026-12-18 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [
-          "军工"
+          "有色稀土"
         ],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月16日COMEX黄金库存-每日更新(百盎司)",
+        "summary": "美国12月16日COMEX黄金库存-每日更新(百盎司)；公布 219015.87，预期 nan，前值 219015.87。",
+        "publishedAt": "2026-12-18 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月17日SPDR黄金持仓-每日更新(吨)",
+        "summary": "美国12月17日SPDR黄金持仓-每日更新(吨)；公布 1024.96，预期 nan，前值 1028.74。",
+        "publishedAt": "2026-12-18 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 2,
         "noticeType": ""
       }
     ]
@@ -149797,15 +149810,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-18 22:51:24",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 6 条；主题映射集中在 金融、军工、AI算力。",
+        "generatedAt": "2026-12-19 02:02:03",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 5 条；主题映射集中在 AI算力、有色稀土、金融。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "暂无清晰主线，优先等待资金和前排共振确认。",
-              "新闻/公告映射主题：金融、军工、AI算力；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：AI算力、有色稀土、金融；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -149836,7 +149849,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-18 22:50:35",
+        "generatedAt": "2026-12-19 02:01:36",
         "summary": "上午情绪分 61，涨停 50 家，跌停 12 家，炸板 17 家，连板 10 家，最高 3 板。",
         "sections": [
           {
@@ -149875,7 +149888,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-18 22:50:35",
+        "generatedAt": "2026-12-19 02:01:36",
         "summary": "市场温度 中，情绪周期偏修复。题材活跃，等分歧后的承接",
         "sections": [
           {
