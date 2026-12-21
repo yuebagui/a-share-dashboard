@@ -1,8 +1,8 @@
 {
   "meta": {
-    "tradeDate": "2026-12-21",
-    "phase": "盘后复盘",
-    "generatedAt": "2026-12-21 19:13:05",
+    "tradeDate": "2026-12-22",
+    "phase": "盘中快照",
+    "generatedAt": "2026-12-22 01:15:17",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -2063,7 +2063,7 @@
       "tags": [
         "互联网电"
       ],
-      "reason": "连续跌停 1，封单 3431.5万，开板 5 次"
+      "reason": "连续跌停 1，封单 3431.5万，开板 6 次"
     },
     {
       "code": "000926",
@@ -161973,7 +161973,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "强",
@@ -162136,325 +162137,326 @@
     ]
   },
   "newsBrief": {
-    "tradeDate": "2026-12-21",
-    "generatedAt": "2026-12-21 19:13:57",
+    "tradeDate": "2026-12-22",
+    "generatedAt": "2026-12-22 01:16:09",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 8 条；主题映射集中在 金融、有色稀土、能源。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 8 条；主题映射集中在 有色稀土、金融、汽车链。",
     "themes": [
       {
-        "name": "金融",
-        "score": 11,
-        "isFocusBoard": false
-      },
-      {
         "name": "有色稀土",
-        "score": 7,
+        "score": 14,
         "isFocusBoard": false
       },
       {
-        "name": "能源",
-        "score": 7,
+        "name": "金融",
+        "score": 6,
         "isFocusBoard": false
       },
       {
-        "name": "AI算力",
-        "score": 4,
+        "name": "汽车链",
+        "score": 5,
+        "isFocusBoard": false
+      },
+      {
+        "name": "医药",
+        "score": 3,
         "isFocusBoard": false
       },
       {
         "name": "半导体",
-        "score": 3,
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "AI算力",
+        "score": 2,
         "isFocusBoard": false
       },
       {
         "name": "新能源",
         "score": 2,
         "isFocusBoard": false
-      },
-      {
-        "name": "医药",
-        "score": 2,
-        "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "阿石创:关于控股股东、实际控制人部分股份解除质押的公告",
-        "summary": "阿石创(300706)：阿石创:关于控股股东、实际控制人部分股份解除质押的公告",
-        "publishedAt": "2026-12-21",
+        "title": "关于苏州市建筑科学研究院集团股份有限公司要约收购事项的监管工作函",
+        "summary": "建研院(603183)：关于苏州市建筑科学研究院集团股份有限公司要约收购事项的监管工作函",
+        "publishedAt": "2026-12-22",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300706/AN202612211832954542.html",
+        "url": "https://data.eastmoney.com/notices/detail/603183/AN202612221832961057.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "阿石创(300706)"
+          "建研院(603183)"
         ],
         "importance": 1,
-        "noticeType": "股份质押、冻结"
+        "noticeType": "上交所股票监管工作函"
       },
       {
-        "title": "ST银江:关于公司股票被实施其他风险警示相关事项的进展公告",
-        "summary": "ST银江(300020)：ST银江:关于公司股票被实施其他风险警示相关事项的进展公告",
-        "publishedAt": "2026-12-21",
+        "title": "华发股份:华发股份关于诉讼、仲裁事项的公告",
+        "summary": "华发股份(600325)：华发股份:华发股份关于诉讼、仲裁事项的公告",
+        "publishedAt": "2026-12-22",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300020/AN202612211832953879.html",
+        "url": "https://data.eastmoney.com/notices/detail/600325/AN202612211832958349.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "ST银江(300020)"
-        ],
-        "importance": 1,
-        "noticeType": "其它风险提示公告"
-      },
-      {
-        "title": "ST银江:关于子公司名下部分房产司法拍卖流拍的公告",
-        "summary": "ST银江(300020)：ST银江:关于子公司名下部分房产司法拍卖流拍的公告",
-        "publishedAt": "2026-12-21",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300020/AN202612211832953813.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST银江(300020)"
+          "华发股份(600325)"
         ],
         "importance": 1,
         "noticeType": "诉讼仲裁"
       },
       {
-        "title": "恩威医药:关于控股股东一致行动人部分股份质押的公告",
-        "summary": "恩威医药(301331)：恩威医药:关于控股股东一致行动人部分股份质押的公告",
-        "publishedAt": "2026-12-21",
+        "title": "华发股份:华发股份关于控股股东股份被司法冻结的公告",
+        "summary": "华发股份(600325)：华发股份:华发股份关于控股股东股份被司法冻结的公告",
+        "publishedAt": "2026-12-22",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301331/AN202612211832953717.html",
+        "url": "https://data.eastmoney.com/notices/detail/600325/AN202612211832958350.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "华发股份(600325)"
+        ],
+        "importance": 1,
+        "noticeType": "股份质押、冻结"
+      },
+      {
+        "title": "*ST八钢:关于向特定对象发行A股股票申请获得中国证监会同意注册批复的公告",
+        "summary": "*ST八钢(600581)：*ST八钢:关于向特定对象发行A股股票申请获得中国证监会同意注册批复的公告",
+        "publishedAt": "2026-12-22",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600581/AN202612211832958269.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST八钢(600581)"
+        ],
+        "importance": 1,
+        "noticeType": "增发获准公告"
+      },
+      {
+        "title": "*ST八钢:新疆八一钢铁股份有限公司2026年度向特定对象发行A股股票募集说明书(注册稿)",
+        "summary": "*ST八钢(600581)：*ST八钢:新疆八一钢铁股份有限公司2026年度向特定对象发行A股股票募集说明书(注册稿)",
+        "publishedAt": "2026-12-22",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600581/AN202612211832958270.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST八钢(600581)"
+        ],
+        "importance": 1,
+        "noticeType": "沪主板再融资募集说明书注册稿"
+      },
+      {
+        "title": "ST易购:关于公司股票存在可能因股价低于面值被终止上市的风险提示公告",
+        "summary": "ST易购(002024)：ST易购:关于公司股票存在可能因股价低于面值被终止上市的风险提示公告",
+        "publishedAt": "2026-12-22",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002024/AN202612211832957542.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "ST易购(002024)"
+        ],
+        "importance": 1,
+        "noticeType": "终止上市风险提示"
+      },
+      {
+        "title": "*ST宝馨:关于公司控股股东所持公司部分股份司法拍卖流拍的公告",
+        "summary": "*ST宝馨(002514)：*ST宝馨:关于公司控股股东所持公司部分股份司法拍卖流拍的公告",
+        "publishedAt": "2026-12-22",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002514/AN202612211832957541.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST宝馨(002514)"
+        ],
+        "importance": 1,
+        "noticeType": "诉讼仲裁"
+      },
+      {
+        "title": "花旗策略师六个月来首次上调科技股评级 暂时对周期股持观望态度",
+        "summary": "【花旗策略师六个月来首次上调科技股评级 暂时对周期股持观望态度】花旗集团策略师Scott Chronert表示，他六个月来首次将科技股评级上调至超配，因半导体股估值受到压缩。Chronert在报告中写道：“AI主题在第四季度面临诸多不确定性”。他补充道：“虽然我们不指望风险会在某一时刻完全解除，但确实预计围绕这一主题的部分不确定性将在明年第一季度有所缓解”。",
+        "publishedAt": "2026-12-22 00:35:06",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612223960584566.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "半导体",
+          "AI算力"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "建研院:关于江苏瀚启投资有限公司要约收购公司股份的进展公告",
+        "summary": "建研院(603183)：建研院:关于江苏瀚启投资有限公司要约收购公司股份的进展公告",
+        "publishedAt": "2026-12-22",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/603183/AN202612211832960004.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "建研院(603183)"
+        ],
+        "importance": 1,
+        "noticeType": "收购出售资产/股权"
+      },
+      {
+        "title": "绿地控股:绿地控股回购报告书",
+        "summary": "绿地控股(600606)：绿地控股:绿地控股回购报告书",
+        "publishedAt": "2026-12-22",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600606/AN202612211832959186.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "绿地控股(600606)"
+        ],
+        "importance": 1,
+        "noticeType": "回购报告书"
+      },
+      {
+        "title": "绿地控股:绿地控股部分董事高管增持公司股份计划的公告",
+        "summary": "绿地控股(600606)：绿地控股:绿地控股部分董事高管增持公司股份计划的公告",
+        "publishedAt": "2026-12-22",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600606/AN202612211832959188.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "绿地控股(600606)"
+        ],
+        "importance": 1,
+        "noticeType": "股东/实际控制人股份增持"
+      },
+      {
+        "title": "天创股份:关于对外投资的公告",
+        "summary": "天创股份(603608)：天创股份:关于对外投资的公告",
+        "publishedAt": "2026-12-22",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/603608/AN202612211832957152.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "天创股份(603608)"
+        ],
+        "importance": 1,
+        "noticeType": "对外项目投资"
+      },
+      {
+        "title": "广田集团:关于深圳市投资控股有限公司购买公司股份计划的公告",
+        "summary": "广田集团(002482)：广田集团:关于深圳市投资控股有限公司购买公司股份计划的公告",
+        "publishedAt": "2026-12-22",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002482/AN202612211832957003.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "广田集团(002482)"
+        ],
+        "importance": 1,
+        "noticeType": "股东/实际控制人股份增持"
+      },
+      {
+        "title": "伊朗国家安全与外交政策委员会：尚未介入德黑兰省汽车爆炸事件",
+        "summary": "【伊朗国家安全与外交政策委员会：尚未介入德黑兰省汽车爆炸事件】伊朗议会国家安全与外交政策委员会发言人卡什卡维21日表示，该委员会目前尚未介入20日发生在德黑兰省的汽车爆炸事件。该委员会尚未召开任何会议，也未就此事采取任何行动，相关情况正在评估中。",
+        "publishedAt": "2026-12-22 01:02:39",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612223960587412.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [
+          "汽车链"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "埃及签署四项涉及挪威SCATEC公司的谅解备忘录 将共同开发海水淡化项目",
+        "summary": "埃及签署四项涉及挪威SCATEC公司的谅解备忘录，将共同开发海水淡化项目，预计投资额达20亿美元。",
+        "publishedAt": "2026-12-22 00:29:21",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612223960582527.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "杰锋动力：在智能悬架领域已形成较为完整的产品矩阵",
+        "summary": "【杰锋动力：在智能悬架领域已形成较为完整的产品矩阵】杰锋动力发布投资者关系活动记录表，公司在智能悬架领域已形成较为完整的产品矩阵，主动液压悬架的软硬件均实现自研。在产品端，公司已覆盖CDC高低压阀、空气阀、悬架配套泵、主动液压悬架等核心零部件，目前已取得多个整车厂的项目定点。",
+        "publishedAt": "2026-12-21 23:54:49",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612213960578794.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "普昂医疗：拟向马来西亚医疗器械公司美迪克设备私人有限公司增资480万令吉",
+        "summary": "【普昂医疗：拟向马来西亚医疗器械公司美迪克设备私人有限公司增资480万令吉】普昂医疗发布投资者关系活动记录表，为实现公司国际化发展战略，公司拟向马来西亚医疗器械公司美迪克设备私人有限公司增资480万令吉（折合人民币806.72万元），用于在马来西亚投资生产基地，包括但不限于购建固定资产、市场开拓等相关事项。",
+        "publishedAt": "2026-12-21 23:54:45",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612213960579093.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
         "themes": [
           "医药"
         ],
-        "tickers": [
-          "恩威医药(301331)"
-        ],
-        "importance": 1,
-        "noticeType": "股份质押、冻结"
-      },
-      {
-        "title": "汇创达:关于控股股东部分股份质押的公告",
-        "summary": "汇创达(300909)：汇创达:关于控股股东部分股份质押的公告",
-        "publishedAt": "2026-12-21",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300909/AN202612211832953719.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "汇创达(300909)"
-        ],
-        "importance": 1,
-        "noticeType": "股份质押、冻结"
-      },
-      {
-        "title": "比特币跌破跌破45000美元",
-        "summary": "比特币跌破跌破45000美元，日内下跌3.09%。",
-        "publishedAt": "2026-12-21 19:07:02",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612213960345494.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "电科网安：公司抗量子密码领域新业务均尚在布局、培育期",
-        "summary": "【电科网安：公司抗量子密码领域新业务均尚在布局、培育期】电科网安(002268)12月21日披露股票交易异常波动公告，国内抗量子算法标准尚未正式发布，公司抗量子密码领域的新业务均尚在布局、培育期，目前尚未产生业务收入。近期，公司股票价格累计涨幅较大，超过深证A指、深证成指等相关指数涨幅，可能存在短期上涨过快引发的下跌风险。",
-        "publishedAt": "2026-12-21 19:07:00",
+        "title": "晨光电缆：拟1000万至2000万元回购股份",
+        "summary": "【晨光电缆：拟1000万至2000万元回购股份】晨光电缆公告，公司拟以集中竞价方式回购股份，回购资金总额不低于1000万元、不超过2000万元，回购价格不超过9.00元/股，资金来源为自有资金及中信银行嘉兴平湖支行专项贷款（贷款不超过回购资金的90%）。",
+        "publishedAt": "2026-12-21 23:54:37",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612213960349049.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "青岛市场监管部门依法对虚假“海外直邮”涉事商家展开调查",
-        "summary": "【青岛市场监管部门依法对虚假“海外直邮”涉事商家展开调查】据央视新闻，记者从青岛市市场监管局获悉，总台播出虚假“海外直邮”相关报道后，属地市场监管部门已经会同相关部门对涉事商家开展检查，目前正在全面深入调查中。",
-        "publishedAt": "2026-12-21 18:57:25",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612213960339731.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "鑫巨宏:主承销商关于战略投资者的专项核查报告",
-        "summary": "鑫巨宏(920316)：鑫巨宏:主承销商关于战略投资者的专项核查报告",
-        "publishedAt": "2026-12-21",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920316/AN202612211832949861.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "鑫巨宏(920316)"
-        ],
-        "importance": 1,
-        "noticeType": "保荐/核查意见"
-      },
-      {
-        "title": "若羽臣:投资者活动关系记录表",
-        "summary": "若羽臣(003010)：若羽臣:投资者活动关系记录表",
-        "publishedAt": "2026-12-21",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/003010/AN202612211832932207.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "若羽臣(003010)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "交大思诺:关于回购公司股份比例达到1%暨回购进展公告",
-        "summary": "交大思诺(300851)：交大思诺:关于回购公司股份比例达到1%暨回购进展公告",
-        "publishedAt": "2026-12-21",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300851/AN202612211832954522.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "交大思诺(300851)"
-        ],
-        "importance": 1,
-        "noticeType": "回购进展情况"
-      },
-      {
-        "title": "同和药业:2026-059关于回购公司股份方案的公告",
-        "summary": "同和药业(300636)：同和药业:2026-059关于回购公司股份方案的公告",
-        "publishedAt": "2026-12-21",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300636/AN202612211832954370.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "同和药业(300636)"
-        ],
-        "importance": 1,
-        "noticeType": "回购预案"
-      },
-      {
-        "title": "乖宝宠物:北京市中伦(上海)律师事务所关于中证中小投资者服务中心有限责任公司公开征集乖宝宠物食品集团股份有限公司表决权的法律意见书",
-        "summary": "乖宝宠物(301498)：乖宝宠物:北京市中伦(上海)律师事务所关于中证中小投资者服务中心有限责任公司公开征集乖宝宠物食品集团股份有限公司表决权的法律意见书",
-        "publishedAt": "2026-12-21",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301498/AN202612211832954385.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "乖宝宠物(301498)"
-        ],
-        "importance": 1,
-        "noticeType": "法律意见书"
-      },
-      {
-        "title": "并行科技:独立董事专门会议关于2026年第二期股权激励计划激励对象名单的核查意见及公示情况说明",
-        "summary": "并行科技(920493)：并行科技:独立董事专门会议关于2026年第二期股权激励计划激励对象名单的核查意见及公示情况说明",
-        "publishedAt": "2026-12-21",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920493/AN202612211832954364.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "并行科技(920493)"
-        ],
-        "importance": 1,
-        "noticeType": "专项说明/独立意见"
-      },
-      {
-        "title": "网宿科技:关于签署产业投资基金出资意向函的公告",
-        "summary": "网宿科技(300017)：网宿科技:关于签署产业投资基金出资意向函的公告",
-        "publishedAt": "2026-12-21",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300017/AN202612211832953713.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "网宿科技(300017)"
-        ],
-        "importance": 1,
-        "noticeType": "其他"
-      },
-      {
-        "title": "佰维存储：科创50ETF华夏持股比例增至5%",
-        "summary": "【佰维存储：科创50ETF华夏持股比例增至5%】佰维存储(688525.SH)公告称，华夏基金管理有限公司代表科创50ETF华夏于2026年12月18日通过集中竞价方式增持公司股票56.04万股，增持后持股比例由4.88%上升至5.00%。本次权益变动系ETF基金投资运作所致，不谋求公司控股权。",
-        "publishedAt": "2026-12-21 19:05:29",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612213960345631.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "半导体"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "深圳安居房申购门槛放宽：满足条件的3人家庭可申购三房",
-        "summary": "【深圳安居房申购门槛放宽：满足条件的3人家庭可申购三房】顺应“十五五”时期留住人才导向，深圳市住建局发布配售政策优化公告，南山山樾湾新增第四、第五申购队列。新政后，满30岁、1年社保、3年无房的单身可申两房；3人及以上深户家庭满足“一人深户、深圳无房、1年社保”且3年无交易，即可申三房。",
-        "publishedAt": "2026-12-21 19:04:17",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612213960344422.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "国芯科技：拟变更18.25万股回购股份用途为注销",
-        "summary": "【国芯科技：拟变更18.25万股回购股份用途为注销】国芯科技(688262.SH)公告称，公司拟将第一期回购专用证券账户中的182,500股回购股份用途由“用于员工持股计划或股权激励”变更为“用于注销以减少公司注册资本”。",
-        "publishedAt": "2026-12-21 19:03:39",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612213960344842.html",
+        "url": "https://finance.eastmoney.com/a/202612213960579119.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
@@ -162687,7 +162689,7 @@
     }
   ],
   "reports": {
-    "active": "post-market",
+    "active": "noon",
     "marketLevel": "强",
     "emotionCycle": "发酵",
     "positionRule": {
@@ -162700,15 +162702,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-21 19:13:57",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 8 条；主题映射集中在 金融、有色稀土、能源。",
+        "generatedAt": "2026-12-22 01:16:09",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 8 条；主题映射集中在 有色稀土、金融、汽车链。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为强，总仓位按75%-100%控制。",
               "主线候选：人工智能、DeepSeek概念、华为概念；首看 人工智能 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、有色稀土、能源；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：有色稀土、金融、汽车链；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -162739,7 +162741,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-21 19:13:05",
+        "generatedAt": "2026-12-22 01:15:17",
         "summary": "上午情绪分 97，涨停 86 家，跌停 10 家，炸板 31 家，连板 9 家，最高 4 板。",
         "sections": [
           {
@@ -162778,7 +162780,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-21 19:13:05",
+        "generatedAt": "2026-12-22 01:15:17",
         "summary": "市场温度 强，情绪周期偏发酵。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
@@ -162804,7 +162806,7 @@
               "今日炸板 31 只，追高前先看前排封单和回封质量。",
               "今日跌停 10 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 人工智能，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：阿石创:关于控股股东、实际控制人部分股份解除质押的公告；ST银江:关于公司股票被实施其他风险警示相关事项的进展公告。",
+              "新闻/公告风险：关于苏州市建筑科学研究院集团股份有限公司要约收购事项的监管工作函；华发股份:华发股份关于诉讼、仲裁事项的公告。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
