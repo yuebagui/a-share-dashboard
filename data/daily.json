@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-22",
     "phase": "盘中快照",
-    "generatedAt": "2026-12-22 01:15:17",
+    "generatedAt": "2026-12-22 01:45:15",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -162657,7 +162657,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "强",
@@ -162821,19 +162822,14 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-22",
-    "generatedAt": "2026-12-22 01:16:09",
+    "generatedAt": "2026-12-22 01:46:09",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 8 条；主题映射集中在 有色稀土、金融、汽车链。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 9 条；主题映射集中在 有色稀土、汽车链、医药。",
     "themes": [
       {
         "name": "有色稀土",
         "score": 14,
-        "isFocusBoard": false
-      },
-      {
-        "name": "金融",
-        "score": 6,
         "isFocusBoard": false
       },
       {
@@ -162843,6 +162839,11 @@
       },
       {
         "name": "医药",
+        "score": 3,
+        "isFocusBoard": false
+      },
+      {
+        "name": "金融",
         "score": 3,
         "isFocusBoard": false
       },
@@ -162974,6 +162975,20 @@
         ],
         "importance": 1,
         "noticeType": "诉讼仲裁"
+      },
+      {
+        "title": "意大利竞争监管机构就数字订阅问题对谷歌(GOOG.O)和微软(MSFT.O)展开调查",
+        "summary": "意大利竞争监管机构就数字订阅问题对谷歌(GOOG.O)和微软(MSFT.O)展开调查。",
+        "publishedAt": "2026-12-22 01:15:13",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612223960588028.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
       },
       {
         "title": "花旗策略师六个月来首次上调科技股评级 暂时对周期股持观望态度",
@@ -163129,22 +163144,6 @@
         "impact": "催化",
         "themes": [
           "医药"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "晨光电缆：拟1000万至2000万元回购股份",
-        "summary": "【晨光电缆：拟1000万至2000万元回购股份】晨光电缆公告，公司拟以集中竞价方式回购股份，回购资金总额不低于1000万元、不超过2000万元，回购价格不超过9.00元/股，资金来源为自有资金及中信银行嘉兴平湖支行专项贷款（贷款不超过回购资金的90%）。",
-        "publishedAt": "2026-12-21 23:54:37",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612213960579119.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "金融"
         ],
         "tickers": [],
         "importance": 1,
@@ -163385,15 +163384,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-22 01:16:09",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 8 条；主题映射集中在 有色稀土、金融、汽车链。",
+        "generatedAt": "2026-12-22 01:46:09",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 9 条；主题映射集中在 有色稀土、汽车链、医药。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为强，总仓位按75%-100%控制。",
               "主线候选：人工智能、DeepSeek概念、华为概念；首看 人工智能 的前排承接和中军量能。",
-              "新闻/公告映射主题：有色稀土、金融、汽车链；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：有色稀土、汽车链、医药；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -163424,7 +163423,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-22 01:15:17",
+        "generatedAt": "2026-12-22 01:45:15",
         "summary": "上午情绪分 97，涨停 86 家，跌停 10 家，炸板 31 家，连板 9 家，最高 4 板。",
         "sections": [
           {
@@ -163463,7 +163462,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-22 01:15:17",
+        "generatedAt": "2026-12-22 01:45:15",
         "summary": "市场温度 强，情绪周期偏发酵。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
