@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-22",
     "phase": "盘中快照",
-    "generatedAt": "2026-12-22 01:45:15",
+    "generatedAt": "2026-12-22 05:36:51",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -2063,7 +2063,7 @@
       "tags": [
         "互联网电"
       ],
-      "reason": "连续跌停 1，封单 3431.5万，开板 6 次"
+      "reason": "连续跌停 1，封单 3431.5万，开板 5 次"
     },
     {
       "code": "000926",
@@ -161557,7 +161557,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "强",
@@ -161721,29 +161722,24 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-22",
-    "generatedAt": "2026-12-22 01:46:09",
+    "generatedAt": "2026-12-22 05:37:36",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 9 条；主题映射集中在 有色稀土、汽车链、医药。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 9 条；主题映射集中在 有色稀土、AI算力、金融。",
     "themes": [
       {
         "name": "有色稀土",
-        "score": 14,
+        "score": 12,
         "isFocusBoard": false
       },
       {
-        "name": "汽车链",
-        "score": 5,
-        "isFocusBoard": false
-      },
-      {
-        "name": "医药",
-        "score": 3,
+        "name": "AI算力",
+        "score": 6,
         "isFocusBoard": false
       },
       {
         "name": "金融",
-        "score": 3,
+        "score": 5,
         "isFocusBoard": false
       },
       {
@@ -161752,12 +161748,7 @@
         "isFocusBoard": false
       },
       {
-        "name": "AI算力",
-        "score": 2,
-        "isFocusBoard": false
-      },
-      {
-        "name": "新能源",
+        "name": "军工",
         "score": 2,
         "isFocusBoard": false
       }
@@ -161876,11 +161867,11 @@
         "noticeType": "诉讼仲裁"
       },
       {
-        "title": "意大利竞争监管机构就数字订阅问题对谷歌(GOOG.O)和微软(MSFT.O)展开调查",
-        "summary": "意大利竞争监管机构就数字订阅问题对谷歌(GOOG.O)和微软(MSFT.O)展开调查。",
-        "publishedAt": "2026-12-22 01:15:13",
+        "title": "美股三大指数集体收涨 热门科技股多数上涨",
+        "summary": "【美股三大指数集体收涨 热门科技股多数上涨】美股三大指数集体收涨，道指涨0.45%，纳指涨0.52%，标普500指数涨0.65%。热门科技股多数上涨，谷歌、博通涨超2%，亚马逊、苹果、Meta、微软涨超1%。Anthropic股价收盘下跌4.2%，创12月7日以来最大跌幅。",
+        "publishedAt": "2026-12-22 05:00:35",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612223960588028.html",
+        "url": "https://finance.eastmoney.com/a/202612223960605089.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
@@ -161890,18 +161881,15 @@
         "noticeType": ""
       },
       {
-        "title": "花旗策略师六个月来首次上调科技股评级 暂时对周期股持观望态度",
-        "summary": "【花旗策略师六个月来首次上调科技股评级 暂时对周期股持观望态度】花旗集团策略师Scott Chronert表示，他六个月来首次将科技股评级上调至超配，因半导体股估值受到压缩。Chronert在报告中写道：“AI主题在第四季度面临诸多不确定性”。他补充道：“虽然我们不指望风险会在某一时刻完全解除，但确实预计围绕这一主题的部分不确定性将在明年第一季度有所缓解”。",
-        "publishedAt": "2026-12-22 00:35:06",
+        "title": "美元指数21日下跌",
+        "summary": "【美元指数21日下跌】美元指数21日下跌。衡量美元对六种主要货币的美元指数当天下跌0.13%，在汇市尾市收于106.16。截至纽约汇市尾市，1欧元兑换1.07美元，高于前一交易日的1.07美元；1英镑兑换1.28美元，低于前一交易日的1.28美元。1美元兑换161.64日元，低于前一交易日的161.67日元；1美元兑换0.8659瑞士法郎，低于前一交易日的…",
+        "publishedAt": "2026-12-22 04:14:36",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612223960584566.html",
+        "url": "https://finance.eastmoney.com/a/202612223960598493.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
-        "themes": [
-          "半导体",
-          "AI算力"
-        ],
+        "themes": [],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
@@ -161989,27 +161977,11 @@
         "noticeType": "股东/实际控制人股份增持"
       },
       {
-        "title": "伊朗国家安全与外交政策委员会：尚未介入德黑兰省汽车爆炸事件",
-        "summary": "【伊朗国家安全与外交政策委员会：尚未介入德黑兰省汽车爆炸事件】伊朗议会国家安全与外交政策委员会发言人卡什卡维21日表示，该委员会目前尚未介入20日发生在德黑兰省的汽车爆炸事件。该委员会尚未召开任何会议，也未就此事采取任何行动，相关情况正在评估中。",
-        "publishedAt": "2026-12-22 01:02:39",
+        "title": "多地披露2027年一季度地方债发行计划",
+        "summary": "【多地披露2027年一季度地方债发行计划】为稳经济、促投资，多地已着手筹备新一年度发债工作。记者梳理中国债券信息网数据发现，截至12月20日，天津、甘肃、重庆等十余地已披露2027年一季度地方政府债券发行计划，合计规模近万亿元。",
+        "publishedAt": "2026-12-22 04:05:17",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612223960587412.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "汽车链"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "埃及签署四项涉及挪威SCATEC公司的谅解备忘录 将共同开发海水淡化项目",
-        "summary": "埃及签署四项涉及挪威SCATEC公司的谅解备忘录，将共同开发海水淡化项目，预计投资额达20亿美元。",
-        "publishedAt": "2026-12-22 00:29:21",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612223960582527.html",
+        "url": "https://finance.eastmoney.com/a/202612223960595340.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
@@ -162019,33 +161991,49 @@
         "noticeType": ""
       },
       {
-        "title": "杰锋动力：在智能悬架领域已形成较为完整的产品矩阵",
-        "summary": "【杰锋动力：在智能悬架领域已形成较为完整的产品矩阵】杰锋动力发布投资者关系活动记录表，公司在智能悬架领域已形成较为完整的产品矩阵，主动液压悬架的软硬件均实现自研。在产品端，公司已覆盖CDC高低压阀、空气阀、悬架配套泵、主动液压悬架等核心零部件，目前已取得多个整车厂的项目定点。",
-        "publishedAt": "2026-12-21 23:54:49",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612213960578794.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [],
+        "title": "美国12月21日SPDR黄金持仓-每日更新(吨)",
+        "summary": "美国12月21日SPDR黄金持仓-每日更新(吨)；公布 nan，预期 nan，前值 1024.96。",
+        "publishedAt": "2026-12-22 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "普昂医疗：拟向马来西亚医疗器械公司美迪克设备私人有限公司增资480万令吉",
-        "summary": "【普昂医疗：拟向马来西亚医疗器械公司美迪克设备私人有限公司增资480万令吉】普昂医疗发布投资者关系活动记录表，为实现公司国际化发展战略，公司拟向马来西亚医疗器械公司美迪克设备私人有限公司增资480万令吉（折合人民币806.72万元），用于在马来西亚投资生产基地，包括但不限于购建固定资产、市场开拓等相关事项。",
-        "publishedAt": "2026-12-21 23:54:45",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612213960579093.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
+        "title": "美国12月18日COMEX黄金库存-每日更新(百盎司)",
+        "summary": "美国12月18日COMEX黄金库存-每日更新(百盎司)；公布 nan，预期 nan，前值 219015.87。",
+        "publishedAt": "2026-12-22 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [
-          "医药"
+          "有色稀土"
         ],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月21日iShares白银持仓-每日更新(吨)",
+        "summary": "美国12月21日iShares白银持仓-每日更新(吨)；公布 nan，预期 nan，前值 15434.86。",
+        "publishedAt": "2026-12-22 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
+        "tickers": [],
+        "importance": 2,
         "noticeType": ""
       }
     ]
@@ -162283,15 +162271,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-22 01:46:09",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 9 条；主题映射集中在 有色稀土、汽车链、医药。",
+        "generatedAt": "2026-12-22 05:37:36",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 9 条；主题映射集中在 有色稀土、AI算力、金融。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为强，总仓位按75%-100%控制。",
               "主线候选：人工智能、DeepSeek概念、华为概念；首看 人工智能 的前排承接和中军量能。",
-              "新闻/公告映射主题：有色稀土、汽车链、医药；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：有色稀土、AI算力、金融；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -162322,7 +162310,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-22 01:45:15",
+        "generatedAt": "2026-12-22 05:36:51",
         "summary": "上午情绪分 97，涨停 86 家，跌停 10 家，炸板 31 家，连板 9 家，最高 4 板。",
         "sections": [
           {
@@ -162361,7 +162349,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-22 01:45:15",
+        "generatedAt": "2026-12-22 05:36:51",
         "summary": "市场温度 强，情绪周期偏发酵。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
