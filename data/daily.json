@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-21",
     "phase": "盘后复盘",
-    "generatedAt": "2026-12-21 19:06:19",
+    "generatedAt": "2026-12-21 19:13:05",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -2063,7 +2063,7 @@
       "tags": [
         "互联网电"
       ],
-      "reason": "连续跌停 1，封单 3431.5万，开板 6 次"
+      "reason": "连续跌停 1，封单 3431.5万，开板 5 次"
     },
     {
       "code": "000926",
@@ -150189,14 +150189,19 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-21",
-    "generatedAt": "2026-12-21 19:07:06",
+    "generatedAt": "2026-12-21 19:13:57",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 6 条；主题映射集中在 金融、能源、有色稀土。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 8 条；主题映射集中在 金融、有色稀土、能源。",
     "themes": [
       {
         "name": "金融",
-        "score": 14,
+        "score": 11,
+        "isFocusBoard": false
+      },
+      {
+        "name": "有色稀土",
+        "score": 7,
         "isFocusBoard": false
       },
       {
@@ -150205,17 +150210,17 @@
         "isFocusBoard": false
       },
       {
-        "name": "有色稀土",
-        "score": 5,
+        "name": "AI算力",
+        "score": 4,
+        "isFocusBoard": false
+      },
+      {
+        "name": "半导体",
+        "score": 3,
         "isFocusBoard": false
       },
       {
         "name": "新能源",
-        "score": 2,
-        "isFocusBoard": false
-      },
-      {
-        "name": "AI算力",
         "score": 2,
         "isFocusBoard": false
       },
@@ -150226,6 +150231,22 @@
       }
     ],
     "items": [
+      {
+        "title": "阿石创:关于控股股东、实际控制人部分股份解除质押的公告",
+        "summary": "阿石创(300706)：阿石创:关于控股股东、实际控制人部分股份解除质押的公告",
+        "publishedAt": "2026-12-21",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300706/AN202612211832954542.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "阿石创(300706)"
+        ],
+        "importance": 1,
+        "noticeType": "股份质押、冻结"
+      },
       {
         "title": "ST银江:关于公司股票被实施其他风险警示相关事项的进展公告",
         "summary": "ST银江(300020)：ST银江:关于公司股票被实施其他风险警示相关事项的进展公告",
@@ -150240,7 +150261,7 @@
           "ST银江(300020)"
         ],
         "importance": 1,
-        "noticeType": "其他"
+        "noticeType": "其它风险提示公告"
       },
       {
         "title": "ST银江:关于子公司名下部分房产司法拍卖流拍的公告",
@@ -150293,20 +150314,32 @@
         "noticeType": "股份质押、冻结"
       },
       {
-        "title": "*ST赛为:关于股票交易异常波动暨退市风险的提示性公告",
-        "summary": "*ST赛为(300044)：*ST赛为:关于股票交易异常波动暨退市风险的提示性公告",
-        "publishedAt": "2026-12-21",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300044/AN202612211832953566.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
+        "title": "比特币跌破跌破45000美元",
+        "summary": "比特币跌破跌破45000美元，日内下跌3.09%。",
+        "publishedAt": "2026-12-21 19:07:02",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612213960345494.html",
+        "category": "market",
+        "credibility": "公开快讯",
         "impact": "风险",
         "themes": [],
-        "tickers": [
-          "*ST赛为(300044)"
-        ],
+        "tickers": [],
         "importance": 1,
-        "noticeType": "股票交易异常波动"
+        "noticeType": ""
+      },
+      {
+        "title": "电科网安：公司抗量子密码领域新业务均尚在布局、培育期",
+        "summary": "【电科网安：公司抗量子密码领域新业务均尚在布局、培育期】电科网安(002268)12月21日披露股票交易异常波动公告，国内抗量子算法标准尚未正式发布，公司抗量子密码领域的新业务均尚在布局、培育期，目前尚未产生业务收入。近期，公司股票价格累计涨幅较大，超过深证A指、深证成指等相关指数涨幅，可能存在短期上涨过快引发的下跌风险。",
+        "publishedAt": "2026-12-21 19:07:00",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612213960349049.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
       },
       {
         "title": "青岛市场监管部门依法对虚假“海外直邮”涉事商家展开调查",
@@ -150353,6 +150386,24 @@
         ],
         "importance": 1,
         "noticeType": "调研活动"
+      },
+      {
+        "title": "交大思诺:关于回购公司股份比例达到1%暨回购进展公告",
+        "summary": "交大思诺(300851)：交大思诺:关于回购公司股份比例达到1%暨回购进展公告",
+        "publishedAt": "2026-12-21",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300851/AN202612211832954522.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "交大思诺(300851)"
+        ],
+        "importance": 1,
+        "noticeType": "回购进展情况"
       },
       {
         "title": "同和药业:2026-059关于回购公司股份方案的公告",
@@ -150421,22 +150472,20 @@
         "noticeType": "其他"
       },
       {
-        "title": "金信诺:关于回购账户股份注销通知债权人的公告",
-        "summary": "金信诺(300252)：金信诺:关于回购账户股份注销通知债权人的公告",
-        "publishedAt": "2026-12-21",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300252/AN202612211832953677.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
+        "title": "佰维存储：科创50ETF华夏持股比例增至5%",
+        "summary": "【佰维存储：科创50ETF华夏持股比例增至5%】佰维存储(688525.SH)公告称，华夏基金管理有限公司代表科创50ETF华夏于2026年12月18日通过集中竞价方式增持公司股票56.04万股，增持后持股比例由4.88%上升至5.00%。本次权益变动系ETF基金投资运作所致，不谋求公司控股权。",
+        "publishedAt": "2026-12-21 19:05:29",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612213960345631.html",
+        "category": "market",
+        "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
-          "金融"
+          "半导体"
         ],
-        "tickers": [
-          "金信诺(300252)"
-        ],
+        "tickers": [],
         "importance": 1,
-        "noticeType": "通知债权人公告"
+        "noticeType": ""
       },
       {
         "title": "深圳安居房申购门槛放宽：满足条件的3人家庭可申购三房",
@@ -150453,25 +150502,11 @@
         "noticeType": ""
       },
       {
-        "title": "高盛建议投资者押注英国央行加息周期接近尾声",
-        "summary": "【高盛建议投资者押注英国央行加息周期接近尾声】高盛一位策略师表示，英国货币市场可能低估了英国央行加息周期已经见顶的可能性，建议客户押注英国央行的政策路径将比当前市场预期更为“鸽派”。他建议在与2027年6月MPC会议挂钩的英镑隔夜指数平均利率(SONIA)互换交易中，以4.45%收取固定利率，目标位为4.25%，止损位为4.55%。他还继续看好由短端主导的…",
-        "publishedAt": "2026-12-21 19:00:39",
+        "title": "国芯科技：拟变更18.25万股回购股份用途为注销",
+        "summary": "【国芯科技：拟变更18.25万股回购股份用途为注销】国芯科技(688262.SH)公告称，公司拟将第一期回购专用证券账户中的182,500股回购股份用途由“用于员工持股计划或股权激励”变更为“用于注销以减少公司注册资本”。",
+        "publishedAt": "2026-12-21 19:03:39",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612213960340870.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "探路者：拟3000万元-6000万元回购公司股份",
-        "summary": "【探路者：拟3000万元-6000万元回购公司股份】探路者12月21日公告，公司拟以集中竞价交易方式回购公司股份，回购总金额为3000万元至6000万元，回购价格不超过13.76元/股。回购股份将用于维护公司价值及股东权益，并计划出售。回购期限为自董事会审议通过回购股份方案之日起3个月内。",
-        "publishedAt": "2026-12-21 18:51:38",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612213960330332.html",
+        "url": "https://finance.eastmoney.com/a/202612213960344842.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
@@ -150480,36 +150515,6 @@
         ],
         "tickers": [],
         "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "晶澳科技：拟2亿元至4亿元回购股份",
-        "summary": "【晶澳科技：拟2亿元至4亿元回购股份】12月21日，晶澳科技公告称，公司拟以集中竞价方式回购A股股份，回购资金总额不低于2.00亿元且不超过4.00亿元，回购价格不超过8.88元/股。回购股份将用于股权激励或员工持股计划，资金来源为自有资金及股票回购专项贷款，回购期限为董事会审议通过回购方案之日起12个月内。",
-        "publishedAt": "2026-12-21 18:49:31",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612213960330074.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "中国12月一年期贷款市场报价利率LPR(%)",
-        "summary": "中国12月一年期贷款市场报价利率LPR(%)；公布 3.0，预期 3.0，前值 3.0。",
-        "publishedAt": "2026-12-21 09:00",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
-        "tickers": [],
-        "importance": 2,
         "noticeType": ""
       }
     ]
@@ -150747,15 +150752,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-21 19:07:06",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 6 条；主题映射集中在 金融、能源、有色稀土。",
+        "generatedAt": "2026-12-21 19:13:57",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 8 条；主题映射集中在 金融、有色稀土、能源。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为强，总仓位按75%-100%控制。",
               "主线候选：人工智能、DeepSeek概念、华为概念；首看 人工智能 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、能源、有色稀土；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、有色稀土、能源；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -150786,7 +150791,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-21 19:06:19",
+        "generatedAt": "2026-12-21 19:13:05",
         "summary": "上午情绪分 97，涨停 86 家，跌停 10 家，炸板 31 家，连板 9 家，最高 4 板。",
         "sections": [
           {
@@ -150825,7 +150830,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-21 19:06:19",
+        "generatedAt": "2026-12-21 19:13:05",
         "summary": "市场温度 强，情绪周期偏发酵。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
@@ -150851,7 +150856,7 @@
               "今日炸板 31 只，追高前先看前排封单和回封质量。",
               "今日跌停 10 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 人工智能，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：ST银江:关于公司股票被实施其他风险警示相关事项的进展公告；ST银江:关于子公司名下部分房产司法拍卖流拍的公告。",
+              "新闻/公告风险：阿石创:关于控股股东、实际控制人部分股份解除质押的公告；ST银江:关于公司股票被实施其他风险警示相关事项的进展公告。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
