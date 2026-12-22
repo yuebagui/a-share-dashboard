@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-22",
     "phase": "盘后复盘",
-    "generatedAt": "2026-12-22 18:48:12",
+    "generatedAt": "2026-12-22 23:19:26",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -156164,7 +156164,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "冰",
@@ -156335,92 +156336,155 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-22",
-    "generatedAt": "2026-12-22 18:48:53",
+    "generatedAt": "2026-12-22 23:20:15",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 12 条，风险 4 条；主题映射集中在 金融、有色稀土、AI算力。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 8 条；主题映射集中在 有色稀土、能源、金融。",
     "themes": [
       {
-        "name": "金融",
-        "score": 12,
-        "isFocusBoard": false
-      },
-      {
         "name": "有色稀土",
-        "score": 12,
-        "isFocusBoard": false
-      },
-      {
-        "name": "AI算力",
-        "score": 6,
-        "isFocusBoard": false
-      },
-      {
-        "name": "半导体",
-        "score": 6,
+        "score": 14,
         "isFocusBoard": false
       },
       {
         "name": "能源",
+        "score": 5,
+        "isFocusBoard": false
+      },
+      {
+        "name": "金融",
         "score": 3,
+        "isFocusBoard": false
+      },
+      {
+        "name": "半导体",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "AI算力",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "军工",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "新能源",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "汽车链",
+        "score": 2,
         "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "ST启设:关于股东权益变动的提示性公告",
-        "summary": "ST启设(300500)：ST启设:关于股东权益变动的提示性公告",
+        "title": "名家汇:关于累计及重大诉讼、仲裁情况的进展公告(三十)",
+        "summary": "名家汇(300506)：名家汇:关于累计及重大诉讼、仲裁情况的进展公告(三十)",
         "publishedAt": "2026-12-22",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300500/AN202612221832992932.html",
+        "url": "https://data.eastmoney.com/notices/detail/300506/AN202612221832993795.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "ST启设(300500)"
+          "名家汇(300506)"
         ],
         "importance": 1,
-        "noticeType": "权益变动报告书"
+        "noticeType": "诉讼仲裁"
       },
       {
-        "title": "ST启设:简式权益变动报告书",
-        "summary": "ST启设(300500)：ST启设:简式权益变动报告书",
+        "title": "000056:*ST皇庭问询函",
+        "summary": "*ST皇庭(000056)：000056:*ST皇庭问询函",
         "publishedAt": "2026-12-22",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300500/AN202612221832992890.html",
+        "url": "https://data.eastmoney.com/notices/detail/000056/AN202612221833000955.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "ST启设(300500)"
+          "*ST皇庭(000056)"
         ],
         "importance": 1,
-        "noticeType": "权益变动报告书"
+        "noticeType": "问询函"
       },
       {
-        "title": "花园生物:关于控股股东部分股份质押的公告",
-        "summary": "花园生物(300401)：花园生物:关于控股股东部分股份质押的公告",
+        "title": "深交所:*ST仕净_监管函",
+        "summary": "*ST仕净(301030)：深交所:*ST仕净_监管函",
         "publishedAt": "2026-12-22",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300401/AN202612221832992750.html",
+        "url": "https://data.eastmoney.com/notices/detail/301030/AN202612221833000583.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "花园生物(300401)"
+          "*ST仕净(301030)"
         ],
         "importance": 1,
-        "noticeType": "股份质押、冻结"
+        "noticeType": "深交所股票监管函"
       },
       {
-        "title": "2连板力鼎光电：公司股票交易短期活跃度增加 不存在未披露重大信息",
-        "summary": "【2连板力鼎光电：公司股票交易短期活跃度增加 不存在未披露重大信息】2连板力鼎光电(605118)12月22日披露股票交易异常波动公告，经自查，并书面发函询问控股股东及实际控制人，截至目前，公司不存在应披露而未披露的重大信息。公司股票于12月22日的单日换手率为6.02%，相比前一交易日换手率1.1%，股票交易短期活跃度增加，成交量放大。请投资者注意投资风…",
-        "publishedAt": "2026-12-22 18:46:00",
+        "title": "*ST康乐:股票交易严重异常波动公告",
+        "summary": "*ST康乐(920575)：*ST康乐:股票交易严重异常波动公告",
+        "publishedAt": "2026-12-22",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920575/AN202612221832997447.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST康乐(920575)"
+        ],
+        "importance": 1,
+        "noticeType": "股票交易异常波动"
+      },
+      {
+        "title": "*ST康乐:第五届董事会第二十七次会议决议公告",
+        "summary": "*ST康乐(920575)：*ST康乐:第五届董事会第二十七次会议决议公告",
+        "publishedAt": "2026-12-22",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920575/AN202612221832997446.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST康乐(920575)"
+        ],
+        "importance": 1,
+        "noticeType": "董事会决议公告"
+      },
+      {
+        "title": "*ST康乐:关于解除《重组投资协议》《财务支持协议》暨庭外重组进展的风险提示公告",
+        "summary": "*ST康乐(920575)：*ST康乐:关于解除《重组投资协议》《财务支持协议》暨庭外重组进展的风险提示公告",
+        "publishedAt": "2026-12-22",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920575/AN202612221832997448.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST康乐(920575)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
+      },
+      {
+        "title": "国内部分商品期货夜盘收盘 主力合约多数上涨",
+        "summary": "截至23:00，国内部分商品期货夜盘收盘，主力合约多数上涨。涨幅方面，LPG涨近3%，低硫燃油、丁二烯胶涨超2%，沥青、丙烯、聚丙烯、燃油、短纤等涨超1%；跌幅方面，纸浆、菜粕跌超1%，豆粕、豆二、焦煤、白糖、葵油等小幅下跌。",
+        "publishedAt": "2026-12-22 23:00:05",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612223961368481.html",
+        "url": "https://finance.eastmoney.com/a/202612223961591074.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
@@ -156430,75 +156494,41 @@
         "noticeType": ""
       },
       {
-        "title": "新研股份:关于重整财务投资人限售股份上市流通的提示性公告",
-        "summary": "新研股份(300159)：新研股份:关于重整财务投资人限售股份上市流通的提示性公告",
+        "title": "传奇生物股价延续跌势 最新下跌11.6%",
+        "summary": "12月22日美股盘初，传奇生物股价延续跌势，最新下跌11.6%。",
+        "publishedAt": "2026-12-22 22:40:21",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612223961580270.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "蠡湖股份:关于对外投资暨关联交易进展的公告",
+        "summary": "蠡湖股份(300694)：蠡湖股份:关于对外投资暨关联交易进展的公告",
         "publishedAt": "2026-12-22",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300159/AN202612221832992933.html",
+        "url": "https://data.eastmoney.com/notices/detail/300694/AN202612221832996232.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "新研股份(300159)"
+          "蠡湖股份(300694)"
         ],
         "importance": 1,
-        "noticeType": "限售股份上市流通"
+        "noticeType": "对外项目投资"
       },
       {
-        "title": "航亚科技:2026年12月18日投资者关系活动记录表",
-        "summary": "航亚科技(688510)：航亚科技:2026年12月18日投资者关系活动记录表",
+        "title": "扬帆新材:关于回购公司股份比例达到2%的公告",
+        "summary": "扬帆新材(300637)：扬帆新材:关于回购公司股份比例达到2%的公告",
         "publishedAt": "2026-12-22",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688510/AN202612221832992879.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "航亚科技(688510)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "威胜信息:威胜信息技术股份有限公司2026年12月21日-22日投资者交流会会议纪要",
-        "summary": "威胜信息(688100)：威胜信息:威胜信息技术股份有限公司2026年12月21日-22日投资者交流会会议纪要",
-        "publishedAt": "2026-12-22",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688100/AN202612221832992774.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "威胜信息(688100)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "天岳先进:投资者关系活动记录表(2026-012)",
-        "summary": "天岳先进(688234)：天岳先进:投资者关系活动记录表(2026-012)",
-        "publishedAt": "2026-12-22",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688234/AN202612221832992651.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "天岳先进(688234)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "花园生物:回购股份报告书",
-        "summary": "花园生物(300401)：花园生物:回购股份报告书",
-        "publishedAt": "2026-12-22",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300401/AN202612221832992755.html",
+        "url": "https://data.eastmoney.com/notices/detail/300637/AN202612221832993788.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
@@ -156506,126 +156536,74 @@
           "金融"
         ],
         "tickers": [
-          "花园生物(300401)"
-        ],
-        "importance": 1,
-        "noticeType": "回购报告书"
-      },
-      {
-        "title": "力佳科技:使用闲置自有资金购买理财产品的公告",
-        "summary": "力佳科技(920237)：力佳科技:使用闲置自有资金购买理财产品的公告",
-        "publishedAt": "2026-12-22",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920237/AN202612221832992740.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "力佳科技(920237)"
-        ],
-        "importance": 1,
-        "noticeType": "投资理财"
-      },
-      {
-        "title": "珠海冠宇:2026-010投资者关系活动记录表2026",
-        "summary": "珠海冠宇(688772)：珠海冠宇:2026-010投资者关系活动记录表2026",
-        "publishedAt": "2026-12-22",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688772/AN202612221832990788.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "珠海冠宇(688772)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "晶晨股份:2026-003晶晨半导体(上海)股份有限公司投资者关系活动记录表",
-        "summary": "晶晨股份(688099)：晶晨股份:2026-003晶晨半导体(上海)股份有限公司投资者关系活动记录表",
-        "publishedAt": "2026-12-22",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688099/AN202612221832990297.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "半导体"
-        ],
-        "tickers": [
-          "晶晨股份(688099)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "五新智能:首次回购股份暨回购进展情况公告",
-        "summary": "五新智能(920174)：五新智能:首次回购股份暨回购进展情况公告",
-        "publishedAt": "2026-12-22",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920174/AN202612221832992434.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "五新智能(920174)"
+          "扬帆新材(300637)"
         ],
         "importance": 1,
         "noticeType": "回购进展情况"
       },
       {
-        "title": "ST启设：黄力志等5人持股比例已升至5.10%",
-        "summary": "【ST启设：黄力志等5人持股比例已升至5.10%】12月22日，ST启设公告，公司信息披露义务人黄力志、李瑞兰、苏晓红、黄景明、陈惠仪于2026年6月21日至2026年12月22日期间，通过深圳证券交易所集中竞价交易方式合计增持公司股份886.58万股。本次权益变动前，上述信息披露义务人合计持有公司股份0股；本次权益变动后，合计持有公司股份886.58万股…",
-        "publishedAt": "2026-12-22 18:41:33",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612223961367838.html",
-        "category": "market",
-        "credibility": "公开快讯",
+        "title": "百甲科技:关于部分募投项目延期的公告",
+        "summary": "百甲科技(920057)：百甲科技:关于部分募投项目延期的公告",
+        "publishedAt": "2026-12-22",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920057/AN202612221832990706.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
         "impact": "催化",
-        "themes": [
-          "金融"
+        "themes": [],
+        "tickers": [
+          "百甲科技(920057)"
         ],
-        "tickers": [],
         "importance": 1,
-        "noticeType": ""
+        "noticeType": "变更募集资金投资项目"
       },
       {
-        "title": "贝斯美：拟1亿元至2亿元回购公司股份",
-        "summary": "【贝斯美：拟1亿元至2亿元回购公司股份】贝斯美(300796.SZ)公告称，公司拟使用自有资金或自筹资金以集中竞价方式回购股份，回购资金总额不低于1亿元且不超过2亿元，回购价格不超过8元/股。",
-        "publishedAt": "2026-12-22 18:41:12",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612223961367214.html",
-        "category": "market",
-        "credibility": "公开快讯",
+        "title": "立昂微:投资者关系活动记录表20261222",
+        "summary": "立昂微(605358)：立昂微:投资者关系活动记录表20261222",
+        "publishedAt": "2026-12-22",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/605358/AN202612221832990262.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
         "impact": "催化",
-        "themes": [
-          "金融"
+        "themes": [],
+        "tickers": [
+          "立昂微(605358)"
         ],
-        "tickers": [],
         "importance": 1,
-        "noticeType": ""
+        "noticeType": "调研活动"
       },
       {
-        "title": "源杰科技：签订约24.6亿元大功率激光器芯片订单",
-        "summary": "【源杰科技：签订约24.6亿元大功率激光器芯片订单】源杰科技(688498.SH)公告称，公司近日收到C客户关于大功率激光器芯片产品的采购订单，订单金额约为24.6亿元(不含税)。本次交易属于公司签订日常经营销售订单行为，若订单顺利实施，预计将会对公司经营业绩有积极影响。",
-        "publishedAt": "2026-12-22 18:35:39",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612223961363149.html",
-        "category": "market",
-        "credibility": "公开快讯",
+        "title": "太力科技:投资者关系活动记录表",
+        "summary": "太力科技(301595)：太力科技:投资者关系活动记录表",
+        "publishedAt": "2026-12-22",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301595/AN202612221832978792.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
         "impact": "催化",
-        "themes": [
-          "半导体"
+        "themes": [],
+        "tickers": [
+          "太力科技(301595)"
         ],
-        "tickers": [],
         "importance": 1,
-        "noticeType": ""
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "美新科技:投资者关系活动记录表",
+        "summary": "美新科技(301588)：美新科技:投资者关系活动记录表",
+        "publishedAt": "2026-12-22",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301588/AN202612221832996740.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "美新科技(301588)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
       },
       {
         "title": "美国12月21日SPDR黄金持仓-每日更新(吨)",
@@ -156646,6 +156624,36 @@
       {
         "title": "美国12月18日COMEX黄金库存-每日更新(百盎司)",
         "summary": "美国12月18日COMEX黄金库存-每日更新(百盎司)；公布 218995.62，预期 nan，前值 219015.87。",
+        "publishedAt": "2026-12-22 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月21日iShares白银持仓-每日更新(吨)",
+        "summary": "美国12月21日iShares白银持仓-每日更新(吨)；公布 15618.63，预期 nan，前值 15447.48。",
+        "publishedAt": "2026-12-22 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月21日iShares黄金持仓-每日更新(吨)",
+        "summary": "美国12月21日iShares黄金持仓-每日更新(吨)；公布 459.28，预期 nan，前值 459.28。",
         "publishedAt": "2026-12-22 06:30",
         "source": "百度财经日历",
         "url": "",
@@ -156873,15 +156881,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-22 18:48:53",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 12 条，风险 4 条；主题映射集中在 金融、有色稀土、AI算力。",
+        "generatedAt": "2026-12-22 23:20:15",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 8 条；主题映射集中在 有色稀土、能源、金融。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为冰，总仓位按0%-25%控制。",
               "主线候选：白酒、银行；首看 白酒 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、有色稀土、AI算力；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：有色稀土、能源、金融；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -156912,7 +156920,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-22 18:48:12",
+        "generatedAt": "2026-12-22 23:19:26",
         "summary": "上午情绪分 32，涨停 32 家，跌停 22 家，炸板 28 家，连板 12 家，最高 4 板。",
         "sections": [
           {
@@ -156951,7 +156959,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-22 18:48:12",
+        "generatedAt": "2026-12-22 23:19:26",
         "summary": "市场温度 冰，情绪周期偏退潮/冰点。亏钱效应占优，先防守再进攻",
         "sections": [
           {
@@ -156977,7 +156985,7 @@
               "今日炸板 28 只，追高前先看前排封单和回封质量。",
               "今日跌停 22 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 芯片概念，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：ST启设:关于股东权益变动的提示性公告；ST启设:简式权益变动报告书。",
+              "新闻/公告风险：名家汇:关于累计及重大诉讼、仲裁情况的进展公告(三十)；000056:*ST皇庭问询函。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
