@@ -1,10 +1,12 @@
 {
   "meta": {
     "tradeDate": "2026-12-22",
-    "phase": "盘中快照",
+    "phase": "盘前简报",
     "generatedAt": "2026-12-22 05:41:34",
     "source": "akshare: eastmoney/ths public data",
-    "errors": []
+    "errors": [],
+    "marketGeneratedAt": "2026-12-22 05:41:34",
+    "lastNewsAt": "2026-12-22 14:57:09"
   },
   "indices": [
     {
@@ -161722,10 +161724,10 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-22",
-    "generatedAt": "2026-12-22 05:42:20",
+    "generatedAt": "2026-12-22 14:57:09",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 9 条；主题映射集中在 有色稀土、AI算力、金融。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 7 条，风险 9 条；主题映射集中在 有色稀土、AI算力、能源。",
     "themes": [
       {
         "name": "有色稀土",
@@ -161738,12 +161740,22 @@
         "isFocusBoard": false
       },
       {
-        "name": "金融",
-        "score": 5,
+        "name": "能源",
+        "score": 6,
         "isFocusBoard": false
       },
       {
-        "name": "半导体",
+        "name": "低空经济",
+        "score": 4,
+        "isFocusBoard": false
+      },
+      {
+        "name": "金融",
+        "score": 3,
+        "isFocusBoard": false
+      },
+      {
+        "name": "机器人",
         "score": 2,
         "isFocusBoard": false
       },
@@ -161754,6 +161766,54 @@
       }
     ],
     "items": [
+      {
+        "title": "正元智慧:关于控股股东部分股份解质押的公告",
+        "summary": "正元智慧(300645)：正元智慧:关于控股股东部分股份解质押的公告",
+        "publishedAt": "2026-12-22",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300645/AN202612221832978651.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "正元智慧(300645)"
+        ],
+        "importance": 1,
+        "noticeType": "股份质押、冻结"
+      },
+      {
+        "title": "ST棕榈:关于公开招募重整投资人的公告",
+        "summary": "ST棕榈(002431)：ST棕榈:关于公开招募重整投资人的公告",
+        "publishedAt": "2026-12-22",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002431/AN202612221832978443.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "ST棕榈(002431)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
+      },
+      {
+        "title": "测绘股份:关于公司重大诉讼收到一审民事判决书的公告",
+        "summary": "测绘股份(300826)：测绘股份:关于公司重大诉讼收到一审民事判决书的公告",
+        "publishedAt": "2026-12-22",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300826/AN202612221832966532.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "测绘股份(300826)"
+        ],
+        "importance": 1,
+        "noticeType": "诉讼仲裁"
+      },
       {
         "title": "关于苏州市建筑科学研究院集团股份有限公司要约收购事项的监管工作函",
         "summary": "建研院(603183)：关于苏州市建筑科学研究院集团股份有限公司要约收购事项的监管工作函",
@@ -161819,59 +161879,11 @@
         "noticeType": "增发获准公告"
       },
       {
-        "title": "*ST八钢:新疆八一钢铁股份有限公司2026年度向特定对象发行A股股票募集说明书(注册稿)",
-        "summary": "*ST八钢(600581)：*ST八钢:新疆八一钢铁股份有限公司2026年度向特定对象发行A股股票募集说明书(注册稿)",
-        "publishedAt": "2026-12-22",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600581/AN202612211832958270.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "*ST八钢(600581)"
-        ],
-        "importance": 1,
-        "noticeType": "沪主板再融资募集说明书注册稿"
-      },
-      {
-        "title": "ST易购:关于公司股票存在可能因股价低于面值被终止上市的风险提示公告",
-        "summary": "ST易购(002024)：ST易购:关于公司股票存在可能因股价低于面值被终止上市的风险提示公告",
-        "publishedAt": "2026-12-22",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002024/AN202612211832957542.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST易购(002024)"
-        ],
-        "importance": 1,
-        "noticeType": "终止上市风险提示"
-      },
-      {
-        "title": "*ST宝馨:关于公司控股股东所持公司部分股份司法拍卖流拍的公告",
-        "summary": "*ST宝馨(002514)：*ST宝馨:关于公司控股股东所持公司部分股份司法拍卖流拍的公告",
-        "publishedAt": "2026-12-22",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002514/AN202612211832957541.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "*ST宝馨(002514)"
-        ],
-        "importance": 1,
-        "noticeType": "诉讼仲裁"
-      },
-      {
-        "title": "美股三大指数集体收涨 热门科技股多数上涨",
-        "summary": "【美股三大指数集体收涨 热门科技股多数上涨】美股三大指数集体收涨，道指涨0.45%，纳指涨0.52%，标普500指数涨0.65%。热门科技股多数上涨，谷歌、博通涨超2%，亚马逊、苹果、Meta、微软涨超1%。Anthropic股价收盘下跌4.2%，创12月7日以来最大跌幅。",
-        "publishedAt": "2026-12-22 05:00:35",
+        "title": "印度Sensex指数下跌1%",
+        "summary": "印度Sensex指数下跌1%，至82,440.82点。",
+        "publishedAt": "2026-12-22 14:47:06",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612223960605089.html",
+        "url": "https://finance.eastmoney.com/a/202612223961207349.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
@@ -161881,11 +161893,11 @@
         "noticeType": ""
       },
       {
-        "title": "美元指数21日下跌",
-        "summary": "【美元指数21日下跌】美元指数21日下跌。衡量美元对六种主要货币的美元指数当天下跌0.13%，在汇市尾市收于106.16。截至纽约汇市尾市，1欧元兑换1.07美元，高于前一交易日的1.07美元；1英镑兑换1.28美元，低于前一交易日的1.28美元。1美元兑换161.64日元，低于前一交易日的161.67日元；1美元兑换0.8659瑞士法郎，低于前一交易日的…",
-        "publishedAt": "2026-12-22 04:14:36",
+        "title": "阿里云：正在推进后量子密码迁移",
+        "summary": "【阿里云：正在推进后量子密码迁移】阿里云正在推进后量子密码（Post-Quantum Cryptography，PQC）迁移，这是阿里云未来数年最重要的安全工程之一。这项工程预防的攻击有个共同特点：攻击者可以先保存加密数据，等未来可以被破解的时候再解密数据（Store Now, Decrypt Later），因此有必要从现在起防范密文被截获、在未来被解密的…",
+        "publishedAt": "2026-12-22 14:41:36",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612223960598493.html",
+        "url": "https://finance.eastmoney.com/a/202612223961203237.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
@@ -161893,6 +161905,38 @@
         "tickers": [],
         "importance": 1,
         "noticeType": ""
+      },
+      {
+        "title": "太力科技:投资者关系活动记录表",
+        "summary": "太力科技(301595)：太力科技:投资者关系活动记录表",
+        "publishedAt": "2026-12-22",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301595/AN202612221832978792.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "太力科技(301595)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "莱宝高科:投资者关系活动记录表",
+        "summary": "莱宝高科(002106)：莱宝高科:投资者关系活动记录表",
+        "publishedAt": "2026-12-22",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002106/AN202612221832978793.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "莱宝高科(002106)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
       },
       {
         "title": "建研院:关于江苏瀚启投资有限公司要约收购公司股份的进展公告",
@@ -161945,43 +161989,25 @@
         "noticeType": "股东/实际控制人股份增持"
       },
       {
-        "title": "天创股份:关于对外投资的公告",
-        "summary": "天创股份(603608)：天创股份:关于对外投资的公告",
-        "publishedAt": "2026-12-22",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603608/AN202612211832957152.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "天创股份(603608)"
-        ],
-        "importance": 1,
-        "noticeType": "对外项目投资"
-      },
-      {
-        "title": "广田集团:关于深圳市投资控股有限公司购买公司股份计划的公告",
-        "summary": "广田集团(002482)：广田集团:关于深圳市投资控股有限公司购买公司股份计划的公告",
-        "publishedAt": "2026-12-22",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002482/AN202612211832957003.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "广田集团(002482)"
-        ],
-        "importance": 1,
-        "noticeType": "股东/实际控制人股份增持"
-      },
-      {
-        "title": "多地披露2027年一季度地方债发行计划",
-        "summary": "【多地披露2027年一季度地方债发行计划】为稳经济、促投资，多地已着手筹备新一年度发债工作。记者梳理中国债券信息网数据发现，截至12月20日，天津、甘肃、重庆等十余地已披露2027年一季度地方政府债券发行计划，合计规模近万亿元。",
-        "publishedAt": "2026-12-22 04:05:17",
+        "title": "陕财投等成立沿黄协同投资合伙企业",
+        "summary": "【陕财投等成立沿黄协同投资合伙企业】企查查APP显示，近日，陕西沿黄协同投资合伙企业（有限合伙）成立，经营范围包含：以自有资金从事投资活动；企业管理；企业管理咨询。企查查股权穿透显示，该企业由陕西财金投资管理有限责任公司等共同出资。",
+        "publishedAt": "2026-12-22 14:50:40",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612223960595340.html",
+        "url": "https://finance.eastmoney.com/a/202612223961210395.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "全球货币政策再迎变局 美元强势还能持续多久？",
+        "summary": "【全球货币政策再迎变局 美元强势还能持续多久？】展望2027年，多家机构认为，美联储进一步收紧货币政策的预期短期内仍将支撑美元维持强势。不过，随着全球通胀压力逐步缓解、高利率对美国经济增长的制约逐渐显现，主要经济体货币政策或再度走向分化，全球汇市强弱格局也将面临新的调整。",
+        "publishedAt": "2026-12-22 14:47:49",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612223961205745.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
@@ -161992,7 +162018,7 @@
       },
       {
         "title": "美国12月21日SPDR黄金持仓-每日更新(吨)",
-        "summary": "美国12月21日SPDR黄金持仓-每日更新(吨)；公布 nan，预期 nan，前值 1024.96。",
+        "summary": "美国12月21日SPDR黄金持仓-每日更新(吨)；公布 nan，预期 nan，前值 1039.21。",
         "publishedAt": "2026-12-22 06:30",
         "source": "百度财经日历",
         "url": "",
@@ -162008,7 +162034,7 @@
       },
       {
         "title": "美国12月18日COMEX黄金库存-每日更新(百盎司)",
-        "summary": "美国12月18日COMEX黄金库存-每日更新(百盎司)；公布 nan，预期 nan，前值 219015.87。",
+        "summary": "美国12月18日COMEX黄金库存-每日更新(百盎司)；公布 218995.62，预期 nan，前值 219015.87。",
         "publishedAt": "2026-12-22 06:30",
         "source": "百度财经日历",
         "url": "",
@@ -162018,20 +162044,6 @@
         "themes": [
           "有色稀土"
         ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月21日iShares白银持仓-每日更新(吨)",
-        "summary": "美国12月21日iShares白银持仓-每日更新(吨)；公布 nan，预期 nan，前值 15434.86。",
-        "publishedAt": "2026-12-22 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
         "tickers": [],
         "importance": 2,
         "noticeType": ""
@@ -162258,7 +162270,7 @@
     }
   ],
   "reports": {
-    "active": "noon",
+    "active": "pre-market",
     "marketLevel": "强",
     "emotionCycle": "发酵",
     "positionRule": {
@@ -162271,15 +162283,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-22 05:42:20",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 9 条；主题映射集中在 有色稀土、AI算力、金融。",
+        "generatedAt": "2026-12-22 14:57:09",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 7 条，风险 9 条；主题映射集中在 有色稀土、AI算力、能源。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为强，总仓位按75%-100%控制。",
               "主线候选：人工智能、DeepSeek概念、华为概念；首看 人工智能 的前排承接和中军量能。",
-              "新闻/公告映射主题：有色稀土、AI算力、金融；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：有色稀土、AI算力、能源；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -162375,7 +162387,7 @@
               "今日炸板 31 只，追高前先看前排封单和回封质量。",
               "今日跌停 10 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 人工智能，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：关于苏州市建筑科学研究院集团股份有限公司要约收购事项的监管工作函；华发股份:华发股份关于诉讼、仲裁事项的公告。",
+              "新闻/公告风险：正元智慧:关于控股股东部分股份解质押的公告；ST棕榈:关于公开招募重整投资人的公告。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
