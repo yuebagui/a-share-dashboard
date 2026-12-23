@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-23",
     "phase": "盘后复盘",
-    "generatedAt": "2026-12-23 18:55:34",
+    "generatedAt": "2026-12-23 23:14:44",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -1007,7 +1007,7 @@
       "tags": [
         "化学制品"
       ],
-      "reason": "连续跌停 1，封单 737.4万，开板 3 次"
+      "reason": "连续跌停 1，封单 737.4万，开板 2 次"
     },
     {
       "code": "600877",
@@ -146560,7 +146560,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "冰",
@@ -146730,16 +146731,13 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-23",
-    "generatedAt": "2026-12-23 18:56:13",
+    "generatedAt": "2026-12-23 23:15:32",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
-    "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 9 条；主题映射集中在 金融、有色稀土、能源。",
+    "errors": [
+      "notices: (\"Connection broken: BrokenPipeError(32, 'Broken pipe')\", BrokenPipeError(32, 'Broken pipe'))"
+    ],
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 1 条，风险 2 条；主题映射集中在 有色稀土、能源、低空经济。",
     "themes": [
-      {
-        "name": "金融",
-        "score": 13,
-        "isFocusBoard": false
-      },
       {
         "name": "有色稀土",
         "score": 12,
@@ -146747,276 +146745,55 @@
       },
       {
         "name": "能源",
-        "score": 6,
+        "score": 8,
+        "isFocusBoard": false
+      },
+      {
+        "name": "低空经济",
+        "score": 7,
         "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "*ST康乐:股票交易严重异常波动公告",
-        "summary": "*ST康乐(920575)：*ST康乐:股票交易严重异常波动公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920575/AN202612231833049126.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "*ST康乐(920575)"
-        ],
-        "importance": 1,
-        "noticeType": "股票交易异常波动"
-      },
-      {
-        "title": "ST福能:关于诉讼进展的公告",
-        "summary": "ST福能(300173)：ST福能:关于诉讼进展的公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300173/AN202612231833049620.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST福能(300173)"
-        ],
-        "importance": 1,
-        "noticeType": "诉讼仲裁"
-      },
-      {
-        "title": "ST华铭:关于“华铭定转”本息兑付进展的公告",
-        "summary": "ST华铭(300462)：ST华铭:关于“华铭定转”本息兑付进展的公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300462/AN202612231833049553.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST华铭(300462)"
-        ],
-        "importance": 1,
-        "noticeType": "其他"
-      },
-      {
-        "title": "博达新能:无锡博达新能科技股份有限公司控股股东部分股份补充质押的公告",
-        "summary": "博达新能(300554)：博达新能:无锡博达新能科技股份有限公司控股股东部分股份补充质押的公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300554/AN202612231833049550.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "博达新能(300554)"
-        ],
-        "importance": 1,
-        "noticeType": "股份质押、冻结"
-      },
-      {
-        "title": "朗源股份:关于公司控股股东的普通合伙人暨执行事务合伙人涉及仲裁的公告",
-        "summary": "朗源股份(300175)：朗源股份:关于公司控股股东的普通合伙人暨执行事务合伙人涉及仲裁的公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300175/AN202612231833049555.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "朗源股份(300175)"
-        ],
-        "importance": 1,
-        "noticeType": "诉讼仲裁"
-      },
-      {
-        "title": "*ST赛为:关于股票交易严重异常波动暨退市风险的提示性公告",
-        "summary": "*ST赛为(300044)：*ST赛为:关于股票交易严重异常波动暨退市风险的提示性公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300044/AN202612231833049516.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "*ST赛为(300044)"
-        ],
-        "importance": 1,
-        "noticeType": "股票交易异常波动"
-      },
-      {
-        "title": "ST朗进:北京植德(青岛)律师事务所关于山东朗进科技股份有限公司2026年第六次临时股东会的法律意见书",
-        "summary": "ST朗进(300594)：ST朗进:北京植德(青岛)律师事务所关于山东朗进科技股份有限公司2026年第六次临时股东会的法律意见书",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300594/AN202612231833049371.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST朗进(300594)"
-        ],
-        "importance": 1,
-        "noticeType": "法律意见书"
-      },
-      {
-        "title": "ST朗进:山东朗进科技股份有限公司2026年第六次临时股东会决议公告",
-        "summary": "ST朗进(300594)：ST朗进:山东朗进科技股份有限公司2026年第六次临时股东会决议公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300594/AN202612231833049349.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST朗进(300594)"
-        ],
-        "importance": 1,
-        "noticeType": "股东大会决议公告"
-      },
-      {
-        "title": "2026年前三季度深圳科技保险保费收入5.35亿元 同比增长23%",
-        "summary": "【2026年前三季度深圳科技保险保费收入5.35亿元 同比增长23%】界面新闻记者了解到，今年前三季度，深圳市科技保险保费收入5.35亿元、同比增长23%，为科技活动提供风险保障约6700亿元、同比增长39%，对科技创新的支持作用持续加大。",
-        "publishedAt": "2026-12-23 18:45:08",
+        "title": "国际油价持续下跌",
+        "summary": "【国际油价持续下跌】美油主力合约跌超4%，报80.96美元/桶；布油主力合约跌3.57%，报88.08美元/桶。",
+        "publishedAt": "2026-12-23 23:10:39",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612233962402029.html",
+        "url": "https://finance.eastmoney.com/a/202612233962639131.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "港迪技术:关于公司及子公司使用部分闲置募集资金及募集资金余额以协定存款、通知存款方式存放的公告",
-        "summary": "港迪技术(301633)：港迪技术:关于公司及子公司使用部分闲置募集资金及募集资金余额以协定存款、通知存款方式存放的公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301633/AN202612231833049758.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "港迪技术(301633)"
-        ],
-        "importance": 1,
-        "noticeType": "投资理财"
-      },
-      {
-        "title": "云汉芯城:投资者关系活动记录表",
-        "summary": "云汉芯城(301563)：云汉芯城:投资者关系活动记录表",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301563/AN202612231833049622.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "云汉芯城(301563)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "长江能科:股东增持股份计划公告",
-        "summary": "长江能科(920158)：长江能科:股东增持股份计划公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920158/AN202612231833049369.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "长江能科(920158)"
-        ],
-        "importance": 1,
-        "noticeType": "股东/实际控制人股份增持"
-      },
-      {
-        "title": "惠城环保:关于取得金融机构股票回购贷款承诺函的公告",
-        "summary": "惠城环保(300779)：惠城环保:关于取得金融机构股票回购贷款承诺函的公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300779/AN202612231833049266.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "惠城环保(300779)"
-        ],
-        "importance": 1,
-        "noticeType": "借贷"
-      },
-      {
-        "title": "上海：积极推动超算、智算、量算“三算融合”",
-        "summary": "【上海：积极推动超算、智算、量算“三算融合”】记者12月23日从上海召开的2026量子产业大会上获悉，目前，上海仅量子计算产业相关企业已有百余家，覆盖了从上游装备材料到中游整机，再到下游软件应用链条，也集聚了全国约一半的量子计算整机企业。面向未来，上海将切实做好量子科技和产业培育发展的服务保障，进一步优化创新环境，完善人才、资金、场景等政策，持续完善政策供…",
-        "publishedAt": "2026-12-23 18:42:46",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612233962404623.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
         "themes": [],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "酒钢宏兴：控股股东拟增持1亿至2亿元",
-        "summary": "【酒钢宏兴：控股股东拟增持1亿至2亿元】酒钢宏兴(600307.SH)公告称，公司控股股东酒钢集团计划自公告披露之日起12个月内，通过上交所系统以集中竞价方式增持公司A股股份，增持金额不低于1亿元，不高于2亿元。",
-        "publishedAt": "2026-12-23 18:32:27",
+        "title": "国内部分商品期货夜盘收盘 主力合约多数下跌",
+        "summary": "截至23:00，国内部分商品期货夜盘收盘，主力合约多数下跌。跌幅方面，纯苯、低硫燃油、苯乙烯、燃油、LPG跌超3%，沥青、乙二醇、短纤、丙烯、对二甲苯等跌超2%，瓶片、丁二烯胶跌近2%，聚乙烯、聚丙烯、甲醇、铁矿石、豆一跌超1%；涨幅方面，焦煤涨超3%，焦炭涨近2%，玻璃、螺纹钢、白糖、菜粕、瓦楞原纸等小幅上涨。",
+        "publishedAt": "2026-12-23 23:00:05",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612233962398859.html",
+        "url": "https://finance.eastmoney.com/a/202612233962633726.html",
         "category": "market",
         "credibility": "公开快讯",
-        "impact": "催化",
+        "impact": "风险",
         "themes": [],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "重庆钢铁：A股收盘价首次低于1元",
-        "summary": "【重庆钢铁：A股收盘价首次低于1元】重庆钢铁(601005.SH)公告称，公司A股股票于2026年12月23日收盘价为0.97元/股，首次低于1元。根据相关规定，若连续20个交易日每日收盘价均低于1元，将触及交易类强制退市情形。公司董事长提议回购部分A股股份，董事及高管增持计划尚在实施中。",
-        "publishedAt": "2026-12-23 18:31:48",
+        "title": "平陆运河通航过货量突破500万吨",
+        "summary": "【平陆运河通航过货量突破500万吨】今年9月16日，平陆运河建成通航。记者从平陆运河集团获悉，截至12月23日21时05分，平陆运河累计通航过货量突破500万吨，过闸船舶2200多艘次，旅游客船累计载客超10万人次。",
+        "publishedAt": "2026-12-23 22:46:22",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612233962398497.html",
+        "url": "https://finance.eastmoney.com/a/202612233962615830.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
-          "金融"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "中赋科技：拟6000万元至1.2亿元回购公司股份",
-        "summary": "【中赋科技：拟6000万元至1.2亿元回购公司股份】中赋科技(300692.SZ)公告称，公司拟使用自有资金或自筹资金以集中竞价方式回购股份，资金总额不低于6000万元且不超过1.2亿元，回购价格不超过13.30元/股。回购股份约40%用于股权激励或员工持股计划，60%用于注销并减少注册资本。回购期限为股东会审议通过之日起12个月内。",
-        "publishedAt": "2026-12-23 18:29:41",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612233962398777.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "金融"
+          "低空经济"
         ],
         "tickers": [],
         "importance": 1,
@@ -147036,6 +146813,214 @@
         ],
         "tickers": [],
         "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国截至12月18日当周API汽油库存变动(万桶)",
+        "summary": "美国截至12月18日当周API汽油库存变动(万桶)；公布 405.6，预期 181.0，前值 49.5。",
+        "publishedAt": "2026-12-23 05:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月22日SPDR黄金持仓-每日更新(吨)",
+        "summary": "美国12月22日SPDR黄金持仓-每日更新(吨)；公布 1037.78，预期 nan，前值 1037.78。",
+        "publishedAt": "2026-12-23 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月21日COMEX黄金库存-每日更新(百盎司)",
+        "summary": "美国12月21日COMEX黄金库存-每日更新(百盎司)；公布 218995.62，预期 nan，前值 218995.62。",
+        "publishedAt": "2026-12-23 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月22日iShares黄金持仓-每日更新(吨)",
+        "summary": "美国12月22日iShares黄金持仓-每日更新(吨)；公布 459.05，预期 nan，前值 459.28。",
+        "publishedAt": "2026-12-23 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月22日iShares白银持仓-每日更新(吨)",
+        "summary": "美国12月22日iShares白银持仓-每日更新(吨)；公布 15618.63，预期 nan，前值 15618.63。",
+        "publishedAt": "2026-12-23 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "中国12月23日上期所每日仓单变动-铜(吨)",
+        "summary": "中国12月23日上期所每日仓单变动-铜(吨)；公布 -426.0，预期 nan，前值 -1701.0。",
+        "publishedAt": "2026-12-23 15:10",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "中国12月23日上期所每日仓单变动-原油(桶)",
+        "summary": "中国12月23日上期所每日仓单变动-原油(桶)；公布 nan，预期 nan，前值 0.0。",
+        "publishedAt": "2026-12-23 15:10",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "能源"
+        ],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "Anthropic股价上涨9.5% 总市值再次站上2万亿美元",
+        "summary": "Anthropic股价上涨9.5%，报150.961美元/股，总市值报2.00万亿美元。",
+        "publishedAt": "2026-12-23 23:10:17",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612233962638945.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "中性",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "伊朗称一船只在霍尔木兹海峡以东海域触雷起火",
+        "summary": "【伊朗称一船只在霍尔木兹海峡以东海域触雷起火】当地时间23日，伊朗海军表示，当天下午，一艘载有天然气的船只在霍尔木兹海峡以东海域（阿曼湾入口处）附近触雷起火。",
+        "publishedAt": "2026-12-23 23:07:08",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612233962636930.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "中性",
+        "themes": [
+          "能源"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "天融信：公司已做好后量子密码业务布局",
+        "summary": "【天融信：公司已做好后量子密码业务布局】天融信(002212)12月23日接受机构调研时表示，公司在密码安全领域主要布局两条互补路径：一是自2016年起推进的量子通信应用，二是后量子密码的研究和导入。",
+        "publishedAt": "2026-12-23 23:05:44",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612233962639479.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "中性",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "法国总统府表示：总统选举首轮投票将于4月11日举行 第二轮投票将于4月25日举行",
+        "summary": "法国总统府表示，总统选举首轮投票将于4月11日举行，第二轮投票将于4月25日举行。",
+        "publishedAt": "2026-12-23 23:05:32",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612233962637250.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "中性",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "南非主要股指涨幅扩大至1%",
+        "summary": "南非主要股指涨幅扩大至1%。",
+        "publishedAt": "2026-12-23 23:01:28",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612233962636378.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "中性",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "美国11月新建住宅销量折合年率562,000套 预估为650,000套",
+        "summary": "美国11月新建住宅销量折合年率562,000套，预估为650,000套。",
+        "publishedAt": "2026-12-23 23:00:23",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612233962636492.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "中性",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "Anthropic股价上涨6.8% 报147.225美元/股 总市值报1.95万亿美元",
+        "summary": "Anthropic股价上涨6.8%，报147.225美元/股，总市值报1.95万亿美元。",
+        "publishedAt": "2026-12-23 22:55:14",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612233962631219.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "中性",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
         "noticeType": ""
       }
     ]
@@ -147182,15 +147167,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-23 18:56:13",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 9 条；主题映射集中在 金融、有色稀土、能源。",
+        "generatedAt": "2026-12-23 23:15:32",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 1 条，风险 2 条；主题映射集中在 有色稀土、能源、低空经济。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为冰，总仓位按0%-25%控制。",
               "主线候选：银行；首看 银行 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、有色稀土、能源；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：有色稀土、能源、低空经济；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -147221,7 +147206,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-23 18:55:34",
+        "generatedAt": "2026-12-23 23:14:44",
         "summary": "上午情绪分 20，涨停 32 家，跌停 24 家，炸板 18 家，连板 5 家，最高 5 板。",
         "sections": [
           {
@@ -147260,7 +147245,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-23 18:55:34",
+        "generatedAt": "2026-12-23 23:14:44",
         "summary": "市场温度 冰，情绪周期偏退潮/冰点。亏钱效应占优，先防守再进攻",
         "sections": [
           {
@@ -147286,7 +147271,7 @@
               "今日炸板 18 只，追高前先看前排封单和回封质量。",
               "今日跌停 24 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 芯片概念，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：*ST康乐:股票交易严重异常波动公告；ST福能:关于诉讼进展的公告。",
+              "新闻/公告风险：国际油价持续下跌；国内部分商品期货夜盘收盘 主力合约多数下跌。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
