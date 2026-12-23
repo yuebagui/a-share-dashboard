@@ -1,10 +1,12 @@
 {
   "meta": {
     "tradeDate": "2026-12-23",
-    "phase": "盘中快照",
+    "phase": "盘前简报",
     "generatedAt": "2026-12-23 03:56:12",
     "source": "akshare: eastmoney/ths public data",
-    "errors": []
+    "errors": [],
+    "marketGeneratedAt": "2026-12-23 03:56:12",
+    "lastNewsAt": "2026-12-23 14:26:02"
   },
   "indices": [
     {
@@ -156336,160 +156338,110 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-23",
-    "generatedAt": "2026-12-23 03:56:43",
+    "generatedAt": "2026-12-23 14:26:02",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
-    "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 7 条，风险 8 条；主题映射集中在 能源、有色稀土、金融。",
+    "errors": [
+      "notices: Expecting value: line 1 column 1 (char 0)"
+    ],
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 3 条，风险 3 条；主题映射集中在 有色稀土、能源、AI算力。",
     "themes": [
-      {
-        "name": "能源",
-        "score": 14,
-        "isFocusBoard": false
-      },
       {
         "name": "有色稀土",
         "score": 12,
         "isFocusBoard": false
       },
       {
-        "name": "金融",
+        "name": "能源",
         "score": 9,
         "isFocusBoard": false
       },
       {
         "name": "AI算力",
-        "score": 3,
+        "score": 7,
+        "isFocusBoard": false
+      },
+      {
+        "name": "汽车链",
+        "score": 6,
+        "isFocusBoard": false
+      },
+      {
+        "name": "新能源",
+        "score": 5,
         "isFocusBoard": false
       },
       {
         "name": "医药",
         "score": 2,
         "isFocusBoard": false
+      },
+      {
+        "name": "金融",
+        "score": 2,
+        "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "山鹰国际:关于股票交易异常波动的公告",
-        "summary": "山鹰国际(600567)：山鹰国际:关于股票交易异常波动的公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600567/AN202612221833001139.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "山鹰国际(600567)"
-        ],
-        "importance": 1,
-        "noticeType": "股票交易异常波动"
-      },
-      {
-        "title": "山鹰国际:关于公司股票存在可能因股价低于1元而终止上市的第五次风险提示公告",
-        "summary": "山鹰国际(600567)：山鹰国际:关于公司股票存在可能因股价低于1元而终止上市的第五次风险提示公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600567/AN202612221833001138.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "山鹰国际(600567)"
-        ],
-        "importance": 1,
-        "noticeType": "终止上市风险提示"
-      },
-      {
-        "title": "*ST利达:柯利达关于重大诉讼的进展公告",
-        "summary": "*ST利达(603828)：*ST利达:柯利达关于重大诉讼的进展公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603828/AN202612221832997934.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "*ST利达(603828)"
-        ],
-        "importance": 1,
-        "noticeType": "诉讼仲裁"
-      },
-      {
-        "title": "金科股份:关于公司股票将被终止上市暨停牌的风险提示公告",
-        "summary": "金科股份(000656)：金科股份:关于公司股票将被终止上市暨停牌的风险提示公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000656/AN202612221832997402.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "金科股份(000656)"
-        ],
-        "importance": 1,
-        "noticeType": "终止上市风险提示"
-      },
-      {
-        "title": "金科股份:关于公司股东所持股份被司法拍卖的结果公告",
-        "summary": "金科股份(000656)：金科股份:关于公司股东所持股份被司法拍卖的结果公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000656/AN202612221832997401.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "金科股份(000656)"
-        ],
-        "importance": 1,
-        "noticeType": "诉讼仲裁"
-      },
-      {
-        "title": "粤宏远Ａ:股票交易异常波动公告",
-        "summary": "粤宏远A(000573)：粤宏远Ａ:股票交易异常波动公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000573/AN202612221832996750.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "粤宏远A(000573)"
-        ],
-        "importance": 1,
-        "noticeType": "股票交易异常波动"
-      },
-      {
-        "title": "ST龙韵:上海龙韵文创科技集团股份有限公司关于全资子公司为全资子公司提供担保的公告",
-        "summary": "ST龙韵(603729)：ST龙韵:上海龙韵文创科技集团股份有限公司关于全资子公司为全资子公司提供担保的公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603729/AN202612221832996435.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST龙韵(603729)"
-        ],
-        "importance": 1,
-        "noticeType": "提供/对外担保公告"
-      },
-      {
-        "title": "峰值不是终点：联合国称厄尔尼诺或于明年1月见顶 汇丰警告亚洲粮价风险难消",
-        "summary": "【峰值不是终点：联合国称厄尔尼诺或于明年1月见顶 汇丰警告亚洲粮价风险难消】厄尔尼诺即将达到峰值，带来的冲击却远未结束。汇丰认为，通胀上升最猛烈的阶段或许已经过去，但大米减产仍可能推高亚洲粮价；加上能源成本居高不下，各国央行明年或仍需保持谨慎。",
-        "publishedAt": "2026-12-23 02:20:26",
+        "title": "“汽车关键功能必须保留实体操纵件” 汽车强制性国家标准发布 自2027年7月1日起正式实施",
+        "summary": "【“汽车关键功能必须保留实体操纵件” 汽车强制性国家标准发布 自2027年7月1日起正式实施】记者今天了解到，市场监管总局批准发布《汽车操纵件、指示器及信号装置的标志》强制性国家标准，将自2027年7月1日起正式实施。",
+        "publishedAt": "2026-12-23 14:22:12",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612233961622132.html",
+        "url": "https://finance.eastmoney.com/a/202612233962243095.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
         "themes": [
+          "汽车链"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "AI智能体给哲学家发“求职信”续命 评估机构警告人类已无法全面监控",
+        "summary": "【AI智能体给哲学家发“求职信”续命 评估机构警告人类已无法全面监控】美国非营利研究机构METR于22日发布报告说，该机构研究人员在进驻人工智能公司Anthropic开展数月评估后发现，随着企业内部部署的AI智能体数量不断增加，人类已经难以全面监控它们的活动，现有安全机制也存在被绕过的风险。与此同时，AI智能体被发现正在自主给一些研究人员发邮件，寻求工作、…",
+        "publishedAt": "2026-12-23 14:02:53",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612233962231718.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "AI算力"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "促进新技术规范应用 汽车强制性国家标准发布",
+        "summary": "【促进新技术规范应用 汽车强制性国家标准发布】市场监管总局批准发布《汽车操纵件、指示器及信号装置的标志》强制性国家标准，将自2027年7月1日起正式实施。该标准由工业和信息化部归口，适用于M、N类汽车，规范车辆操纵件、指示器和信号装置标志的样式、位置及颜色要求。转向灯状态、电池剩余电量、系统故障提示等信息均可通过相关标志传递。",
+        "publishedAt": "2026-12-23 14:01:57",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612233962233961.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "新能源",
+          "汽车链"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "王石名下深石资本、星星充电等在北京成立新能源投资基金 出资额约1亿",
+        "summary": "【王石名下深石资本、星星充电等在北京成立新能源投资基金 出资额约1亿】天眼查App显示，近日，深石星星（北京）新能源投资基金合伙企业（有限合伙）成立，执行事务合伙人为深石（北京）私募基金管理有限公司，出资额约1亿人民币，经营范围为私募股权投资基金管理、创业投资基金管理服务。",
+        "publishedAt": "2026-12-23 14:15:02",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612233962239083.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [
+          "新能源",
           "能源"
         ],
         "tickers": [],
@@ -156497,115 +156449,30 @@
         "noticeType": ""
       },
       {
-        "title": "朗高科技:与投资者保护相关的承诺",
-        "summary": "朗高科技(301685)：朗高科技:与投资者保护相关的承诺",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301685/AN202612221832996733.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "朗高科技(301685)"
-        ],
-        "importance": 1,
-        "noticeType": "其他"
-      },
-      {
-        "title": "朗高科技:落实投资者关系管理相关规定的安排、股利分配决策程序、股东投票机制建立情况",
-        "summary": "朗高科技(301685)：朗高科技:落实投资者关系管理相关规定的安排、股利分配决策程序、股东投票机制建立情况",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301685/AN202612221832996716.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "朗高科技(301685)"
-        ],
-        "importance": 1,
-        "noticeType": "其他"
-      },
-      {
-        "title": "艾芬达:关于部分募集资金投资项目延期的公告",
-        "summary": "艾芬达(301575)：艾芬达:关于部分募集资金投资项目延期的公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301575/AN202612221832996741.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "艾芬达(301575)"
-        ],
-        "importance": 1,
-        "noticeType": "变更募集资金投资项目"
-      },
-      {
-        "title": "新能股份:关于子公司投资建设调相机的公告",
-        "summary": "新能股份(000595)：新能股份:关于子公司投资建设调相机的公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000595/AN202612221832996758.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "新能股份(000595)"
-        ],
-        "importance": 1,
-        "noticeType": "其他"
-      },
-      {
-        "title": "艾芬达:浙商证券股份有限公司关于江西艾芬达暖通科技股份有限公司部分募集资金投资项目延期的核查意见",
-        "summary": "艾芬达(301575)：艾芬达:浙商证券股份有限公司关于江西艾芬达暖通科技股份有限公司部分募集资金投资项目延期的核查意见",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301575/AN202612221832996754.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "艾芬达(301575)"
-        ],
-        "importance": 1,
-        "noticeType": "保荐/核查意见"
-      },
-      {
-        "title": "OpenAI为ChatGPT新增金融服务功能",
-        "summary": "【OpenAI为ChatGPT新增金融服务功能】OpenAI表示，已对ChatGPT进行升级，为金融机构提供更丰富的分析工具和数据。公司表示，GPT-6.3 Astra具备更强的金融推理能力，能够筛查金融文件和财报电话会议文字记录。OpenAI新增了两个金融数据集，提供一致预期、非上市公司概况及其他信息，银行、资产管理公司和投资机构均可使用上述新功能，现有…",
-        "publishedAt": "2026-12-23 03:25:06",
+        "title": "沪深两市成交额突破1万亿元 较上一个交易日此时缩量近1500亿元",
+        "summary": "沪深两市成交额突破1万亿元，较上一个交易日此时缩量近1500亿元。",
+        "publishedAt": "2026-12-23 14:06:37",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612233961632815.html",
+        "url": "https://finance.eastmoney.com/a/202612233962235041.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
-        "themes": [
-          "AI算力",
-          "金融"
-        ],
+        "themes": [],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "美联储周二隔夜逆回购协议（RRP）使用规模为2.62亿美元",
-        "summary": "美联储周二隔夜逆回购协议（RRP）使用规模为2.62亿美元。",
-        "publishedAt": "2026-12-23 02:16:53",
+        "title": "千禧年数学难题的价值到底是什么？尚未被AI攻克的是哪三个？",
+        "summary": "【千禧年数学难题的价值到底是什么？尚未被AI攻克的是哪三个？】今年9月以来，千禧年数学难题迎来一波密集突破。世纪之初被提出的千禧年七大问题中除一项由人类解决外，其余三项猜想均被AI攻克。对于剩下的三个尚未完全解决的千禧年难题，北京大学讲席教授袁新意表示，它们或许很快迎来突破，也可能还要漫长等待，这一轮数学重大进展密集发生在短短数月内，基础理论的发展走向难以…",
+        "publishedAt": "2026-12-23 13:58:15",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612233961629297.html",
+        "url": "https://finance.eastmoney.com/a/202612233962230480.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
-          "金融"
+          "AI算力"
         ],
         "tickers": [],
         "importance": 1,
@@ -156613,7 +156480,7 @@
       },
       {
         "title": "美国截至12月18日当周API原油库存变动(万桶)",
-        "summary": "美国截至12月18日当周API原油库存变动(万桶)；公布 nan，预期 -26.0，前值 -143.2。",
+        "summary": "美国截至12月18日当周API原油库存变动(万桶)；公布 248.4，预期 -26.0，前值 -143.2。",
         "publishedAt": "2026-12-23 05:30",
         "source": "百度财经日历",
         "url": "",
@@ -156629,7 +156496,7 @@
       },
       {
         "title": "美国截至12月18日当周API汽油库存变动(万桶)",
-        "summary": "美国截至12月18日当周API汽油库存变动(万桶)；公布 nan，预期 181.0，前值 49.5。",
+        "summary": "美国截至12月18日当周API汽油库存变动(万桶)；公布 405.6，预期 181.0，前值 49.5。",
         "publishedAt": "2026-12-23 05:30",
         "source": "百度财经日历",
         "url": "",
@@ -156655,6 +156522,142 @@
         ],
         "tickers": [],
         "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月21日COMEX黄金库存-每日更新(百盎司)",
+        "summary": "美国12月21日COMEX黄金库存-每日更新(百盎司)；公布 218995.62，预期 nan，前值 218995.62。",
+        "publishedAt": "2026-12-23 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月22日iShares黄金持仓-每日更新(吨)",
+        "summary": "美国12月22日iShares黄金持仓-每日更新(吨)；公布 459.05，预期 nan，前值 459.28。",
+        "publishedAt": "2026-12-23 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月22日iShares白银持仓-每日更新(吨)",
+        "summary": "美国12月22日iShares白银持仓-每日更新(吨)；公布 15618.63，预期 nan，前值 15618.63。",
+        "publishedAt": "2026-12-23 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "中国12月23日上期所每日仓单变动-铜(吨)",
+        "summary": "中国12月23日上期所每日仓单变动-铜(吨)；公布 nan，预期 nan，前值 -1701.0。",
+        "publishedAt": "2026-12-23 15:10",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "中国12月23日上期所每日仓单变动-原油(桶)",
+        "summary": "中国12月23日上期所每日仓单变动-原油(桶)；公布 nan，预期 nan，前值 0.0。",
+        "publishedAt": "2026-12-23 15:10",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "能源"
+        ],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "日本政府将2027财年实际增长预测从7月的1.1%上调至1.4%",
+        "summary": "日本政府将2027财年实际增长预测从7月的1.1%上调至1.4%；预计下调食品销售税将在2027财年使消费者通胀率降低1.5个百分点。",
+        "publishedAt": "2026-12-23 14:19:10",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612233962242645.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "中性",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "国家医疗保障局办公室印发《创新药等新上市药品首发价格挂网操作指引（试行）》",
+        "summary": "国家医疗保障局办公室印发《创新药等新上市药品首发价格挂网操作指引（试行）》。",
+        "publishedAt": "2026-12-23 14:18:55",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612233962242556.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "中性",
+        "themes": [
+          "医药"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "史玉柱在巨人网络之外新设“巨好游” 母公司半年营收超百亿元",
+        "summary": "【史玉柱在巨人网络之外新设“巨好游” 母公司半年营收超百亿元】12月21日，64岁的巨人网络董事长史玉柱旗下多了一家新公司，名叫“巨好游”，注册资本4500万元。巨好游的经营范围里有机械设备租赁、特种设备出租，却不见“游戏”二字。",
+        "publishedAt": "2026-12-23 14:18:51",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612233962239885.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "中性",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "北证50指数跌幅扩大至3%",
+        "summary": "北证50指数跌幅扩大至3%，现报780.492点。",
+        "publishedAt": "2026-12-23 14:13:01",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612233962237461.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "中性",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
         "noticeType": ""
       }
     ]
@@ -156858,7 +156861,7 @@
     }
   ],
   "reports": {
-    "active": "noon",
+    "active": "pre-market",
     "marketLevel": "冰",
     "emotionCycle": "退潮/冰点",
     "positionRule": {
@@ -156871,15 +156874,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-23 03:56:43",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 7 条，风险 8 条；主题映射集中在 能源、有色稀土、金融。",
+        "generatedAt": "2026-12-23 14:26:02",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 3 条，风险 3 条；主题映射集中在 有色稀土、能源、AI算力。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为冰，总仓位按0%-25%控制。",
               "主线候选：白酒、银行；首看 白酒 的前排承接和中军量能。",
-              "新闻/公告映射主题：能源、有色稀土、金融；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：有色稀土、能源、AI算力；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -156975,7 +156978,7 @@
               "今日炸板 28 只，追高前先看前排封单和回封质量。",
               "今日跌停 22 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 芯片概念，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：山鹰国际:关于股票交易异常波动的公告；山鹰国际:关于公司股票存在可能因股价低于1元而终止上市的第五次风险提示公告。",
+              "新闻/公告风险：“汽车关键功能必须保留实体操纵件” 汽车强制性国家标准发布 自2027年7月1日起正式实施；AI智能体给哲学家发“求职信”续命 评估机构警告人类已无法全面监控。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
