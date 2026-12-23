@@ -1,8 +1,8 @@
 {
   "meta": {
-    "tradeDate": "2026-12-23",
-    "phase": "盘后复盘",
-    "generatedAt": "2026-12-23 23:39:54",
+    "tradeDate": "2026-12-24",
+    "phase": "盘中快照",
+    "generatedAt": "2026-12-24 03:31:06",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -146730,181 +146730,61 @@
     ]
   },
   "newsBrief": {
-    "tradeDate": "2026-12-23",
-    "generatedAt": "2026-12-23 23:40:43",
+    "tradeDate": "2026-12-24",
+    "generatedAt": "2026-12-24 03:31:30",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 1 条，风险 13 条；主题映射集中在 有色稀土、能源、金融。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 9 条；主题映射集中在 金融、有色稀土、AI算力。",
     "themes": [
       {
+        "name": "金融",
+        "score": 17,
+        "isFocusBoard": false
+      },
+      {
         "name": "有色稀土",
-        "score": 12,
+        "score": 14,
+        "isFocusBoard": false
+      },
+      {
+        "name": "AI算力",
+        "score": 5,
         "isFocusBoard": false
       },
       {
         "name": "能源",
-        "score": 10,
+        "score": 5,
         "isFocusBoard": false
       },
       {
-        "name": "金融",
-        "score": 6,
+        "name": "半导体",
+        "score": 3,
         "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "*ST香雪:关于重整计划资本公积转增股本事项实施的公告",
-        "summary": "*ST香雪(300147)：*ST香雪:关于重整计划资本公积转增股本事项实施的公告",
-        "publishedAt": "2026-12-23",
+        "title": "日联科技:日联科技集团股份有限公司关于发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函回复(修订稿)",
+        "summary": "日联科技(688531)：日联科技:日联科技集团股份有限公司关于发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函回复(修订稿)",
+        "publishedAt": "2026-12-24",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300147/AN202612231833051994.html",
+        "url": "https://data.eastmoney.com/notices/detail/688531/AN202612231833054757.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "*ST香雪(300147)"
-        ],
-        "importance": 1,
-        "noticeType": "分配方案实施"
-      },
-      {
-        "title": "*ST康乐:股票交易严重异常波动公告",
-        "summary": "*ST康乐(920575)：*ST康乐:股票交易严重异常波动公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920575/AN202612231833049126.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "*ST康乐(920575)"
-        ],
-        "importance": 1,
-        "noticeType": "股票交易异常波动"
-      },
-      {
-        "title": "300123:ST亚光问询函",
-        "summary": "ST亚光(300123)：300123:ST亚光问询函",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300123/AN202612231833056455.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST亚光(300123)"
-        ],
-        "importance": 1,
-        "noticeType": "问询函"
-      },
-      {
-        "title": "ST华谊:第七届董事会第4次会议决议公告",
-        "summary": "ST华谊(300027)：ST华谊:第七届董事会第4次会议决议公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300027/AN202612231833053522.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST华谊(300027)"
-        ],
-        "importance": 1,
-        "noticeType": "董事会决议公告"
-      },
-      {
-        "title": "ST华谊:关于签署《片单合作协议》的公告",
-        "summary": "ST华谊(300027)：ST华谊:关于签署《片单合作协议》的公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300027/AN202612231833053504.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST华谊(300027)"
-        ],
-        "importance": 1,
-        "noticeType": "签订协议"
-      },
-      {
-        "title": "ST亚光:第六届董事会第七次会议决议公告",
-        "summary": "ST亚光(300123)：ST亚光:第六届董事会第七次会议决议公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300123/AN202612231833052812.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST亚光(300123)"
-        ],
-        "importance": 1,
-        "noticeType": "董事会决议公告"
-      },
-      {
-        "title": "ST亚光:关于全资子公司出售部分资产的公告",
-        "summary": "ST亚光(300123)：ST亚光:关于全资子公司出售部分资产的公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300123/AN202612231833052800.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST亚光(300123)"
-        ],
-        "importance": 1,
-        "noticeType": "收购出售资产/股权"
-      },
-      {
-        "title": "*ST香雪:中信证券股份有限公司关于对广州市香雪制药股份有限公司调整资本公积转增股本除权参考价格的计算公式的专项意见",
-        "summary": "*ST香雪(300147)：*ST香雪:中信证券股份有限公司关于对广州市香雪制药股份有限公司调整资本公积转增股本除权参考价格的计算公式的专项意见",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300147/AN202612231833052051.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "*ST香雪(300147)"
-        ],
-        "importance": 1,
-        "noticeType": "保荐/核查意见"
-      },
-      {
-        "title": "*ST香雪:关于重整计划资本公积转增股本除权事项的公告",
-        "summary": "*ST香雪(300147)：*ST香雪:关于重整计划资本公积转增股本除权事项的公告",
-        "publishedAt": "2026-12-23",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300147/AN202612231833052049.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "*ST香雪(300147)"
+          "日联科技(688531)"
         ],
         "importance": 1,
         "noticeType": "其他"
       },
       {
-        "title": "*ST香雪:万联证券股份有限公司关于对广州市香雪制药股份有限公司调整资本公积转增股本除权参考价格的计算公式的专项意见",
-        "summary": "*ST香雪(300147)：*ST香雪:万联证券股份有限公司关于对广州市香雪制药股份有限公司调整资本公积转增股本除权参考价格的计算公式的专项意见",
-        "publishedAt": "2026-12-23",
+        "title": "日联科技:国泰海通证券股份有限公司关于日联科技集团股份有限公司发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函回复之核查意见",
+        "summary": "日联科技(688531)：日联科技:国泰海通证券股份有限公司关于日联科技集团股份有限公司发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函回复之核查意见",
+        "publishedAt": "2026-12-24",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300147/AN202612231833051980.html",
+        "url": "https://data.eastmoney.com/notices/detail/688531/AN202612231833054755.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
@@ -146912,131 +146792,267 @@
           "金融"
         ],
         "tickers": [
-          "*ST香雪(300147)"
+          "日联科技(688531)"
         ],
         "importance": 1,
-        "noticeType": "保荐/核查意见"
+        "noticeType": "其他"
       },
       {
-        "title": "*ST香雪:关于公司股价向下除权的风险提示公告",
-        "summary": "*ST香雪(300147)：*ST香雪:关于公司股价向下除权的风险提示公告",
-        "publishedAt": "2026-12-23",
+        "title": "日联科技:金证(上海)资产评估有限公司关于上海证券交易所《关于日联科技集团股份有限公司关于发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函》之回复(修订稿)",
+        "summary": "日联科技(688531)：日联科技:金证(上海)资产评估有限公司关于上海证券交易所《关于日联科技集团股份有限公司关于发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函》之回复(修订稿)",
+        "publishedAt": "2026-12-24",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300147/AN202612231833051990.html",
+        "url": "https://data.eastmoney.com/notices/detail/688531/AN202612231833054752.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "日联科技(688531)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
+      },
+      {
+        "title": "日联科技:天健会计师关于日联科技发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函中有关财务事项的说明",
+        "summary": "日联科技(688531)：日联科技:天健会计师关于日联科技发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函中有关财务事项的说明",
+        "publishedAt": "2026-12-24",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688531/AN202612231833054746.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "*ST香雪(300147)"
+          "日联科技(688531)"
         ],
         "importance": 1,
-        "noticeType": "其它风险提示公告"
+        "noticeType": "其他"
       },
       {
-        "title": "国际油价持续下跌",
-        "summary": "【国际油价持续下跌】美油主力合约跌超4%，报80.96美元/桶；布油主力合约跌3.57%，报88.08美元/桶。",
-        "publishedAt": "2026-12-23 23:10:39",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612233962639131.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "国内部分商品期货夜盘收盘 主力合约多数下跌",
-        "summary": "截至23:00，国内部分商品期货夜盘收盘，主力合约多数下跌。跌幅方面，纯苯、低硫燃油、苯乙烯、燃油、LPG跌超3%，沥青、乙二醇、短纤、丙烯、对二甲苯等跌超2%，瓶片、丁二烯胶跌近2%，聚乙烯、聚丙烯、甲醇、铁矿石、豆一跌超1%；涨幅方面，焦煤涨超3%，焦炭涨近2%，玻璃、螺纹钢、白糖、菜粕、瓦楞原纸等小幅上涨。",
-        "publishedAt": "2026-12-23 23:00:05",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612233962633726.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "华灿光电:北京市中伦(上海)律师事务所关于中证中小投资者服务中心有限责任公司公开征集京东方华灿光电股份有限公司表决权的法律意见书",
-        "summary": "华灿光电(300323)：华灿光电:北京市中伦(上海)律师事务所关于中证中小投资者服务中心有限责任公司公开征集京东方华灿光电股份有限公司表决权的法律意见书",
-        "publishedAt": "2026-12-23",
+        "title": "日联科技:关于日联科技集团股份有限公司发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函中有关财务会计问题的专项说明",
+        "summary": "日联科技(688531)：日联科技:关于日联科技集团股份有限公司发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函中有关财务会计问题的专项说明",
+        "publishedAt": "2026-12-24",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300323/AN202612231833052418.html",
+        "url": "https://data.eastmoney.com/notices/detail/688531/AN202612231833054750.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "日联科技(688531)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
+      },
+      {
+        "title": "济高发展:济高发展关于公司及控股子公司部分银行账户被冻结的公告",
+        "summary": "济高发展(600807)：济高发展:济高发展关于公司及控股子公司部分银行账户被冻结的公告",
+        "publishedAt": "2026-12-24",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600807/AN202612231833053973.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "济高发展(600807)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
+      },
+      {
+        "title": "济高发展:济高发展关于实施其他风险警示暨停牌的公告",
+        "summary": "济高发展(600807)：济高发展:济高发展关于实施其他风险警示暨停牌的公告",
+        "publishedAt": "2026-12-24",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600807/AN202612231833053972.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "济高发展(600807)"
+        ],
+        "importance": 1,
+        "noticeType": "停牌公告"
+      },
+      {
+        "title": "三峡新材:湖北三峡新型建材股份有限公司董事会关于本次交易相关主体不存在《上市公司监管指引第7号——上市公司重大资产重组相关股票异常交易监管》第十二条不得参与任何上市公司重大资产重组情形的说明",
+        "summary": "三峡新材(600293)：三峡新材:湖北三峡新型建材股份有限公司董事会关于本次交易相关主体不存在《上市公司监管指引第7号——上市公司重大资产重组相关股票异常交易监管》第十二条不得参与任何上市公司重大资产重组情形的说明",
+        "publishedAt": "2026-12-24",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600293/AN202612231833053837.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "三峡新材(600293)"
+        ],
+        "importance": 1,
+        "noticeType": "专项说明/独立意见"
+      },
+      {
+        "title": "三峡新材:湖北三峡新型建材股份有限公司董事会关于本次交易符合《上市公司监管指引第9号—上市公司筹划和实施重大资产重组的监管要求》第四条规定的说明",
+        "summary": "三峡新材(600293)：三峡新材:湖北三峡新型建材股份有限公司董事会关于本次交易符合《上市公司监管指引第9号—上市公司筹划和实施重大资产重组的监管要求》第四条规定的说明",
+        "publishedAt": "2026-12-24",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600293/AN202612231833053844.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "三峡新材(600293)"
+        ],
+        "importance": 1,
+        "noticeType": "专项说明/独立意见"
+      },
+      {
+        "title": "关于深圳市拓普泰克技术股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导备案报告",
+        "summary": "拓普泰克(A24050)：关于深圳市拓普泰克技术股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导备案报告",
+        "publishedAt": "2026-12-24",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/A24050/AN202612241833057544.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "拓普泰克(A24050)"
+        ],
+        "importance": 1,
+        "noticeType": "辅导企业基本情况"
+      },
+      {
+        "title": "剑桥科技:2024年股票期权激励计划第二个行权期行权结果暨股份上市公告",
+        "summary": "剑桥科技(603083)：剑桥科技:2024年股票期权激励计划第二个行权期行权结果暨股份上市公告",
+        "publishedAt": "2026-12-24",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/603083/AN202612231833054966.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "华灿光电(300323)"
+          "剑桥科技(603083)"
         ],
         "importance": 1,
-        "noticeType": "法律意见书"
+        "noticeType": "股权激励行权结果"
       },
       {
-        "title": "美国截至12月18日当周API原油库存变动(万桶)",
-        "summary": "美国截至12月18日当周API原油库存变动(万桶)；公布 248.4，预期 -26.0，前值 -143.2。",
-        "publishedAt": "2026-12-23 05:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
+        "title": "成都先导:成都先导药物开发股份有限公司关于签署日常经营合同的公告",
+        "summary": "成都先导(688222)：成都先导:成都先导药物开发股份有限公司关于签署日常经营合同的公告",
+        "publishedAt": "2026-12-24",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688222/AN202612231833054336.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "成都先导(688222)"
+        ],
+        "importance": 1,
+        "noticeType": "重大合同"
+      },
+      {
+        "title": "逾20家A股PCB企业千亿元扩产 行业景气度分化显著",
+        "summary": "【逾20家A股PCB企业千亿元扩产 行业景气度分化显著】受AI算力需求驱动，今年以来高端PCB（印制电路板）景气度持续向好，头部企业纷纷扩产。记者近日在江西采访了解到，与高端市场形成反差的是，生产中低端PCB产品的企业正面临“有订单、缺材料”的困境，部分企业开工率回落至五成左右。",
+        "publishedAt": "2026-12-24 03:15:55",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612243962678372.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
         "themes": [
-          "能源"
+          "AI算力"
         ],
         "tickers": [],
-        "importance": 2,
+        "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "美国截至12月18日当周API汽油库存变动(万桶)",
-        "summary": "美国截至12月18日当周API汽油库存变动(万桶)；公布 405.6，预期 181.0，前值 49.5。",
-        "publishedAt": "2026-12-23 05:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
+        "title": "高盛将收购美国金瑞基金旗下主题ETF 进一步扩充产品阵容",
+        "summary": "【高盛将收购美国金瑞基金旗下主题ETF 进一步扩充产品阵容】根据一份新闻稿，高盛集团将收购美国金瑞基金(KraneShares)投资顾问业务旗下的一系列主题ETF。新闻稿未透露具体涉及哪些基金。“这项交易将为高盛资产管理规模达1460亿美元的ETF平台增添投资于全球增长主题和新兴技术的ETF，”金瑞在新闻稿中表示。根据新闻稿，作为交易的一部分，金瑞部分员工…",
+        "publishedAt": "2026-12-24 02:51:57",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612243962680445.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
         "themes": [],
         "tickers": [],
-        "importance": 2,
+        "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "美国12月22日SPDR黄金持仓-每日更新(吨)",
-        "summary": "美国12月22日SPDR黄金持仓-每日更新(吨)；公布 1037.78，预期 nan，前值 1037.78。",
-        "publishedAt": "2026-12-23 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
+        "title": "加拿大央行不再预计通胀将在2026年继续上升加拿大央行表示：自10月货币政策报告发布以来 近期通胀前景有所改善",
+        "summary": "加拿大央行不再预计通胀将在2026年继续上升。加拿大央行表示，自10月货币政策报告发布以来，近期通胀前景有所改善。",
+        "publishedAt": "2026-12-24 02:31:09",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612243962680251.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [],
         "tickers": [],
-        "importance": 2,
+        "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "美国12月21日COMEX黄金库存-每日更新(百盎司)",
-        "summary": "美国12月21日COMEX黄金库存-每日更新(百盎司)；公布 218995.62，预期 nan，前值 218995.62。",
-        "publishedAt": "2026-12-23 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
+        "title": "美联储周三隔夜逆回购协议（RRP）使用规模为14.15亿美元",
+        "summary": "美联储周三隔夜逆回购协议（RRP）使用规模为14.15亿美元。",
+        "publishedAt": "2026-12-24 02:16:25",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612243962679858.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
         "themes": [
-          "有色稀土"
+          "金融"
         ],
         "tickers": [],
-        "importance": 2,
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "直接撬动投资330亿元 前沿技术正在管网“实战验证”",
+        "summary": "【直接撬动投资330亿元 前沿技术正在管网“实战验证”】国家管网集团牵头的战略基础设施场景，入选国家发展改革委首批标志性重大应用场景。目前量子测量、量子通信、工业世界模型等前沿技术已率先在管网试验场完成真实工况验证，管网调度预测精度达98%。依托场景开放机制，成熟技术正向水利、金融等多领域复制，带动上下游产业投资释放，推动前沿技术从行业试验场走向广阔产业大…",
+        "publishedAt": "2026-12-24 02:02:55",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612243962677990.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "乌拉圭宣布明年1月1日起对中国公民实施免签政策",
+        "summary": "【乌拉圭宣布明年1月1日起对中国公民实施免签政策】乌拉圭政府发布行政决定，宣布自2027年1月1日起，对持有含有芯片的普通护照、以旅游或商务为目的短期赴乌的中国公民实施免签政策。根据该决定，符合免签条件的中国公民可经五个指定口岸入境，最长停留期限为90天，并可申请延长90天。",
+        "publishedAt": "2026-12-24 01:51:41",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612243962677789.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [
+          "半导体"
+        ],
+        "tickers": [],
+        "importance": 1,
         "noticeType": ""
       }
     ]
@@ -147170,7 +147186,7 @@
     }
   ],
   "reports": {
-    "active": "post-market",
+    "active": "noon",
     "marketLevel": "冰",
     "emotionCycle": "退潮/冰点",
     "positionRule": {
@@ -147183,15 +147199,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-23 23:40:43",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 1 条，风险 13 条；主题映射集中在 有色稀土、能源、金融。",
+        "generatedAt": "2026-12-24 03:31:30",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 9 条；主题映射集中在 金融、有色稀土、AI算力。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为冰，总仓位按0%-25%控制。",
               "主线候选：银行；首看 银行 的前排承接和中军量能。",
-              "新闻/公告映射主题：有色稀土、能源、金融；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、有色稀土、AI算力；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -147222,7 +147238,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-23 23:39:54",
+        "generatedAt": "2026-12-24 03:31:06",
         "summary": "上午情绪分 20，涨停 32 家，跌停 24 家，炸板 18 家，连板 5 家，最高 5 板。",
         "sections": [
           {
@@ -147261,7 +147277,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-23 23:39:54",
+        "generatedAt": "2026-12-24 03:31:06",
         "summary": "市场温度 冰，情绪周期偏退潮/冰点。亏钱效应占优，先防守再进攻",
         "sections": [
           {
@@ -147287,7 +147303,7 @@
               "今日炸板 18 只，追高前先看前排封单和回封质量。",
               "今日跌停 24 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 芯片概念，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：*ST香雪:关于重整计划资本公积转增股本事项实施的公告；*ST康乐:股票交易严重异常波动公告。",
+              "新闻/公告风险：日联科技:日联科技集团股份有限公司关于发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函回复(修订稿)；日联科技:国泰海通证券股份有限公司关于日联科技集团股份有限公司发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函回复之核查意见。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
