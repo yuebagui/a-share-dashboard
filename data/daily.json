@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-23",
     "phase": "盘后复盘",
-    "generatedAt": "2026-12-23 23:14:44",
+    "generatedAt": "2026-12-23 23:39:54",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -146731,12 +146731,10 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-23",
-    "generatedAt": "2026-12-23 23:15:32",
+    "generatedAt": "2026-12-23 23:40:43",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
-    "errors": [
-      "notices: (\"Connection broken: BrokenPipeError(32, 'Broken pipe')\", BrokenPipeError(32, 'Broken pipe'))"
-    ],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 1 条，风险 2 条；主题映射集中在 有色稀土、能源、低空经济。",
+    "errors": [],
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 1 条，风险 13 条；主题映射集中在 有色稀土、能源、金融。",
     "themes": [
       {
         "name": "有色稀土",
@@ -146745,16 +146743,196 @@
       },
       {
         "name": "能源",
-        "score": 8,
+        "score": 10,
         "isFocusBoard": false
       },
       {
-        "name": "低空经济",
-        "score": 7,
+        "name": "金融",
+        "score": 6,
         "isFocusBoard": false
       }
     ],
     "items": [
+      {
+        "title": "*ST香雪:关于重整计划资本公积转增股本事项实施的公告",
+        "summary": "*ST香雪(300147)：*ST香雪:关于重整计划资本公积转增股本事项实施的公告",
+        "publishedAt": "2026-12-23",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300147/AN202612231833051994.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST香雪(300147)"
+        ],
+        "importance": 1,
+        "noticeType": "分配方案实施"
+      },
+      {
+        "title": "*ST康乐:股票交易严重异常波动公告",
+        "summary": "*ST康乐(920575)：*ST康乐:股票交易严重异常波动公告",
+        "publishedAt": "2026-12-23",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920575/AN202612231833049126.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST康乐(920575)"
+        ],
+        "importance": 1,
+        "noticeType": "股票交易异常波动"
+      },
+      {
+        "title": "300123:ST亚光问询函",
+        "summary": "ST亚光(300123)：300123:ST亚光问询函",
+        "publishedAt": "2026-12-23",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300123/AN202612231833056455.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "ST亚光(300123)"
+        ],
+        "importance": 1,
+        "noticeType": "问询函"
+      },
+      {
+        "title": "ST华谊:第七届董事会第4次会议决议公告",
+        "summary": "ST华谊(300027)：ST华谊:第七届董事会第4次会议决议公告",
+        "publishedAt": "2026-12-23",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300027/AN202612231833053522.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "ST华谊(300027)"
+        ],
+        "importance": 1,
+        "noticeType": "董事会决议公告"
+      },
+      {
+        "title": "ST华谊:关于签署《片单合作协议》的公告",
+        "summary": "ST华谊(300027)：ST华谊:关于签署《片单合作协议》的公告",
+        "publishedAt": "2026-12-23",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300027/AN202612231833053504.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "ST华谊(300027)"
+        ],
+        "importance": 1,
+        "noticeType": "签订协议"
+      },
+      {
+        "title": "ST亚光:第六届董事会第七次会议决议公告",
+        "summary": "ST亚光(300123)：ST亚光:第六届董事会第七次会议决议公告",
+        "publishedAt": "2026-12-23",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300123/AN202612231833052812.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "ST亚光(300123)"
+        ],
+        "importance": 1,
+        "noticeType": "董事会决议公告"
+      },
+      {
+        "title": "ST亚光:关于全资子公司出售部分资产的公告",
+        "summary": "ST亚光(300123)：ST亚光:关于全资子公司出售部分资产的公告",
+        "publishedAt": "2026-12-23",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300123/AN202612231833052800.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "ST亚光(300123)"
+        ],
+        "importance": 1,
+        "noticeType": "收购出售资产/股权"
+      },
+      {
+        "title": "*ST香雪:中信证券股份有限公司关于对广州市香雪制药股份有限公司调整资本公积转增股本除权参考价格的计算公式的专项意见",
+        "summary": "*ST香雪(300147)：*ST香雪:中信证券股份有限公司关于对广州市香雪制药股份有限公司调整资本公积转增股本除权参考价格的计算公式的专项意见",
+        "publishedAt": "2026-12-23",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300147/AN202612231833052051.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "*ST香雪(300147)"
+        ],
+        "importance": 1,
+        "noticeType": "保荐/核查意见"
+      },
+      {
+        "title": "*ST香雪:关于重整计划资本公积转增股本除权事项的公告",
+        "summary": "*ST香雪(300147)：*ST香雪:关于重整计划资本公积转增股本除权事项的公告",
+        "publishedAt": "2026-12-23",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300147/AN202612231833052049.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST香雪(300147)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
+      },
+      {
+        "title": "*ST香雪:万联证券股份有限公司关于对广州市香雪制药股份有限公司调整资本公积转增股本除权参考价格的计算公式的专项意见",
+        "summary": "*ST香雪(300147)：*ST香雪:万联证券股份有限公司关于对广州市香雪制药股份有限公司调整资本公积转增股本除权参考价格的计算公式的专项意见",
+        "publishedAt": "2026-12-23",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300147/AN202612231833051980.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "*ST香雪(300147)"
+        ],
+        "importance": 1,
+        "noticeType": "保荐/核查意见"
+      },
+      {
+        "title": "*ST香雪:关于公司股价向下除权的风险提示公告",
+        "summary": "*ST香雪(300147)：*ST香雪:关于公司股价向下除权的风险提示公告",
+        "publishedAt": "2026-12-23",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300147/AN202612231833051990.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST香雪(300147)"
+        ],
+        "importance": 1,
+        "noticeType": "其它风险提示公告"
+      },
       {
         "title": "国际油价持续下跌",
         "summary": "【国际油价持续下跌】美油主力合约跌超4%，报80.96美元/桶；布油主力合约跌3.57%，报88.08美元/桶。",
@@ -146784,20 +146962,20 @@
         "noticeType": ""
       },
       {
-        "title": "平陆运河通航过货量突破500万吨",
-        "summary": "【平陆运河通航过货量突破500万吨】今年9月16日，平陆运河建成通航。记者从平陆运河集团获悉，截至12月23日21时05分，平陆运河累计通航过货量突破500万吨，过闸船舶2200多艘次，旅游客船累计载客超10万人次。",
-        "publishedAt": "2026-12-23 22:46:22",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612233962615830.html",
-        "category": "market",
-        "credibility": "公开快讯",
+        "title": "华灿光电:北京市中伦(上海)律师事务所关于中证中小投资者服务中心有限责任公司公开征集京东方华灿光电股份有限公司表决权的法律意见书",
+        "summary": "华灿光电(300323)：华灿光电:北京市中伦(上海)律师事务所关于中证中小投资者服务中心有限责任公司公开征集京东方华灿光电股份有限公司表决权的法律意见书",
+        "publishedAt": "2026-12-23",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300323/AN202612231833052418.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
         "impact": "催化",
-        "themes": [
-          "低空经济"
+        "themes": [],
+        "tickers": [
+          "华灿光电(300323)"
         ],
-        "tickers": [],
         "importance": 1,
-        "noticeType": ""
+        "noticeType": "法律意见书"
       },
       {
         "title": "美国截至12月18日当周API原油库存变动(万桶)",
@@ -146859,168 +147037,6 @@
         ],
         "tickers": [],
         "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月22日iShares黄金持仓-每日更新(吨)",
-        "summary": "美国12月22日iShares黄金持仓-每日更新(吨)；公布 459.05，预期 nan，前值 459.28。",
-        "publishedAt": "2026-12-23 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月22日iShares白银持仓-每日更新(吨)",
-        "summary": "美国12月22日iShares白银持仓-每日更新(吨)；公布 15618.63，预期 nan，前值 15618.63。",
-        "publishedAt": "2026-12-23 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "中国12月23日上期所每日仓单变动-铜(吨)",
-        "summary": "中国12月23日上期所每日仓单变动-铜(吨)；公布 -426.0，预期 nan，前值 -1701.0。",
-        "publishedAt": "2026-12-23 15:10",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "中国12月23日上期所每日仓单变动-原油(桶)",
-        "summary": "中国12月23日上期所每日仓单变动-原油(桶)；公布 nan，预期 nan，前值 0.0。",
-        "publishedAt": "2026-12-23 15:10",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "能源"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "Anthropic股价上涨9.5% 总市值再次站上2万亿美元",
-        "summary": "Anthropic股价上涨9.5%，报150.961美元/股，总市值报2.00万亿美元。",
-        "publishedAt": "2026-12-23 23:10:17",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612233962638945.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "伊朗称一船只在霍尔木兹海峡以东海域触雷起火",
-        "summary": "【伊朗称一船只在霍尔木兹海峡以东海域触雷起火】当地时间23日，伊朗海军表示，当天下午，一艘载有天然气的船只在霍尔木兹海峡以东海域（阿曼湾入口处）附近触雷起火。",
-        "publishedAt": "2026-12-23 23:07:08",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612233962636930.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [
-          "能源"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "天融信：公司已做好后量子密码业务布局",
-        "summary": "【天融信：公司已做好后量子密码业务布局】天融信(002212)12月23日接受机构调研时表示，公司在密码安全领域主要布局两条互补路径：一是自2016年起推进的量子通信应用，二是后量子密码的研究和导入。",
-        "publishedAt": "2026-12-23 23:05:44",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612233962639479.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "法国总统府表示：总统选举首轮投票将于4月11日举行 第二轮投票将于4月25日举行",
-        "summary": "法国总统府表示，总统选举首轮投票将于4月11日举行，第二轮投票将于4月25日举行。",
-        "publishedAt": "2026-12-23 23:05:32",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612233962637250.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "南非主要股指涨幅扩大至1%",
-        "summary": "南非主要股指涨幅扩大至1%。",
-        "publishedAt": "2026-12-23 23:01:28",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612233962636378.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "美国11月新建住宅销量折合年率562,000套 预估为650,000套",
-        "summary": "美国11月新建住宅销量折合年率562,000套，预估为650,000套。",
-        "publishedAt": "2026-12-23 23:00:23",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612233962636492.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "Anthropic股价上涨6.8% 报147.225美元/股 总市值报1.95万亿美元",
-        "summary": "Anthropic股价上涨6.8%，报147.225美元/股，总市值报1.95万亿美元。",
-        "publishedAt": "2026-12-23 22:55:14",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612233962631219.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
         "noticeType": ""
       }
     ]
@@ -147167,15 +147183,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-23 23:15:32",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 1 条，风险 2 条；主题映射集中在 有色稀土、能源、低空经济。",
+        "generatedAt": "2026-12-23 23:40:43",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 1 条，风险 13 条；主题映射集中在 有色稀土、能源、金融。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为冰，总仓位按0%-25%控制。",
               "主线候选：银行；首看 银行 的前排承接和中军量能。",
-              "新闻/公告映射主题：有色稀土、能源、低空经济；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：有色稀土、能源、金融；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -147206,7 +147222,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-23 23:14:44",
+        "generatedAt": "2026-12-23 23:39:54",
         "summary": "上午情绪分 20，涨停 32 家，跌停 24 家，炸板 18 家，连板 5 家，最高 5 板。",
         "sections": [
           {
@@ -147245,7 +147261,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-23 23:14:44",
+        "generatedAt": "2026-12-23 23:39:54",
         "summary": "市场温度 冰，情绪周期偏退潮/冰点。亏钱效应占优，先防守再进攻",
         "sections": [
           {
@@ -147271,7 +147287,7 @@
               "今日炸板 18 只，追高前先看前排封单和回封质量。",
               "今日跌停 24 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 芯片概念，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：国际油价持续下跌；国内部分商品期货夜盘收盘 主力合约多数下跌。",
+              "新闻/公告风险：*ST香雪:关于重整计划资本公积转增股本事项实施的公告；*ST康乐:股票交易严重异常波动公告。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
