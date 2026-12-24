@@ -1,8 +1,8 @@
 {
   "meta": {
-    "tradeDate": "2026-12-24",
-    "phase": "盘后复盘",
-    "generatedAt": "2026-12-24 23:34:48",
+    "tradeDate": "2026-12-25",
+    "phase": "盘中快照",
+    "generatedAt": "2026-12-25 03:28:16",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -140579,140 +140579,201 @@
     ]
   },
   "newsBrief": {
-    "tradeDate": "2026-12-24",
-    "generatedAt": "2026-12-24 23:35:53",
+    "tradeDate": "2026-12-25",
+    "generatedAt": "2026-12-25 03:29:01",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 8 条；主题映射集中在 有色稀土、AI算力、能源。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 11 条；主题映射集中在 有色稀土、能源、金融。",
     "themes": [
       {
         "name": "有色稀土",
-        "score": 16,
-        "isFocusBoard": false
-      },
-      {
-        "name": "AI算力",
-        "score": 6,
+        "score": 11,
         "isFocusBoard": false
       },
       {
         "name": "能源",
-        "score": 5,
-        "isFocusBoard": false
-      },
-      {
-        "name": "汽车链",
-        "score": 5,
-        "isFocusBoard": false
-      },
-      {
-        "name": "机器人",
-        "score": 3,
-        "isFocusBoard": false
-      },
-      {
-        "name": "新能源",
-        "score": 3,
-        "isFocusBoard": false
-      },
-      {
-        "name": "医药",
-        "score": 3,
+        "score": 7,
         "isFocusBoard": false
       },
       {
         "name": "金融",
-        "score": 3,
+        "score": 5,
+        "isFocusBoard": false
+      },
+      {
+        "name": "医药",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "机器人",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "汽车链",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "半导体",
+        "score": 2,
         "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "*ST易录:关于变更董事及选举董事长的公告",
-        "summary": "*ST易录(300212)：*ST易录:关于变更董事及选举董事长的公告",
-        "publishedAt": "2026-12-24",
+        "title": "倍轻松:关于公司部分债务逾期暨股东部分股份被冻结的公告",
+        "summary": "倍轻松(688793)：倍轻松:关于公司部分债务逾期暨股东部分股份被冻结的公告",
+        "publishedAt": "2026-12-25",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300212/AN202612241833101870.html",
+        "url": "https://data.eastmoney.com/notices/detail/688793/AN202612241833104025.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "*ST易录(300212)"
+          "倍轻松(688793)"
         ],
         "importance": 1,
-        "noticeType": "高管人员任职变动"
+        "noticeType": "股份质押、冻结"
       },
       {
-        "title": "*ST易录:关于收到重整投资人全部重整投资款的公告",
-        "summary": "*ST易录(300212)：*ST易录:关于收到重整投资人全部重整投资款的公告",
-        "publishedAt": "2026-12-24",
+        "title": "粤宏远Ａ:股票交易异常波动公告",
+        "summary": "粤宏远A(000573)：粤宏远Ａ:股票交易异常波动公告",
+        "publishedAt": "2026-12-25",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300212/AN202612241833101872.html",
+        "url": "https://data.eastmoney.com/notices/detail/000573/AN202612241833103990.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "*ST易录(300212)"
+          "粤宏远A(000573)"
+        ],
+        "importance": 1,
+        "noticeType": "股票交易异常波动"
+      },
+      {
+        "title": "北巴传媒:北京巴士传媒股份有限公司关于全资子公司诉讼进展暨签署《和解协议》及债务重组的公告",
+        "summary": "北巴传媒(600386)：北巴传媒:北京巴士传媒股份有限公司关于全资子公司诉讼进展暨签署《和解协议》及债务重组的公告",
+        "publishedAt": "2026-12-25",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600386/AN202612241833103835.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "北巴传媒(600386)"
+        ],
+        "importance": 1,
+        "noticeType": "签订协议"
+      },
+      {
+        "title": "宇新股份:关于股东减持股份计划期限届满未减持的公告",
+        "summary": "宇新股份(002986)：宇新股份:关于股东减持股份计划期限届满未减持的公告",
+        "publishedAt": "2026-12-25",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002986/AN202612241833102486.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "宇新股份(002986)"
+        ],
+        "importance": 1,
+        "noticeType": "股东/实际控制人股份减持"
+      },
+      {
+        "title": "中国人保:中国人保关于签订募集资金专户存储监管协议的公告",
+        "summary": "中国人保(601319)：中国人保:中国人保关于签订募集资金专户存储监管协议的公告",
+        "publishedAt": "2026-12-25",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/601319/AN202612241833101890.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "半导体"
+        ],
+        "tickers": [
+          "中国人保(601319)"
+        ],
+        "importance": 1,
+        "noticeType": "签订协议"
+      },
+      {
+        "title": "*ST亚士:亚士创能关于债务豁免事项的公告",
+        "summary": "*ST亚士(603378)：*ST亚士:亚士创能关于债务豁免事项的公告",
+        "publishedAt": "2026-12-25",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/603378/AN202612241833101728.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST亚士(603378)"
         ],
         "importance": 1,
         "noticeType": "其他"
       },
       {
-        "title": "*ST易录:北京市中伦律师事务所关于北京易华录信息技术股份有限公司2026年第二次临时股东会的法律意见书",
-        "summary": "*ST易录(300212)：*ST易录:北京市中伦律师事务所关于北京易华录信息技术股份有限公司2026年第二次临时股东会的法律意见书",
-        "publishedAt": "2026-12-24",
+        "title": "*ST西旅:关于公司股票停牌的提示性公告",
+        "summary": "*ST西旅(000610)：*ST西旅:关于公司股票停牌的提示性公告",
+        "publishedAt": "2026-12-25",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300212/AN202612241833101875.html",
+        "url": "https://data.eastmoney.com/notices/detail/000610/AN202612241833101522.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "*ST易录(300212)"
+          "*ST西旅(000610)"
         ],
         "importance": 1,
-        "noticeType": "法律意见书"
+        "noticeType": "停牌公告"
       },
       {
-        "title": "*ST易录:第六届董事会第二十九次会议决议公告",
-        "summary": "*ST易录(300212)：*ST易录:第六届董事会第二十九次会议决议公告",
-        "publishedAt": "2026-12-24",
+        "title": "*ST西旅:关于资本公积金转增股本实施后首个交易日开盘参考价调整事项的第三次风险提示公告",
+        "summary": "*ST西旅(000610)：*ST西旅:关于资本公积金转增股本实施后首个交易日开盘参考价调整事项的第三次风险提示公告",
+        "publishedAt": "2026-12-25",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300212/AN202612241833101876.html",
+        "url": "https://data.eastmoney.com/notices/detail/000610/AN202612241833101525.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "*ST易录(300212)"
+          "*ST西旅(000610)"
         ],
         "importance": 1,
-        "noticeType": "高管人员任职变动"
+        "noticeType": "其它风险提示公告"
       },
       {
-        "title": "*ST易录:2026年第二次临时股东会决议公告",
-        "summary": "*ST易录(300212)：*ST易录:2026年第二次临时股东会决议公告",
-        "publishedAt": "2026-12-24",
+        "title": "*ST春兴:股票交易异常波动公告",
+        "summary": "*ST春兴(002547)：*ST春兴:股票交易异常波动公告",
+        "publishedAt": "2026-12-25",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300212/AN202612241833101871.html",
+        "url": "https://data.eastmoney.com/notices/detail/002547/AN202612241833100790.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "*ST易录(300212)"
+          "*ST春兴(002547)"
         ],
         "importance": 1,
-        "noticeType": "股东大会决议公告"
+        "noticeType": "股票交易异常波动"
       },
       {
-        "title": "国内商品期市夜盘收盘涨跌参半 化工品涨幅居前",
-        "summary": "【国内商品期市夜盘收盘涨跌参半 化工品涨幅居前】国内商品期市夜盘收盘涨跌参半，化工品涨幅居前，SHFE丁二烯橡胶涨3.06%；非金属建材涨跌参半，CZCE玻璃涨0.77%；黑色系跌幅居前，DCE焦煤跌2.85%；能源品多数下跌，INE低硫燃料油跌2.74%；农副产品多数下跌，CZCE棉花跌1.48%；油脂油料多数下跌，DCE豆粕跌1.02%。",
-        "publishedAt": "2026-12-24 23:02:00",
+        "title": "WTI原油期货结算价为每桶80.93美元 跌幅0.44%",
+        "summary": "【行情】WTI原油期货结算价为每桶80.93美元，下跌0.36美元，跌幅0.44%。",
+        "publishedAt": "2026-12-25 02:32:25",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612243963678850.html",
+        "url": "https://finance.eastmoney.com/a/202612253963708259.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
@@ -140724,11 +140785,11 @@
         "noticeType": ""
       },
       {
-        "title": "美股稀土股回落",
-        "summary": "【美股稀土股回落】美股稀土股回落，美国稀土公司盘初下跌9.1%。",
-        "publishedAt": "2026-12-24 22:32:32",
+        "title": "LME金属期货收盘多数上涨",
+        "summary": "【LME金属期货收盘多数上涨】LME金属期货收盘多数上涨，三月期锌收盘上涨67美元，报3659美元/吨；三月期锡收盘上涨987美元，报42033美元/吨；三月期镍收盘上涨196美元，报14976美元/吨；三月期铅收盘上涨4美元，报1886美元/吨；三月期铜收盘上涨162美元，报12061美元/吨；三月期铝收盘下跌19美元，报2604美元/吨。",
+        "publishedAt": "2026-12-25 02:06:07",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612243963663311.html",
+        "url": "https://finance.eastmoney.com/a/202612253963705950.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
@@ -140740,159 +140801,87 @@
         "noticeType": ""
       },
       {
-        "title": "美股纳指高开0.3% 微软、特斯拉涨超1%",
-        "summary": "【美股纳指高开0.3% 微软、特斯拉涨超1%】美股三大指数集体高开，道琼斯指数涨0.34%，标普500指数涨0.25%，纳斯达克综合指数涨0.34%。加密货币概念股走高，Strategy、Coinbase、Ciecle涨超3%。美股“科技七巨头”多数上涨，苹果股价上涨0.12%，谷歌-C股价上涨0.7%，微软股价上涨1.02%，英伟达股价下跌0.51%，亚…",
-        "publishedAt": "2026-12-24 22:31:17",
+        "title": "TCL中环:投资者关系活动记录表",
+        "summary": "TCL中环(002129)：TCL中环:投资者关系活动记录表",
+        "publishedAt": "2026-12-25",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002129/AN202612241833101873.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "TCL中环(002129)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "行云科技:北京国枫律师事务所关于行云科技股份有限公司签署重大合同的法律意见书",
+        "summary": "行云科技(300209)：行云科技:北京国枫律师事务所关于行云科技股份有限公司签署重大合同的法律意见书",
+        "publishedAt": "2026-12-25",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300209/AN202612241833101731.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "行云科技(300209)"
+        ],
+        "importance": 1,
+        "noticeType": "法律意见书"
+      },
+      {
+        "title": "行云科技:关于公司签订重大销售合同的公告",
+        "summary": "行云科技(300209)：行云科技:关于公司签订重大销售合同的公告",
+        "publishedAt": "2026-12-25",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300209/AN202612241833101730.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "行云科技(300209)"
+        ],
+        "importance": 1,
+        "noticeType": "重大合同"
+      },
+      {
+        "title": "美国货币市场基金资产升至8.08万亿美元",
+        "summary": "【美国货币市场基金资产升至8.08万亿美元】据美国投资公司协会数据显示，美国货币市场基金资产升至8.08万亿美元。",
+        "publishedAt": "2026-12-25 02:26:47",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612243963659686.html",
+        "url": "https://finance.eastmoney.com/a/202612253963707877.html",
         "category": "market",
         "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [
-          "AI算力",
-          "汽车链"
-        ],
+        "impact": "催化",
+        "themes": [],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "南网数字:招商证券股份有限公司关于南方电网数字电网研究院股份有限公司调整部分募集资金投资项目内部投资结构的核查意见",
-        "summary": "南网数字(301638)：南网数字:招商证券股份有限公司关于南方电网数字电网研究院股份有限公司调整部分募集资金投资项目内部投资结构的核查意见",
-        "publishedAt": "2026-12-24",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301638/AN202612241833099526.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
+        "title": "美联储周四隔夜逆回购协议（RRP）使用规模为8.5亿美元",
+        "summary": "美联储周四隔夜逆回购协议（RRP）使用规模为8.5亿美元。",
+        "publishedAt": "2026-12-25 02:16:48",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612253963706072.html",
+        "category": "market",
+        "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
           "金融"
         ],
-        "tickers": [
-          "南网数字(301638)"
-        ],
-        "importance": 1,
-        "noticeType": "保荐/核查意见"
-      },
-      {
-        "title": "南方乳业:关于使用自有闲置资金进行现金管理的公告",
-        "summary": "南方乳业(920196)：南方乳业:关于使用自有闲置资金进行现金管理的公告",
-        "publishedAt": "2026-12-24",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920196/AN202612241833101996.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "南方乳业(920196)"
-        ],
-        "importance": 1,
-        "noticeType": "投资理财"
-      },
-      {
-        "title": "南方乳业:关于调整募投项目拟投入募集资金金额的公告",
-        "summary": "南方乳业(920196)：南方乳业:关于调整募投项目拟投入募集资金金额的公告",
-        "publishedAt": "2026-12-24",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920196/AN202612241833101991.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "南方乳业(920196)"
-        ],
-        "importance": 1,
-        "noticeType": "变更募集资金投资项目"
-      },
-      {
-        "title": "南方乳业:使用闲置募集资金现金管理公告",
-        "summary": "南方乳业(920196)：南方乳业:使用闲置募集资金现金管理公告",
-        "publishedAt": "2026-12-24",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920196/AN202612241833102015.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "南方乳业(920196)"
-        ],
-        "importance": 1,
-        "noticeType": "投资理财"
-      },
-      {
-        "title": "南方乳业:投资者关系管理制度",
-        "summary": "南方乳业(920196)：南方乳业:投资者关系管理制度",
-        "publishedAt": "2026-12-24",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920196/AN202612241833102013.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "南方乳业(920196)"
-        ],
-        "importance": 1,
-        "noticeType": "管理办法/制度"
-      },
-      {
-        "title": "惠云钛业:关于作废2024年限制性股票激励计划部分已授予但尚未归属的限制性股票的公告",
-        "summary": "惠云钛业(300891)：惠云钛业:关于作废2024年限制性股票激励计划部分已授予但尚未归属的限制性股票的公告",
-        "publishedAt": "2026-12-24",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300891/AN202612241833101516.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "惠云钛业(300891)"
-        ],
-        "importance": 1,
-        "noticeType": "股权激励进展公告"
-      },
-      {
-        "title": "戈碧迦:关于预计2027年度新增固定资产投资额度的公告",
-        "summary": "戈碧迦(920438)：戈碧迦:关于预计2027年度新增固定资产投资额度的公告",
-        "publishedAt": "2026-12-24",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920438/AN202612241833101113.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "戈碧迦(920438)"
-        ],
-        "importance": 1,
-        "noticeType": "其他"
-      },
-      {
-        "title": "粤宏远A：金旺达没有直接向人型机器人企业客户供货 仅通过机器人部件企业间接供货",
-        "summary": "【粤宏远A：金旺达没有直接向人型机器人企业客户供货 仅通过机器人部件企业间接供货】粤宏远A(000573.SZ)发布异动公告，公司于2026年12月16日披露《关于收购深圳市金旺达机电有限公司100%股权进展暨完成工商变更登记的公告》。金旺达主营自动化核心零部件研发、生产、销售，下游应用主要覆盖新能源、3C电子、汽车制造装备、医疗等高端自动化领域。金旺达没…",
-        "publishedAt": "2026-12-24 22:36:32",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612243963666927.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "机器人",
-          "新能源",
-          "汽车链",
-          "医药"
-        ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "美国截至12月25日当周石油钻井总数(口)",
-        "summary": "美国截至12月25日当周石油钻井总数(口)；公布 477.0，预期 nan，前值 476.0。",
-        "publishedAt": "2026-12-24 02:00",
+        "title": "美国截至12月23日美联储资产负债表(万亿美元)",
+        "summary": "美国截至12月23日美联储资产负债表(万亿美元)；公布 nan，预期 nan，前值 6.8。",
+        "publishedAt": "2026-12-25 05:30",
         "source": "百度财经日历",
         "url": "",
         "category": "macro",
@@ -140904,9 +140893,9 @@
         "noticeType": ""
       },
       {
-        "title": "美国截至12月25日当周全美钻井总数(口)",
-        "summary": "美国截至12月25日当周全美钻井总数(口)；公布 614.0，预期 nan，前值 612.0。",
-        "publishedAt": "2026-12-24 02:00",
+        "title": "美国12月24日iShares白银持仓-每日更新(吨)",
+        "summary": "美国12月24日iShares白银持仓-每日更新(吨)；公布 nan，预期 nan，前值 15688.76。",
+        "publishedAt": "2026-12-25 06:30",
         "source": "百度财经日历",
         "url": "",
         "category": "macro",
@@ -141083,7 +141072,7 @@
     }
   ],
   "reports": {
-    "active": "post-market",
+    "active": "noon",
     "marketLevel": "中",
     "emotionCycle": "发酵",
     "positionRule": {
@@ -141096,15 +141085,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-24 23:35:53",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 8 条；主题映射集中在 有色稀土、AI算力、能源。",
+        "generatedAt": "2026-12-25 03:29:01",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 11 条；主题映射集中在 有色稀土、能源、金融。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "主线候选：人形机器人、机器人概念、减速器；首看 人形机器人 的前排承接和中军量能。",
-              "新闻/公告映射主题：有色稀土、AI算力、能源；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：有色稀土、能源、金融；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -141135,7 +141124,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-24 23:34:48",
+        "generatedAt": "2026-12-25 03:28:16",
         "summary": "上午情绪分 69，涨停 62 家，跌停 14 家，炸板 23 家，连板 8 家，最高 3 板。",
         "sections": [
           {
@@ -141174,7 +141163,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-24 23:34:48",
+        "generatedAt": "2026-12-25 03:28:16",
         "summary": "市场温度 中，情绪周期偏发酵。题材活跃，等分歧后的承接",
         "sections": [
           {
@@ -141200,7 +141189,7 @@
               "今日炸板 23 只，追高前先看前排封单和回封质量。",
               "今日跌停 14 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 人形机器人，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：*ST易录:关于变更董事及选举董事长的公告；*ST易录:关于收到重整投资人全部重整投资款的公告。",
+              "新闻/公告风险：倍轻松:关于公司部分债务逾期暨股东部分股份被冻结的公告；粤宏远Ａ:股票交易异常波动公告。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
