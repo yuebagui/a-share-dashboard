@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-24",
     "phase": "盘后复盘",
-    "generatedAt": "2026-12-24 18:48:20",
+    "generatedAt": "2026-12-24 18:56:14",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -147377,81 +147377,133 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-24",
-    "generatedAt": "2026-12-24 18:49:15",
+    "generatedAt": "2026-12-24 18:57:12",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 15 条，风险 3 条；主题映射集中在 金融、有色稀土、AI算力。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 7 条；主题映射集中在 金融、有色稀土、医药。",
     "themes": [
       {
         "name": "金融",
-        "score": 24,
+        "score": 18,
         "isFocusBoard": false
       },
       {
         "name": "有色稀土",
-        "score": 12,
-        "isFocusBoard": false
-      },
-      {
-        "name": "AI算力",
-        "score": 9,
+        "score": 14,
         "isFocusBoard": false
       },
       {
         "name": "医药",
-        "score": 7,
+        "score": 5,
+        "isFocusBoard": false
+      },
+      {
+        "name": "AI算力",
+        "score": 5,
         "isFocusBoard": false
       },
       {
         "name": "能源",
         "score": 3,
         "isFocusBoard": false
-      },
-      {
-        "name": "机器人",
-        "score": 2,
-        "isFocusBoard": false
-      },
-      {
-        "name": "汽车链",
-        "score": 2,
-        "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "汇创达:关于控股股东部分股份解除质押的公告",
-        "summary": "汇创达(300909)：汇创达:关于控股股东部分股份解除质押的公告",
+        "title": "*ST康乐:股票交易异常波动公告",
+        "summary": "*ST康乐(920575)：*ST康乐:股票交易异常波动公告",
         "publishedAt": "2026-12-24",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300909/AN202612241833094892.html",
+        "url": "https://data.eastmoney.com/notices/detail/920575/AN202612241833098529.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "汇创达(300909)"
+          "*ST康乐(920575)"
+        ],
+        "importance": 1,
+        "noticeType": "股票交易异常波动"
+      },
+      {
+        "title": "*ST康乐:关于公司股票存在可能因市值低于3亿元被终止上市的风险提示公告",
+        "summary": "*ST康乐(920575)：*ST康乐:关于公司股票存在可能因市值低于3亿元被终止上市的风险提示公告",
+        "publishedAt": "2026-12-24",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920575/AN202612241833098452.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST康乐(920575)"
+        ],
+        "importance": 1,
+        "noticeType": "终止上市风险提示"
+      },
+      {
+        "title": "光库科技:关于签署募集资金专户三方监管协议的公告",
+        "summary": "光库科技(300620)：光库科技:关于签署募集资金专户三方监管协议的公告",
+        "publishedAt": "2026-12-24",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300620/AN202612241833098390.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "光库科技(300620)"
+        ],
+        "importance": 1,
+        "noticeType": "签订协议"
+      },
+      {
+        "title": "毓恬冠佳:关于新增募集资金专户并授权签订募集资金监管协议的公告",
+        "summary": "毓恬冠佳(301173)：毓恬冠佳:关于新增募集资金专户并授权签订募集资金监管协议的公告",
+        "publishedAt": "2026-12-24",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301173/AN202612241833098226.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "毓恬冠佳(301173)"
+        ],
+        "importance": 1,
+        "noticeType": "签订协议"
+      },
+      {
+        "title": "信息发展:关于公司持股5%以上股东部分股票质押及解除质押的公告",
+        "summary": "信息发展(300469)：信息发展:关于公司持股5%以上股东部分股票质押及解除质押的公告",
+        "publishedAt": "2026-12-24",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300469/AN202612241833097603.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "信息发展(300469)"
         ],
         "importance": 1,
         "noticeType": "股份质押、冻结"
       },
       {
-        "title": "富恒新材:关于公司及子公司新增部分银行账户资金被冻结的公告",
-        "summary": "富恒新材(920469)：富恒新材:关于公司及子公司新增部分银行账户资金被冻结的公告",
+        "title": "*ST动力:第六届董事会第十二次会议决议公告",
+        "summary": "*ST动力(300152)：*ST动力:第六届董事会第十二次会议决议公告",
         "publishedAt": "2026-12-24",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920469/AN202612241833093105.html",
+        "url": "https://data.eastmoney.com/notices/detail/300152/AN202612241833097607.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
-        "themes": [
-          "金融"
-        ],
+        "themes": [],
         "tickers": [
-          "富恒新材(920469)"
+          "*ST动力(300152)"
         ],
         "importance": 1,
-        "noticeType": "其他"
+        "noticeType": "高管人员任职变动"
       },
       {
         "title": "券商廉洁从业罚单六年增逾九成 飞单、违规兼职、返佣等问题屡查屡犯",
@@ -147468,59 +147520,27 @@
         "noticeType": ""
       },
       {
-        "title": "博盈特焊:投资者关系活动记录表",
-        "summary": "博盈特焊(301468)：博盈特焊:投资者关系活动记录表",
+        "title": "丹娜生物:关于使用闲置自有资金购买理财产品的进展公告",
+        "summary": "丹娜生物(920009)：丹娜生物:关于使用闲置自有资金购买理财产品的进展公告",
         "publishedAt": "2026-12-24",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301468/AN202612241833094436.html",
+        "url": "https://data.eastmoney.com/notices/detail/920009/AN202612241833098528.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "博盈特焊(301468)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "天力复合:关于变更投资者联系方式的公告",
-        "summary": "天力复合(920576)：天力复合:关于变更投资者联系方式的公告",
-        "publishedAt": "2026-12-24",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920576/AN202612241833093718.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "天力复合(920576)"
-        ],
-        "importance": 1,
-        "noticeType": "公司其他基本信息变更"
-      },
-      {
-        "title": "科莱瑞迪:关于使用闲置自有资金进行现金管理的进展公告",
-        "summary": "科莱瑞迪(920072)：科莱瑞迪:关于使用闲置自有资金进行现金管理的进展公告",
-        "publishedAt": "2026-12-24",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920072/AN202612241833093436.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "科莱瑞迪(920072)"
+          "丹娜生物(920009)"
         ],
         "importance": 1,
         "noticeType": "投资理财"
       },
       {
-        "title": "康华生物:关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
-        "summary": "康华生物(300841)：康华生物:关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+        "title": "中赋科技:关于取得金融机构股票回购专项贷款承诺函的公告",
+        "summary": "中赋科技(300692)：中赋科技:关于取得金融机构股票回购专项贷款承诺函的公告",
         "publishedAt": "2026-12-24",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300841/AN202612241833093344.html",
+        "url": "https://data.eastmoney.com/notices/detail/300692/AN202612241833098270.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
@@ -147528,114 +147548,120 @@
           "金融"
         ],
         "tickers": [
-          "康华生物(300841)"
+          "中赋科技(300692)"
         ],
         "importance": 1,
-        "noticeType": "回购进展情况"
+        "noticeType": "借贷"
       },
       {
-        "title": "渤海租赁:长城证券股份有限公司关于渤海租赁股份有限公司面向合格投资者公开发行公司债券临时受托管理事务报告",
-        "summary": "渤海租赁(000415)：渤海租赁:长城证券股份有限公司关于渤海租赁股份有限公司面向合格投资者公开发行公司债券临时受托管理事务报告",
+        "title": "毓恬冠佳:关于对外投资暨拟设立韩国全资子公司的公告",
+        "summary": "毓恬冠佳(301173)：毓恬冠佳:关于对外投资暨拟设立韩国全资子公司的公告",
         "publishedAt": "2026-12-24",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000415/AN202612241833093353.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "渤海租赁(000415)"
-        ],
-        "importance": 1,
-        "noticeType": "其他"
-      },
-      {
-        "title": "康华生物:回购股份报告书",
-        "summary": "康华生物(300841)：康华生物:回购股份报告书",
-        "publishedAt": "2026-12-24",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300841/AN202612241833093337.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "康华生物(300841)"
-        ],
-        "importance": 1,
-        "noticeType": "回购报告书"
-      },
-      {
-        "title": "四方光电:2026年11月投资者关系活动记录表",
-        "summary": "四方光电(688665)：四方光电:2026年11月投资者关系活动记录表",
-        "publishedAt": "2026-12-24",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688665/AN202612241833093212.html",
+        "url": "https://data.eastmoney.com/notices/detail/301173/AN202612241833098224.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "四方光电(688665)"
+          "毓恬冠佳(301173)"
         ],
         "importance": 1,
-        "noticeType": "调研活动"
+        "noticeType": "投资设立公司"
       },
       {
-        "title": "宋城演艺:关于部分已授予限制性股票回购注销完成的公告",
-        "summary": "宋城演艺(300144)：宋城演艺:关于部分已授予限制性股票回购注销完成的公告",
+        "title": "龙建股份:投资者关系活动记录表(2026年12月24日)",
+        "summary": "龙建股份(600853)：龙建股份:投资者关系活动记录表(2026年12月24日)",
         "publishedAt": "2026-12-24",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300144/AN202612241833093067.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "宋城演艺(300144)"
-        ],
-        "importance": 1,
-        "noticeType": "股本变动"
-      },
-      {
-        "title": "中富通:投资者关系活动记录表",
-        "summary": "中富通(300560)：中富通:投资者关系活动记录表",
-        "publishedAt": "2026-12-24",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300560/AN202612241833093065.html",
+        "url": "https://data.eastmoney.com/notices/detail/600853/AN202612241833097714.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "中富通(300560)"
+          "龙建股份(600853)"
         ],
         "importance": 1,
         "noticeType": "调研活动"
       },
       {
-        "title": "科顺股份:关于首次回购公司股份的公告",
-        "summary": "科顺股份(300737)：科顺股份:关于首次回购公司股份的公告",
+        "title": "方正科技:投资者关系活动记录表(编号:2026-1201)",
+        "summary": "方正科技(600601)：方正科技:投资者关系活动记录表(编号:2026-1201)",
         "publishedAt": "2026-12-24",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300737/AN202612241833093062.html",
+        "url": "https://data.eastmoney.com/notices/detail/600601/AN202612241833097620.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "方正科技(600601)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "迈赫股份:关于使用部分闲置募集资金进行现金管理的公告",
+        "summary": "迈赫股份(301199)：迈赫股份:关于使用部分闲置募集资金进行现金管理的公告",
+        "publishedAt": "2026-12-24",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301199/AN202612241833097702.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "迈赫股份(301199)"
+        ],
+        "importance": 1,
+        "noticeType": "投资理财"
+      },
+      {
+        "title": "毓恬冠佳：拟不超200万美元在韩国设立全资子公司",
+        "summary": "【毓恬冠佳：拟不超200万美元在韩国设立全资子公司】12月24日，毓恬冠佳发布公告，公司拟以自有资金在韩国设立全资子公司，主营业务为海外市场开发、产品销售等。本次投资金额预计不超过200万美元，主要用于固定资产投资、日常经营及流动资金储备，实际投资金额以中国及当地主管部门批准的金额为准。",
+        "publishedAt": "2026-12-24 18:52:44",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612243963472579.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "荣盛发展：实控人12月24日增持149.91万股",
+        "summary": "【荣盛发展：实控人12月24日增持149.91万股】荣盛发展(002146.SZ)发布异动公告，股票交易异常波动期间，公司控股股东未买卖公司股票。公司实际控制人耿建明为实施增持计划，于2026年12月24日通过深圳证券交易所系统以集中竞价方式累计增持公司股份1,499,100股，占公司总股本的0.0345%。",
+        "publishedAt": "2026-12-24 18:51:15",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612243963470786.html",
+        "category": "market",
+        "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
           "金融"
         ],
-        "tickers": [
-          "科顺股份(300737)"
-        ],
+        "tickers": [],
         "importance": 1,
-        "noticeType": "回购实施公告"
+        "noticeType": ""
+      },
+      {
+        "title": "概伦电子：董事长提议公司2000万元—4000万元回购股份",
+        "summary": "【概伦电子：董事长提议公司2000万元—4000万元回购股份】概伦电子(688206)12月24日公告，公司股东、董事长刘志宏提议公司以2000万元—4000万元回购股份，用于维护公司价值及股东权益。",
+        "publishedAt": "2026-12-24 18:44:00",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612243963469021.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
       },
       {
         "title": "蓝帆医疗：公司实控人拟变更为王国梁 股票25日复牌",
@@ -147659,52 +147685,6 @@
         "publishedAt": "2026-12-24 18:37:58",
         "source": "东方财富7x24",
         "url": "https://finance.eastmoney.com/a/202612243963460870.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "道明光学：拟4000万元—8000万元回购公司股份",
-        "summary": "【道明光学：拟4000万元—8000万元回购公司股份】道明光学(002632)12月24日公告，公司拟以4000万元—8000万元回购股份，用于维护公司价值及股东权益，回购股份价格不超过10.85元/股。",
-        "publishedAt": "2026-12-24 18:34:12",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612243963458183.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "方正科技：已批量生产应用于1.6T高速交换机、1.6T光模块、AI服务器等领域的PCB产品",
-        "summary": "【方正科技：已批量生产应用于1.6T高速交换机、1.6T光模块、AI服务器等领域的PCB产品】方正科技(600601.SH)发布投资者关系活动记录表公告，公司已批量生产应用于1.6T高速交换机、1.6T光模块、AI服务器等领域的PCB产品。当前公司稼动率处于较高状态。随着成熟工厂持续技改及新工厂产能爬坡，公司2026年产能较2025年同比有序增长，2027…",
-        "publishedAt": "2026-12-24 18:33:24",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612243963458498.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "AI算力"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "汽轮科技：拟投资2.64亿元建设自主燃机核心产能提升技改项目",
-        "summary": "【汽轮科技：拟投资2.64亿元建设自主燃机核心产能提升技改项目】汽轮科技(300277.SZ)公告称，公司拟投资建设50MW等级重型燃机核心产能提升技改项目(一期)，项目总投资2.64亿元，建设周期约24个月。项目将利用现有厂房布置生产加工设备，提升自主燃机核心零部件自主供应能力，达产后具备年产10台套自主燃机核心零部件的加工能力。",
-        "publishedAt": "2026-12-24 18:14:31",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612243963445869.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
@@ -147892,15 +147872,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-24 18:49:15",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 15 条，风险 3 条；主题映射集中在 金融、有色稀土、AI算力。",
+        "generatedAt": "2026-12-24 18:57:12",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 7 条；主题映射集中在 金融、有色稀土、医药。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "主线候选：人形机器人、机器人概念、减速器；首看 人形机器人 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、有色稀土、AI算力；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、有色稀土、医药；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -147931,7 +147911,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-24 18:48:20",
+        "generatedAt": "2026-12-24 18:56:14",
         "summary": "上午情绪分 69，涨停 62 家，跌停 14 家，炸板 23 家，连板 8 家，最高 3 板。",
         "sections": [
           {
@@ -147970,7 +147950,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-24 18:48:20",
+        "generatedAt": "2026-12-24 18:56:14",
         "summary": "市场温度 中，情绪周期偏发酵。题材活跃，等分歧后的承接",
         "sections": [
           {
@@ -147996,7 +147976,7 @@
               "今日炸板 23 只，追高前先看前排封单和回封质量。",
               "今日跌停 14 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 人形机器人，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：汇创达:关于控股股东部分股份解除质押的公告；富恒新材:关于公司及子公司新增部分银行账户资金被冻结的公告。",
+              "新闻/公告风险：*ST康乐:股票交易异常波动公告；*ST康乐:关于公司股票存在可能因市值低于3亿元被终止上市的风险提示公告。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
