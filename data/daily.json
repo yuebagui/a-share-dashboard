@@ -1,10 +1,12 @@
 {
   "meta": {
     "tradeDate": "2026-12-24",
-    "phase": "盘中快照",
+    "phase": "盘前简报",
     "generatedAt": "2026-12-24 03:37:01",
     "source": "akshare: eastmoney/ths public data",
-    "errors": []
+    "errors": [],
+    "marketGeneratedAt": "2026-12-24 03:37:01",
+    "lastNewsAt": "2026-12-24 14:34:55"
   },
   "indices": [
     {
@@ -146731,39 +146733,49 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-24",
-    "generatedAt": "2026-12-24 03:37:25",
+    "generatedAt": "2026-12-24 14:34:55",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 9 条；主题映射集中在 金融、有色稀土、AI算力。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 4 条；主题映射集中在 金融、有色稀土、能源。",
     "themes": [
       {
         "name": "金融",
-        "score": 17,
+        "score": 16,
         "isFocusBoard": false
       },
       {
         "name": "有色稀土",
-        "score": 14,
-        "isFocusBoard": false
-      },
-      {
-        "name": "AI算力",
-        "score": 5,
+        "score": 12,
         "isFocusBoard": false
       },
       {
         "name": "能源",
+        "score": 6,
+        "isFocusBoard": false
+      },
+      {
+        "name": "医药",
         "score": 5,
         "isFocusBoard": false
       },
       {
-        "name": "汽车链",
-        "score": 3,
+        "name": "AI算力",
+        "score": 4,
+        "isFocusBoard": false
+      },
+      {
+        "name": "机器人",
+        "score": 4,
         "isFocusBoard": false
       },
       {
         "name": "半导体",
-        "score": 3,
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "军工",
+        "score": 2,
         "isFocusBoard": false
       }
     ],
@@ -146821,102 +146833,139 @@
         "noticeType": "其他"
       },
       {
-        "title": "日联科技:天健会计师关于日联科技发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函中有关财务事项的说明",
-        "summary": "日联科技(688531)：日联科技:天健会计师关于日联科技发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函中有关财务事项的说明",
-        "publishedAt": "2026-12-24",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688531/AN202612231833054746.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
+        "title": "OpenAI CEO警告：AI已出现质的转变 某些方面比人更聪明 紧迫时刻已至",
+        "summary": "【OpenAI CEO警告：AI已出现质的转变 某些方面比人更聪明 紧迫时刻已至】12月24日，OpenAI首席执行官奥尔特曼在社交平台X上发长文指出，当前是人工智能的紧迫时刻，并提议美国设立专门的联邦监管机构。奥尔特曼表示，人工智能正处于一个紧迫的时刻。如今，AI模型模型在某些重要方面已经比人类更聪明，这是一种质的转变，需要联邦政府予以高度关注。",
+        "publishedAt": "2026-12-24 14:07:14",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612243963279921.html",
+        "category": "market",
+        "credibility": "公开快讯",
         "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "日联科技(688531)"
+        "themes": [
+          "AI算力"
         ],
+        "tickers": [],
         "importance": 1,
-        "noticeType": "其他"
+        "noticeType": ""
       },
       {
-        "title": "日联科技:关于日联科技集团股份有限公司发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函中有关财务会计问题的专项说明",
-        "summary": "日联科技(688531)：日联科技:关于日联科技集团股份有限公司发行股份、可转换公司债券及支付现金购买资产并募集配套资金申请的审核问询函中有关财务会计问题的专项说明",
+        "title": "永泰能源:永泰能源集团股份有限公司关于董事长提议回购公司股份的提示性公告",
+        "summary": "永泰能源(600157)：永泰能源:永泰能源集团股份有限公司关于董事长提议回购公司股份的提示性公告",
         "publishedAt": "2026-12-24",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688531/AN202612231833054750.html",
+        "url": "https://data.eastmoney.com/notices/detail/600157/AN202612241833082976.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
+        "impact": "催化",
+        "themes": [
+          "金融",
+          "能源"
+        ],
         "tickers": [
-          "日联科技(688531)"
+          "永泰能源(600157)"
         ],
         "importance": 1,
-        "noticeType": "其他"
+        "noticeType": "回购预案"
       },
       {
-        "title": "济高发展:济高发展关于公司及控股子公司部分银行账户被冻结的公告",
-        "summary": "济高发展(600807)：济高发展:济高发展关于公司及控股子公司部分银行账户被冻结的公告",
+        "title": "重庆钢铁:关于董事长提议增加回购公司股份额度的提示性公告",
+        "summary": "重庆钢铁(601005)：重庆钢铁:关于董事长提议增加回购公司股份额度的提示性公告",
         "publishedAt": "2026-12-24",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600807/AN202612231833053973.html",
+        "url": "https://data.eastmoney.com/notices/detail/601005/AN202612241833080412.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
-        "impact": "风险",
+        "impact": "催化",
         "themes": [
           "金融"
         ],
         "tickers": [
-          "济高发展(600807)"
+          "重庆钢铁(601005)"
         ],
         "importance": 1,
-        "noticeType": "其他"
+        "noticeType": "回购预案"
       },
       {
-        "title": "济高发展:济高发展关于实施其他风险警示暨停牌的公告",
-        "summary": "济高发展(600807)：济高发展:济高发展关于实施其他风险警示暨停牌的公告",
+        "title": "山东钢铁:山东钢铁股份有限公司关于以集中竞价交易方式回购股份的预案",
+        "summary": "山东钢铁(600022)：山东钢铁:山东钢铁股份有限公司关于以集中竞价交易方式回购股份的预案",
         "publishedAt": "2026-12-24",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600807/AN202612231833053972.html",
+        "url": "https://data.eastmoney.com/notices/detail/600022/AN202612241833080259.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
         "tickers": [
-          "济高发展(600807)"
+          "山东钢铁(600022)"
         ],
         "importance": 1,
-        "noticeType": "停牌公告"
+        "noticeType": "回购预案"
       },
       {
-        "title": "三峡新材:湖北三峡新型建材股份有限公司董事会关于本次交易相关主体不存在《上市公司监管指引第7号——上市公司重大资产重组相关股票异常交易监管》第十二条不得参与任何上市公司重大资产重组情形的说明",
-        "summary": "三峡新材(600293)：三峡新材:湖北三峡新型建材股份有限公司董事会关于本次交易相关主体不存在《上市公司监管指引第7号——上市公司重大资产重组相关股票异常交易监管》第十二条不得参与任何上市公司重大资产重组情形的说明",
+        "title": "英思特:投资者关系活动记录表",
+        "summary": "英思特(301622)：英思特:投资者关系活动记录表",
         "publishedAt": "2026-12-24",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600293/AN202612231833053837.html",
+        "url": "https://data.eastmoney.com/notices/detail/301622/AN202612241833079011.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
-        "impact": "风险",
+        "impact": "催化",
         "themes": [],
         "tickers": [
-          "三峡新材(600293)"
+          "英思特(301622)"
         ],
         "importance": 1,
-        "noticeType": "专项说明/独立意见"
+        "noticeType": "调研活动"
       },
       {
-        "title": "三峡新材:湖北三峡新型建材股份有限公司董事会关于本次交易符合《上市公司监管指引第9号—上市公司筹划和实施重大资产重组的监管要求》第四条规定的说明",
-        "summary": "三峡新材(600293)：三峡新材:湖北三峡新型建材股份有限公司董事会关于本次交易符合《上市公司监管指引第9号—上市公司筹划和实施重大资产重组的监管要求》第四条规定的说明",
+        "title": "超捷股份:2026年12月23日投资者关系活动记录表",
+        "summary": "超捷股份(301005)：超捷股份:2026年12月23日投资者关系活动记录表",
         "publishedAt": "2026-12-24",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600293/AN202612231833053844.html",
+        "url": "https://data.eastmoney.com/notices/detail/301005/AN202612241833064605.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
-        "impact": "风险",
+        "impact": "催化",
         "themes": [],
         "tickers": [
-          "三峡新材(600293)"
+          "超捷股份(301005)"
         ],
         "importance": 1,
-        "noticeType": "专项说明/独立意见"
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "赛微电子:投资者关系活动记录表",
+        "summary": "赛微电子(300456)：赛微电子:投资者关系活动记录表",
+        "publishedAt": "2026-12-24",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300456/AN202612241833064606.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "赛微电子(300456)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "中际旭创:投资者关系活动记录表",
+        "summary": "中际旭创(300308)：中际旭创:投资者关系活动记录表",
+        "publishedAt": "2026-12-24",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300308/AN202612241833064523.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "中际旭创(300308)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
       },
       {
         "title": "关于深圳市拓普泰克技术股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导备案报告",
@@ -146953,59 +147002,27 @@
         "noticeType": "股权激励行权结果"
       },
       {
-        "title": "成都先导:成都先导药物开发股份有限公司关于签署日常经营合同的公告",
-        "summary": "成都先导(688222)：成都先导:成都先导药物开发股份有限公司关于签署日常经营合同的公告",
-        "publishedAt": "2026-12-24",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688222/AN202612231833054336.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "成都先导(688222)"
-        ],
-        "importance": 1,
-        "noticeType": "重大合同"
-      },
-      {
-        "title": "油轮等新船造价维持高位 船东溢价转售在建船舶",
-        "summary": "【油轮等新船造价维持高位 船东溢价转售在建船舶】当前，油轮、汽车船等船型新船造价持续运行在相对高位，但高昂的建造门槛并未抑制市场热度。在运价走强、交付紧张的背景下，早年低价锁定订单的船东，选择在高位溢价转售在建新船，提前兑现资产增值收益。四季度以来，多家上市公司披露新建船舶订单，涉及汽车船、集装箱船、VLCC（超大型油轮）等。",
-        "publishedAt": "2026-12-24 03:30:55",
+        "title": "深圳引导基金等成立高端医疗器械产业私募基金",
+        "summary": "【深圳引导基金等成立高端医疗器械产业私募基金】企查查APP显示，近日，深圳市深业国创高端医疗器械产业私募股权投资基金合伙企业（有限合伙）成立，经营范围包含：以私募基金从事股权投资、投资管理、资产管理等活动。企查查股权穿透显示，该企业由深圳市引导基金投资有限公司、深业资本（深圳）有限公司等共同出资。",
+        "publishedAt": "2026-12-24 14:20:30",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612243962678186.html",
+        "url": "https://finance.eastmoney.com/a/202612243963290692.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
-          "汽车链"
+          "医药"
         ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "逾20家A股PCB企业千亿元扩产 行业景气度分化显著",
-        "summary": "【逾20家A股PCB企业千亿元扩产 行业景气度分化显著】受AI算力需求驱动，今年以来高端PCB（印制电路板）景气度持续向好，头部企业纷纷扩产。记者近日在江西采访了解到，与高端市场形成反差的是，生产中低端PCB产品的企业正面临“有订单、缺材料”的困境，部分企业开工率回落至五成左右。",
-        "publishedAt": "2026-12-24 03:15:55",
+        "title": "沪深两市成交额突破1万亿元 较上一个交易日此时缩量超500亿元",
+        "summary": "沪深两市成交额突破1万亿元，较上一个交易日此时缩量超500亿元。",
+        "publishedAt": "2026-12-24 14:14:56",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612243962678372.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "AI算力"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "高盛将收购美国金瑞基金旗下主题ETF 进一步扩充产品阵容",
-        "summary": "【高盛将收购美国金瑞基金旗下主题ETF 进一步扩充产品阵容】根据一份新闻稿，高盛集团将收购美国金瑞基金(KraneShares)投资顾问业务旗下的一系列主题ETF。新闻稿未透露具体涉及哪些基金。“这项交易将为高盛资产管理规模达1460亿美元的ETF平台增添投资于全球增长主题和新兴技术的ETF，”金瑞在新闻稿中表示。根据新闻稿，作为交易的一部分，金瑞部分员工…",
-        "publishedAt": "2026-12-24 02:51:57",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612243962680445.html",
+        "url": "https://finance.eastmoney.com/a/202612243963288866.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
@@ -147015,49 +147032,47 @@
         "noticeType": ""
       },
       {
-        "title": "加拿大央行不再预计通胀将在2026年继续上升加拿大央行表示：自10月货币政策报告发布以来 近期通胀前景有所改善",
-        "summary": "加拿大央行不再预计通胀将在2026年继续上升。加拿大央行表示，自10月货币政策报告发布以来，近期通胀前景有所改善。",
-        "publishedAt": "2026-12-24 02:31:09",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612243962680251.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
+        "title": "美国截至12月25日当周石油钻井总数(口)",
+        "summary": "美国截至12月25日当周石油钻井总数(口)；公布 477.0，预期 nan，前值 476.0。",
+        "publishedAt": "2026-12-24 02:00",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "美联储周三隔夜逆回购协议（RRP）使用规模为14.15亿美元",
-        "summary": "美联储周三隔夜逆回购协议（RRP）使用规模为14.15亿美元。",
-        "publishedAt": "2026-12-24 02:16:25",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612243962679858.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
+        "title": "美国截至12月25日当周全美钻井总数(口)",
+        "summary": "美国截至12月25日当周全美钻井总数(口)；公布 614.0，预期 nan，前值 612.0。",
+        "publishedAt": "2026-12-24 02:00",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "直接撬动投资330亿元 前沿技术正在管网“实战验证”",
-        "summary": "【直接撬动投资330亿元 前沿技术正在管网“实战验证”】国家管网集团牵头的战略基础设施场景，入选国家发展改革委首批标志性重大应用场景。目前量子测量、量子通信、工业世界模型等前沿技术已率先在管网试验场完成真实工况验证，管网调度预测精度达98%。依托场景开放机制，成熟技术正向水利、金融等多领域复制，带动上下游产业投资释放，推动前沿技术从行业试验场走向广阔产业大…",
-        "publishedAt": "2026-12-24 02:02:55",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612243962677990.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
+        "title": "美国12月22日COMEX黄金库存-每日更新(百盎司)",
+        "summary": "美国12月22日COMEX黄金库存-每日更新(百盎司)；公布 218993.69，预期 nan，前值 218995.62。",
+        "publishedAt": "2026-12-24 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [
-          "金融"
+          "有色稀土"
         ],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       }
     ]
@@ -147191,7 +147206,7 @@
     }
   ],
   "reports": {
-    "active": "noon",
+    "active": "pre-market",
     "marketLevel": "冰",
     "emotionCycle": "退潮/冰点",
     "positionRule": {
@@ -147204,15 +147219,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-24 03:37:25",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 9 条；主题映射集中在 金融、有色稀土、AI算力。",
+        "generatedAt": "2026-12-24 14:34:55",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 4 条；主题映射集中在 金融、有色稀土、能源。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为冰，总仓位按0%-25%控制。",
               "主线候选：银行；首看 银行 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、有色稀土、AI算力；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、有色稀土、能源；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
