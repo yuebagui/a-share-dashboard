@@ -1,10 +1,12 @@
 {
   "meta": {
     "tradeDate": "2026-12-25",
-    "phase": "盘中快照",
+    "phase": "盘前简报",
     "generatedAt": "2026-12-25 03:32:30",
     "source": "akshare: eastmoney/ths public data",
-    "errors": []
+    "errors": [],
+    "marketGeneratedAt": "2026-12-25 03:32:30",
+    "lastNewsAt": "2026-12-25 14:47:21"
   },
   "indices": [
     {
@@ -140580,29 +140582,34 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-25",
-    "generatedAt": "2026-12-25 03:33:20",
+    "generatedAt": "2026-12-25 14:47:21",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 12 条；主题映射集中在 有色稀土、能源、金融。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 8 条；主题映射集中在 金融、有色稀土、AI算力。",
     "themes": [
       {
-        "name": "有色稀土",
-        "score": 11,
-        "isFocusBoard": false
-      },
-      {
-        "name": "能源",
-        "score": 7,
-        "isFocusBoard": false
-      },
-      {
         "name": "金融",
+        "score": 9,
+        "isFocusBoard": false
+      },
+      {
+        "name": "有色稀土",
+        "score": 9,
+        "isFocusBoard": false
+      },
+      {
+        "name": "AI算力",
         "score": 5,
         "isFocusBoard": false
       },
       {
-        "name": "医药",
-        "score": 2,
+        "name": "半导体",
+        "score": 5,
+        "isFocusBoard": false
+      },
+      {
+        "name": "能源",
+        "score": 3,
         "isFocusBoard": false
       },
       {
@@ -140614,14 +140621,41 @@
         "name": "汽车链",
         "score": 2,
         "isFocusBoard": false
-      },
-      {
-        "name": "半导体",
-        "score": 2,
-        "isFocusBoard": false
       }
     ],
     "items": [
+      {
+        "title": "*ST数源:关于控股子公司拟与关联方签署《物业服务合同》暨关联交易的公告",
+        "summary": "*ST数源(000909)：*ST数源:关于控股子公司拟与关联方签署《物业服务合同》暨关联交易的公告",
+        "publishedAt": "2026-12-25",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/000909/AN202612241833097356.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST数源(000909)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
+      },
+      {
+        "title": "爱施德:关于涉及诉讼的公告",
+        "summary": "爱施德(002416)：爱施德:关于涉及诉讼的公告",
+        "publishedAt": "2026-12-25",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002416/AN202612251833114631.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "爱施德(002416)"
+        ],
+        "importance": 1,
+        "noticeType": "诉讼仲裁"
+      },
       {
         "title": "倍轻松:关于公司部分债务逾期暨股东部分股份被冻结的公告",
         "summary": "倍轻松(688793)：倍轻松:关于公司部分债务逾期暨股东部分股份被冻结的公告",
@@ -140668,7 +140702,7 @@
           "北巴传媒(600386)"
         ],
         "importance": 1,
-        "noticeType": "签订协议"
+        "noticeType": "其他"
       },
       {
         "title": "宇新股份:关于股东减持股份计划期限届满未减持的公告",
@@ -140705,75 +140739,11 @@
         "noticeType": "签订协议"
       },
       {
-        "title": "*ST亚士:亚士创能关于债务豁免事项的公告",
-        "summary": "*ST亚士(603378)：*ST亚士:亚士创能关于债务豁免事项的公告",
-        "publishedAt": "2026-12-25",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603378/AN202612241833101728.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "*ST亚士(603378)"
-        ],
-        "importance": 1,
-        "noticeType": "其他"
-      },
-      {
-        "title": "*ST西旅:关于公司股票停牌的提示性公告",
-        "summary": "*ST西旅(000610)：*ST西旅:关于公司股票停牌的提示性公告",
-        "publishedAt": "2026-12-25",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000610/AN202612241833101522.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "*ST西旅(000610)"
-        ],
-        "importance": 1,
-        "noticeType": "停牌公告"
-      },
-      {
-        "title": "*ST西旅:关于资本公积金转增股本实施后首个交易日开盘参考价调整事项的第三次风险提示公告",
-        "summary": "*ST西旅(000610)：*ST西旅:关于资本公积金转增股本实施后首个交易日开盘参考价调整事项的第三次风险提示公告",
-        "publishedAt": "2026-12-25",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000610/AN202612241833101525.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "*ST西旅(000610)"
-        ],
-        "importance": 1,
-        "noticeType": "其它风险提示公告"
-      },
-      {
-        "title": "*ST春兴:股票交易异常波动公告",
-        "summary": "*ST春兴(002547)：*ST春兴:股票交易异常波动公告",
-        "publishedAt": "2026-12-25",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002547/AN202612241833100790.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "*ST春兴(002547)"
-        ],
-        "importance": 1,
-        "noticeType": "股票交易异常波动"
-      },
-      {
-        "title": "土耳其财政部长表示 市场监管机构将于下周采取提高自由流通股比例的措施",
-        "summary": "土耳其财政部长表示，市场监管机构将于下周采取提高自由流通股比例的措施。",
-        "publishedAt": "2026-12-25 02:48:44",
+        "title": "从“稳”到“进” 2027年政策工具箱有哪些硬招？",
+        "summary": "【从“稳”到“进” 2027年政策工具箱有哪些硬招？】抓手首先在财政。明年财政政策将更加积极有效，意味着政策支持不仅要加力、加量，也要突出“质”和“效”的导向，大力提高资金使用效益，进一步增强对经济增长的撬动效果、风险化解的支撑作用和基本民生的保障力度。另一个抓手在货币。明年要综合运用降准降息等多种货币政策工具，保持流动性充裕。保持社会综合融资成本低位运行。",
+        "publishedAt": "2026-12-25 14:20:00",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612253963708598.html",
+        "url": "https://finance.eastmoney.com/a/202612253964292394.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
@@ -140783,36 +140753,54 @@
         "noticeType": ""
       },
       {
-        "title": "WTI原油期货结算价为每桶80.93美元 跌幅0.44%",
-        "summary": "【行情】WTI原油期货结算价为每桶80.93美元，下跌0.36美元，跌幅0.44%。",
-        "publishedAt": "2026-12-25 02:32:25",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612253963708259.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
+        "title": "爱尔眼科:投资者关系活动记录表",
+        "summary": "爱尔眼科(300015)：爱尔眼科:投资者关系活动记录表",
+        "publishedAt": "2026-12-25",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300015/AN202612251833129865.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "爱尔眼科(300015)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "华康洁净:关于项目中标及收到中标通知书的公告",
+        "summary": "华康洁净(301235)：华康洁净:关于项目中标及收到中标通知书的公告",
+        "publishedAt": "2026-12-25",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301235/AN202612251833129760.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "华康洁净(301235)"
+        ],
+        "importance": 1,
+        "noticeType": "重大合同"
+      },
+      {
+        "title": "关于赛诺威盛科技(北京)股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
+        "summary": "赛诺威盛(A26278)：关于赛诺威盛科技(北京)股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
+        "publishedAt": "2026-12-25",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/A26278/AN202612251833106371.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
         "themes": [
-          "能源"
+          "金融"
         ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "LME金属期货收盘多数上涨",
-        "summary": "【LME金属期货收盘多数上涨】LME金属期货收盘多数上涨，三月期锌收盘上涨67美元，报3659美元/吨；三月期锡收盘上涨987美元，报42033美元/吨；三月期镍收盘上涨196美元，报14976美元/吨；三月期铅收盘上涨4美元，报1886美元/吨；三月期铜收盘上涨162美元，报12061美元/吨；三月期铝收盘下跌19美元，报2604美元/吨。",
-        "publishedAt": "2026-12-25 02:06:07",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612253963705950.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [
-          "有色稀土"
+        "tickers": [
+          "赛诺威盛(A26278)"
         ],
-        "tickers": [],
         "importance": 1,
-        "noticeType": ""
+        "noticeType": "辅导工作总结报告"
       },
       {
         "title": "TCL中环:投资者关系活动记录表",
@@ -140847,46 +140835,17 @@
         "noticeType": "法律意见书"
       },
       {
-        "title": "行云科技:关于公司签订重大销售合同的公告",
-        "summary": "行云科技(300209)：行云科技:关于公司签订重大销售合同的公告",
-        "publishedAt": "2026-12-25",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300209/AN202612241833101730.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "行云科技(300209)"
-        ],
-        "importance": 1,
-        "noticeType": "重大合同"
-      },
-      {
-        "title": "美国货币市场基金资产升至8.08万亿美元",
-        "summary": "【美国货币市场基金资产升至8.08万亿美元】据美国投资公司协会数据显示，美国货币市场基金资产升至8.08万亿美元。",
-        "publishedAt": "2026-12-25 02:26:47",
+        "title": "AI芯片格局明年要“变天” 博通何以成为华尔街“团宠”？",
+        "summary": "【AI芯片格局明年要“变天” 博通何以成为华尔街“团宠”？】在人工智能（AI）基础设施投资出现波动、市场对资本开支可持续性争论加剧之际，博通却成为多家华尔街机构共同看好的半导体标的，成为明年的“团宠”。从摩根大通、花旗到杰富瑞、伯恩斯坦，它们看好博通的核心逻辑并不只是“AI 需求仍在增长”，而是博通正在从通用GPU产业链中，切入超大规模云厂商和前沿模型公司…",
+        "publishedAt": "2026-12-25 14:37:08",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612253963707877.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "美联储周四隔夜逆回购协议（RRP）使用规模为8.5亿美元",
-        "summary": "美联储周四隔夜逆回购协议（RRP）使用规模为8.5亿美元。",
-        "publishedAt": "2026-12-25 02:16:48",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612253963706072.html",
+        "url": "https://finance.eastmoney.com/a/202612253964297052.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
-          "金融"
+          "半导体",
+          "AI算力"
         ],
         "tickers": [],
         "importance": 1,
@@ -140902,6 +140861,52 @@
         "credibility": "财经日历",
         "impact": "宏观关注",
         "themes": [],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月24日iShares白银持仓-每日更新(吨)",
+        "summary": "美国12月24日iShares白银持仓-每日更新(吨)；公布 nan，预期 nan，前值 15688.76。",
+        "publishedAt": "2026-12-25 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月24日SPDR黄金持仓-每日更新(吨)",
+        "summary": "美国12月24日SPDR黄金持仓-每日更新(吨)；公布 nan，预期 nan，前值 1036.93。",
+        "publishedAt": "2026-12-25 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月24日iShares黄金持仓-每日更新(吨)",
+        "summary": "美国12月24日iShares黄金持仓-每日更新(吨)；公布 nan，预期 nan，前值 459.05。",
+        "publishedAt": "2026-12-25 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
         "tickers": [],
         "importance": 2,
         "noticeType": ""
@@ -141072,7 +141077,7 @@
     }
   ],
   "reports": {
-    "active": "noon",
+    "active": "pre-market",
     "marketLevel": "中",
     "emotionCycle": "发酵",
     "positionRule": {
@@ -141085,15 +141090,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-25 03:33:20",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 5 条，风险 12 条；主题映射集中在 有色稀土、能源、金融。",
+        "generatedAt": "2026-12-25 14:47:21",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 8 条；主题映射集中在 金融、有色稀土、AI算力。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "主线候选：人形机器人、机器人概念、减速器；首看 人形机器人 的前排承接和中军量能。",
-              "新闻/公告映射主题：有色稀土、能源、金融；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、有色稀土、AI算力；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -141189,7 +141194,7 @@
               "今日炸板 23 只，追高前先看前排封单和回封质量。",
               "今日跌停 14 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 人形机器人，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：倍轻松:关于公司部分债务逾期暨股东部分股份被冻结的公告；粤宏远Ａ:股票交易异常波动公告。",
+              "新闻/公告风险：*ST数源:关于控股子公司拟与关联方签署《物业服务合同》暨关联交易的公告；爱施德:关于涉及诉讼的公告。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
