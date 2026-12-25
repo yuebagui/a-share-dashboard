@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-25",
     "phase": "盘后复盘",
-    "generatedAt": "2026-12-25 19:06:12",
+    "generatedAt": "2026-12-25 22:58:16",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -140186,24 +140186,24 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-25",
-    "generatedAt": "2026-12-25 19:06:50",
+    "generatedAt": "2026-12-25 22:58:59",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 12 条，风险 6 条；主题映射集中在 有色稀土、金融、半导体。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 8 条；主题映射集中在 有色稀土、金融、AI算力。",
     "themes": [
       {
         "name": "有色稀土",
-        "score": 12,
+        "score": 14,
         "isFocusBoard": false
       },
       {
         "name": "金融",
-        "score": 10,
+        "score": 9,
         "isFocusBoard": false
       },
       {
-        "name": "半导体",
-        "score": 5,
+        "name": "AI算力",
+        "score": 3,
         "isFocusBoard": false
       },
       {
@@ -140212,12 +140212,17 @@
         "isFocusBoard": false
       },
       {
-        "name": "AI算力",
+        "name": "军工",
         "score": 2,
         "isFocusBoard": false
       },
       {
-        "name": "医药",
+        "name": "机器人",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "汽车链",
         "score": 2,
         "isFocusBoard": false
       }
@@ -140240,59 +140245,95 @@
         "noticeType": "其他"
       },
       {
-        "title": "云汉芯城:关于合计持股5%以上股东触及1%整数倍暨提前终止减持计划的公告",
-        "summary": "云汉芯城(301563)：云汉芯城:关于合计持股5%以上股东触及1%整数倍暨提前终止减持计划的公告",
+        "title": "凯大催化:关于公司收到中国证券监督管理委员会立案告知书暨风险提示的公告",
+        "summary": "凯大催化(920974)：凯大催化:关于公司收到中国证券监督管理委员会立案告知书暨风险提示的公告",
         "publishedAt": "2026-12-25",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301563/AN202612251833148780.html",
+        "url": "https://data.eastmoney.com/notices/detail/920974/AN202612251833154338.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "凯大催化(920974)"
+        ],
+        "importance": 1,
+        "noticeType": "其它风险提示公告"
+      },
+      {
+        "title": "凯大催化:关于收到中国证券监督管理委员会冻结决定书暨部分银行账户被冻结的公告",
+        "summary": "凯大催化(920974)：凯大催化:关于收到中国证券监督管理委员会冻结决定书暨部分银行账户被冻结的公告",
+        "publishedAt": "2026-12-25",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920974/AN202612251833154337.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "凯大催化(920974)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
+      },
+      {
+        "title": "*ST田野:第六届董事会第八次会议决议公告",
+        "summary": "*ST田野(920023)：*ST田野:第六届董事会第八次会议决议公告",
+        "publishedAt": "2026-12-25",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920023/AN202612251833152923.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "云汉芯城(301563)"
+          "*ST田野(920023)"
         ],
         "importance": 1,
-        "noticeType": "股东/实际控制人股份减持"
+        "noticeType": "高管人员任职变动"
       },
       {
-        "title": "慧博云通:关于控股股东部分股份质押及解除质押的公告",
-        "summary": "慧博云通(301316)：慧博云通:关于控股股东部分股份质押及解除质押的公告",
+        "title": "*ST田野:高级管理人员变动公告",
+        "summary": "*ST田野(920023)：*ST田野:高级管理人员变动公告",
         "publishedAt": "2026-12-25",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301316/AN202612251833148710.html",
+        "url": "https://data.eastmoney.com/notices/detail/920023/AN202612251833152924.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "慧博云通(301316)"
+          "*ST田野(920023)"
         ],
         "importance": 1,
-        "noticeType": "股份质押、冻结"
+        "noticeType": "高管人员任职变动"
       },
       {
-        "title": "软通动力:关于募集资金三方监管协议进展的公告",
-        "summary": "软通动力(301236)：软通动力:关于募集资金三方监管协议进展的公告",
+        "title": "*ST田野:关于公司股票可能被实施重大违法强制退市的第四次风险提示公告",
+        "summary": "*ST田野(920023)：*ST田野:关于公司股票可能被实施重大违法强制退市的第四次风险提示公告",
         "publishedAt": "2026-12-25",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301236/AN202612251833148716.html",
+        "url": "https://data.eastmoney.com/notices/detail/920023/AN202612251833152922.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "软通动力(301236)"
+          "*ST田野(920023)"
         ],
         "importance": 1,
-        "noticeType": "募集资金使用进展情况"
+        "noticeType": "其它风险提示公告"
       },
       {
-        "title": "国家邮政局对中通快递开展行政约谈",
-        "summary": "【国家邮政局对中通快递开展行政约谈】12月25日，国家邮政局就相关中通快递经营机构存在协议客户安全管理不严格、虚构寄递流程信息等问题，约谈中通快递股份有限公司，要求该公司迅速排查整改问题隐患，健全寄递流程信息管控措施，切实保障消费者合法权益。中通快递股份有限公司表示，严格落实监管要求，认真整改存在问题，提升合规经营能力。",
-        "publishedAt": "2026-12-25 18:53:09",
+        "title": "北京移动：为防控境外电信诈骗风险 将陆续为用户关闭境外来电和短信接收功能",
+        "summary": "【北京移动：为防控境外电信诈骗风险 将陆续为用户关闭境外来电和短信接收功能】12月25日，北京移动发布公告称，为防控境外电信诈骗风险，自2026年12月24日起，将陆续为用户关闭境外来电和短信接收功能。为不影响使用，在关闭前北京移动会通过短信或10086客服征求意见，请及时关注提醒并按需选择。",
+        "publishedAt": "2026-12-25 22:07:57",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612253964467864.html",
+        "url": "https://finance.eastmoney.com/a/202612253964643731.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
@@ -140302,16 +140343,18 @@
         "noticeType": ""
       },
       {
-        "title": "证监会拟加强证券评级机构现场及非现场检查",
-        "summary": "【证监会拟加强证券评级机构现场及非现场检查】证监会拟加强证券评级机构备案管理与日常监管衔接，根据备案情况开展现场和非现场检查。对未按规定报送报告、资料，拒绝或阻碍监管检查，或者不如实提供文件资料的机构，依法给予行政处罚。",
-        "publishedAt": "2026-12-25 18:44:20",
+        "title": "4连板广东鸿图：未取得机器人零部件相关业务量产订单及收入",
+        "summary": "【4连板广东鸿图：未取得机器人零部件相关业务量产订单及收入】广东鸿图(002101.SZ)发布异动公告，公司主要从事精密铝/镁合金零部件产品及汽车内外饰产品相关业务，目前机器人零部件领域相关业务尚处于市场拓展阶段，截至本公告披露日，公司未取得相关业务量产订单及收入，且后续相关业务拓展成效具有不确定性，敬请广大投资者注意投资风险。",
+        "publishedAt": "2026-12-25 22:03:41",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612253964458526.html",
+        "url": "https://finance.eastmoney.com/a/202612253964640695.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
         "themes": [
-          "金融"
+          "机器人",
+          "汽车链",
+          "有色稀土"
         ],
         "tickers": [],
         "importance": 1,
@@ -140366,124 +140409,61 @@
         "noticeType": "创业板重大资产重组法律意见书注册稿"
       },
       {
-        "title": "南凌科技:关于对部分应收账款进行债务重组的公告",
-        "summary": "南凌科技(300921)：南凌科技:关于对部分应收账款进行债务重组的公告",
+        "title": "拓尔思:2026年12月24日投资者关系活动记录表",
+        "summary": "拓尔思(300229)：拓尔思:2026年12月24日投资者关系活动记录表",
         "publishedAt": "2026-12-25",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300921/AN202612251833148833.html",
+        "url": "https://data.eastmoney.com/notices/detail/300229/AN202612251833153216.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "南凌科技(300921)"
-        ],
-        "importance": 1,
-        "noticeType": "债务重组"
-      },
-      {
-        "title": "佳禾智能:关于使用自有资金进行现金管理的公告",
-        "summary": "佳禾智能(300793)：佳禾智能:关于使用自有资金进行现金管理的公告",
-        "publishedAt": "2026-12-25",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300793/AN202612251833148776.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "佳禾智能(300793)"
-        ],
-        "importance": 1,
-        "noticeType": "投资理财"
-      },
-      {
-        "title": "金钟股份:关于作废2022年限制性股票激励计划部分已授予尚未归属的限制性股票的公告",
-        "summary": "金钟股份(301133)：金钟股份:关于作废2022年限制性股票激励计划部分已授予尚未归属的限制性股票的公告",
-        "publishedAt": "2026-12-25",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301133/AN202612251833148714.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "金钟股份(301133)"
-        ],
-        "importance": 1,
-        "noticeType": "股权激励进展公告"
-      },
-      {
-        "title": "江波龙:投资者关系活动记录表",
-        "summary": "江波龙(301308)：江波龙:投资者关系活动记录表",
-        "publishedAt": "2026-12-25",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301308/AN202612251833148721.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "江波龙(301308)"
+          "拓尔思(300229)"
         ],
         "importance": 1,
         "noticeType": "调研活动"
       },
       {
-        "title": "乔锋智能:投资者关系活动记录表",
-        "summary": "乔锋智能(301603)：乔锋智能:投资者关系活动记录表",
+        "title": "九目化学:关于向不特定合格投资者公开发行股票并在北京证券交易所上市所涉代码变更相关事宜的提示性公告",
+        "summary": "九目化学(920313)：九目化学:关于向不特定合格投资者公开发行股票并在北京证券交易所上市所涉代码变更相关事宜的提示性公告",
         "publishedAt": "2026-12-25",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301603/AN202612251833148720.html",
+        "url": "https://data.eastmoney.com/notices/detail/920313/AN202612251833152529.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "九目化学(920313)"
+        ],
+        "importance": 1,
+        "noticeType": "其他"
+      },
+      {
+        "title": "同宇新材:投资者关系活动记录表",
+        "summary": "同宇新材(301630)：同宇新材:投资者关系活动记录表",
+        "publishedAt": "2026-12-25",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301630/AN202612251833152485.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "乔锋智能(301603)"
+          "同宇新材(301630)"
         ],
         "importance": 1,
         "noticeType": "调研活动"
       },
       {
-        "title": "长鑫科技：今日首次回购1352万股公司股份 耗资约5亿元",
-        "summary": "【长鑫科技：今日首次回购1352万股公司股份 耗资约5亿元】长鑫科技(688825.SH)公告称，公司于2026年12月25日通过集中竞价交易方式首次回购股份1352.04万股，占总股本比例0.02%，回购成交最高价37.41元/股，最低价36.53元/股，支付资金总额约5亿元(不含交易费用)。本次回购股份用于减少注册资本、员工持股计划或股权激励及维护公司…",
-        "publishedAt": "2026-12-25 19:01:50",
+        "title": "农业农村部部长张柱：加快先进适用农机研发应用",
+        "summary": "【农业农村部部长张柱：加快先进适用农机研发应用】农业农村部党组书记、部长张柱25日到中国水产科学研究院、农业机械化总站、农村社会事业发展中心、中国农垦经济发展中心调研并检查安全生产工作。在农业机械化总站，张柱深入调研农机试验鉴定、研制推广、安全生产等工作，详细了解农机购置与应用补贴政策实施情况，强调要做细做实农机试验鉴定等工作，优化政策实施方式，加快先进适…",
+        "publishedAt": "2026-12-25 22:48:31",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612253964473150.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "西安奕材：拟约60亿元投建奕斯伟武汉硅材料基地扩产项目 生产半导体用12英寸硅单晶抛光片及外延片",
-        "summary": "【西安奕材：拟约60亿元投建奕斯伟武汉硅材料基地扩产项目 生产半导体用12英寸硅单晶抛光片及外延片】西安奕材(688783.SH)公告称，公司拟在武汉项目基础上追加投资约60亿元建设奕斯伟武汉硅材料基地扩产项目，其中资本金20亿元，武汉东湖新技术开发区管理委员会投资平台出资6亿元，公司以自有资金、引进市场化投资机构等方式出资14亿元，其余约40亿元由项目公…",
-        "publishedAt": "2026-12-25 18:55:07",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612253964470943.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "半导体",
-          "金融"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "*ST纳川：重整投资人一致行动人拟增持不低于5000万元",
-        "summary": "【*ST纳川：重整投资人一致行动人拟增持不低于5000万元】*ST纳川(300198.SZ)公告称，公司重整投资人泉州创新投资及其控股股东的一致行动人泉州产投于2026年12月17日至12月21日通过集中竞价方式增持公司股份148.6万股，增持金额222.17万元，占总股本0.14%。泉州产投等七家一致行动人计划自公告披露日起六个月内，以集中竞价方式合计增…",
-        "publishedAt": "2026-12-25 18:52:56",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612253964470867.html",
+        "url": "https://finance.eastmoney.com/a/202612253964665322.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
@@ -140493,17 +140473,49 @@
         "noticeType": ""
       },
       {
-        "title": "华蓝集团：控股股东拟增持不低于2000万元公司股份",
-        "summary": "【华蓝集团：控股股东拟增持不低于2000万元公司股份】华蓝集团(301027.SZ)公告称，公司控股股东深圳市栩桐投资合伙企业(有限合伙)计划自公告披露之日起3个月内，以集中竞价、大宗交易等深交所允许的方式增持公司股份，拟增持金额不低于2000万元。",
-        "publishedAt": "2026-12-25 18:52:42",
+        "title": "国家数据局：深化数据要素赋能人工智能创新发展",
+        "summary": "【国家数据局：深化数据要素赋能人工智能创新发展】据国家数据局消息，12月25日，2027年全国数据工作会议在北京召开。会议要求，2027年要重点做好以下9个方面工作。一是统筹推进数字中国建设。二是统筹推动数字经济和数字社会建设。三是深化数据资源开发利用。四是深化全国一体化数据市场建设。五是深化数据要素赋能人工智能创新发展。六是深化数据技术标准人才工作。七是…",
+        "publishedAt": "2026-12-25 22:29:00",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612253964472092.html",
+        "url": "https://finance.eastmoney.com/a/202612253964656320.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
-        "themes": [],
+        "themes": [
+          "AI算力"
+        ],
         "tickers": [],
         "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月24日iShares白银持仓-每日更新(吨)",
+        "summary": "美国12月24日iShares白银持仓-每日更新(吨)；公布 15688.76，预期 nan，前值 15688.76。",
+        "publishedAt": "2026-12-25 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月24日SPDR黄金持仓-每日更新(吨)",
+        "summary": "美国12月24日SPDR黄金持仓-每日更新(吨)；公布 1036.93，预期 nan，前值 1036.93。",
+        "publishedAt": "2026-12-25 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 2,
         "noticeType": ""
       }
     ]
@@ -140629,15 +140641,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-25 19:06:50",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 12 条，风险 6 条；主题映射集中在 有色稀土、金融、半导体。",
+        "generatedAt": "2026-12-25 22:58:59",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 8 条；主题映射集中在 有色稀土、金融、AI算力。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为冰，总仓位按0%-25%控制。",
               "主线候选：银行；首看 银行 的前排承接和中军量能。",
-              "新闻/公告映射主题：有色稀土、金融、半导体；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：有色稀土、金融、AI算力；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -140668,7 +140680,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-25 19:06:12",
+        "generatedAt": "2026-12-25 22:58:16",
         "summary": "上午情绪分 0，涨停 24 家，跌停 66 家，炸板 15 家，连板 7 家，最高 4 板。",
         "sections": [
           {
@@ -140707,7 +140719,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-25 19:06:12",
+        "generatedAt": "2026-12-25 22:58:16",
         "summary": "市场温度 冰，情绪周期偏退潮/冰点。亏钱效应占优，先防守再进攻",
         "sections": [
           {
@@ -140733,7 +140745,7 @@
               "今日炸板 15 只，追高前先看前排封单和回封质量。",
               "今日跌停 66 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 机器人概念，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：*ST数源:关于控股子公司拟与关联方签署《物业服务合同》暨关联交易的公告；云汉芯城:关于合计持股5%以上股东触及1%整数倍暨提前终止减持计划的公告。",
+              "新闻/公告风险：*ST数源:关于控股子公司拟与关联方签署《物业服务合同》暨关联交易的公告；凯大催化:关于公司收到中国证券监督管理委员会立案告知书暨风险提示的公告。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
