@@ -1,10 +1,12 @@
 {
   "meta": {
     "tradeDate": "2026-12-25",
-    "phase": "盘后复盘",
+    "phase": "盘前简报",
     "generatedAt": "2026-12-26 03:20:06",
     "source": "akshare: eastmoney/ths public data",
-    "errors": []
+    "errors": [],
+    "marketGeneratedAt": "2026-12-26 03:20:06",
+    "lastNewsAt": "2026-12-28 15:14:45"
   },
   "indices": [
     {
@@ -125430,145 +125432,82 @@
     ]
   },
   "newsBrief": {
-    "tradeDate": "2026-12-25",
-    "generatedAt": "2026-12-26 03:20:36",
+    "tradeDate": "2026-12-28",
+    "generatedAt": "2026-12-28 15:14:45",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 7 条；主题映射集中在 金融、有色稀土、能源。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 12 条，风险 4 条；主题映射集中在 有色稀土、AI算力、能源。",
     "themes": [
       {
-        "name": "金融",
-        "score": 24,
+        "name": "有色稀土",
+        "score": 19,
         "isFocusBoard": false
       },
       {
-        "name": "有色稀土",
-        "score": 12,
+        "name": "AI算力",
+        "score": 5,
         "isFocusBoard": false
       },
       {
         "name": "能源",
-        "score": 8,
+        "score": 5,
         "isFocusBoard": false
       },
       {
-        "name": "半导体",
-        "score": 8,
+        "name": "金融",
+        "score": 4,
         "isFocusBoard": false
       },
       {
-        "name": "低空经济",
+        "name": "机器人",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "汽车链",
         "score": 2,
         "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "*ST数源:关于控股子公司拟与关联方签署《物业服务合同》暨关联交易的公告",
-        "summary": "*ST数源(000909)：*ST数源:关于控股子公司拟与关联方签署《物业服务合同》暨关联交易的公告",
-        "publishedAt": "2026-12-25",
+        "title": "华峰测控:华峰测控关于可转债投资者适当性要求的风险提示性公告",
+        "summary": "华峰测控(688200)：华峰测控:华峰测控关于可转债投资者适当性要求的风险提示性公告",
+        "publishedAt": "2026-12-28",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000909/AN202612241833097356.html",
+        "url": "https://data.eastmoney.com/notices/detail/688200/AN202612271833197298.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "*ST数源(000909)"
+          "华峰测控(688200)"
         ],
         "importance": 1,
         "noticeType": "其他"
       },
       {
-        "title": "凯大催化:关于公司收到中国证券监督管理委员会立案告知书暨风险提示的公告",
-        "summary": "凯大催化(920974)：凯大催化:关于公司收到中国证券监督管理委员会立案告知书暨风险提示的公告",
-        "publishedAt": "2026-12-25",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920974/AN202612251833154338.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "凯大催化(920974)"
-        ],
-        "importance": 1,
-        "noticeType": "其它风险提示公告"
-      },
-      {
-        "title": "凯大催化:关于收到中国证券监督管理委员会冻结决定书暨部分银行账户被冻结的公告",
-        "summary": "凯大催化(920974)：凯大催化:关于收到中国证券监督管理委员会冻结决定书暨部分银行账户被冻结的公告",
-        "publishedAt": "2026-12-25",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920974/AN202612251833154337.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "凯大催化(920974)"
-        ],
-        "importance": 1,
-        "noticeType": "其他"
-      },
-      {
-        "title": "*ST田野:第六届董事会第八次会议决议公告",
-        "summary": "*ST田野(920023)：*ST田野:第六届董事会第八次会议决议公告",
-        "publishedAt": "2026-12-25",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920023/AN202612251833152923.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "*ST田野(920023)"
-        ],
-        "importance": 1,
-        "noticeType": "高管人员任职变动"
-      },
-      {
-        "title": "*ST田野:高级管理人员变动公告",
-        "summary": "*ST田野(920023)：*ST田野:高级管理人员变动公告",
-        "publishedAt": "2026-12-25",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920023/AN202612251833152924.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "*ST田野(920023)"
-        ],
-        "importance": 1,
-        "noticeType": "高管人员任职变动"
-      },
-      {
-        "title": "*ST田野:关于公司股票可能被实施重大违法强制退市的第四次风险提示公告",
-        "summary": "*ST田野(920023)：*ST田野:关于公司股票可能被实施重大违法强制退市的第四次风险提示公告",
-        "publishedAt": "2026-12-25",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920023/AN202612251833152922.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "*ST田野(920023)"
-        ],
-        "importance": 1,
-        "noticeType": "其它风险提示公告"
-      },
-      {
-        "title": "八部门联合发文 为民企参与国家重大项目“划重点”",
-        "summary": "【八部门联合发文 为民企参与国家重大项目“划重点”】民营经济是推进中国式现代化的生力军，是高质量发展的重要基础。拓宽民营企业参与国家重大项目的通道，有助于更好发挥民营经济的生力军作用。2026年12月22日，国家发展改革委、科技部、工业和信息化部等八部门联合印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》（以下简称《实施方案》），从明确参与重…",
-        "publishedAt": "2026-12-26 02:07:06",
+        "title": "涉非法经营犯罪、上市公司退市等 最高法发布指导性案例",
+        "summary": "【涉非法经营犯罪、上市公司退市等 最高法发布指导性案例】为进一步指导各级人民法院依法审理涉金融领域案件，依法惩治违法犯罪，妥善化解矛盾纠纷，不断筑牢金融安全法治屏障，服务防范化解金融风险，同时充分发挥司法裁判规范、教育、引领功能，促进金融市场健康发展，今天，最高人民法院发布6件维护金融安全专题指导性案例，涉及非法经营犯罪、金融机构破产清算、上市公司退市、操…",
+        "publishedAt": "2026-12-28 15:03:21",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612263964699521.html",
+        "url": "https://finance.eastmoney.com/a/202612283965566357.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "企业涨价上瘾！“新美联储通讯社”圣诞发文：美联储恐迎残酷二选一？",
+        "summary": "【企业涨价上瘾！“新美联储通讯社”圣诞发文：美联储恐迎残酷二选一？】素有“新美联储通讯社”之称的著名记者Nick Timiraos，上周末在社交媒体上发出了一则颇为令人揪心的警告——2027年美联储面临的通胀风险，可能已不再源于传统意义上的劳动力市场，而是转移到了产品市场上。",
+        "publishedAt": "2026-12-28 14:54:37",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612283965561933.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
@@ -125578,179 +125517,251 @@
         "noticeType": ""
       },
       {
-        "title": "华宝股份:投资者关系活动记录表",
-        "summary": "华宝股份(300741)：华宝股份:投资者关系活动记录表",
-        "publishedAt": "2026-12-25",
+        "title": "日本央行据悉敦促地区银行加强应对网络安全风险",
+        "summary": "日本央行据悉敦促地区银行加强应对网络安全风险。",
+        "publishedAt": "2026-12-28 14:49:19",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612283965560940.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "4-1本次重大资产重组涉及的拟购买资产最近两年及一期的财务报告和审计报告(确实无法提供的，应当说明原因及相关资产的财务状况和经营成果)(申报稿)(湖南黄金股份有限公司)",
+        "summary": "湖南黄金(002155)：4-1本次重大资产重组涉及的拟购买资产最近两年及一期的财务报告和审计报告(确实无法提供的，应当说明原因及相关资产的财务状况和经营成果)(申报稿)(湖南黄金股份有限公司)",
+        "publishedAt": "2026-12-28",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300741/AN202612251833146395.html",
+        "url": "https://data.eastmoney.com/notices/detail/002155/AN202612281833216078.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [
+          "湖南黄金(002155)"
+        ],
+        "importance": 1,
+        "noticeType": "深主板并购重组审计报告"
+      },
+      {
+        "title": "4-2本次重大资产重组涉及的拟购买资产的评估报告及评估说明，或者估值报告(申报稿)(汇绿生态科技集团股份有限公司)",
+        "summary": "汇绿生态(001267)：4-2本次重大资产重组涉及的拟购买资产的评估报告及评估说明，或者估值报告(申报稿)(汇绿生态科技集团股份有限公司)",
+        "publishedAt": "2026-12-28",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/001267/AN202612281833216075.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "华宝股份(300741)"
+          "汇绿生态(001267)"
+        ],
+        "importance": 1,
+        "noticeType": "深主板并购重组资产评估报告"
+      },
+      {
+        "title": "3-2法律意见书(申报稿)(湖南黄金股份有限公司)",
+        "summary": "湖南黄金(002155)：3-2法律意见书(申报稿)(湖南黄金股份有限公司)",
+        "publishedAt": "2026-12-28",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002155/AN202612281833216077.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [
+          "湖南黄金(002155)"
+        ],
+        "importance": 1,
+        "noticeType": "深主板并购重组法律意见书"
+      },
+      {
+        "title": "3-1独立财务顾问报告(申报稿)(汇绿生态科技集团股份有限公司)",
+        "summary": "汇绿生态(001267)：3-1独立财务顾问报告(申报稿)(汇绿生态科技集团股份有限公司)",
+        "publishedAt": "2026-12-28",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/001267/AN202612281833216082.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "汇绿生态(001267)"
+        ],
+        "importance": 1,
+        "noticeType": "深主板并购重组独立财务顾问报告"
+      },
+      {
+        "title": "3-1独立财务顾问报告(申报稿)(湖南黄金股份有限公司)",
+        "summary": "湖南黄金(002155)：3-1独立财务顾问报告(申报稿)(湖南黄金股份有限公司)",
+        "publishedAt": "2026-12-28",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002155/AN202612281833216080.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [
+          "湖南黄金(002155)"
+        ],
+        "importance": 1,
+        "noticeType": "深主板并购重组独立财务顾问报告"
+      },
+      {
+        "title": "2-1重大资产重组报告书(申报稿)(汇绿生态科技集团股份有限公司)",
+        "summary": "汇绿生态(001267)：2-1重大资产重组报告书(申报稿)(汇绿生态科技集团股份有限公司)",
+        "publishedAt": "2026-12-28",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/001267/AN202612281833216079.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "汇绿生态(001267)"
+        ],
+        "importance": 1,
+        "noticeType": "深主板并购重组报告书申报稿"
+      },
+      {
+        "title": "2-1重大资产重组报告书(申报稿)(湖南黄金股份有限公司)",
+        "summary": "湖南黄金(002155)：2-1重大资产重组报告书(申报稿)(湖南黄金股份有限公司)",
+        "publishedAt": "2026-12-28",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002155/AN202612281833216076.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [
+          "湖南黄金(002155)"
+        ],
+        "importance": 1,
+        "noticeType": "深主板并购重组报告书申报稿"
+      },
+      {
+        "title": "3-2法律意见书(申报稿)(汇绿生态科技集团股份有限公司)",
+        "summary": "汇绿生态(001267)：3-2法律意见书(申报稿)(汇绿生态科技集团股份有限公司)",
+        "publishedAt": "2026-12-28",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/001267/AN202612281833216081.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "汇绿生态(001267)"
+        ],
+        "importance": 1,
+        "noticeType": "深主板并购重组法律意见书"
+      },
+      {
+        "title": "迦南智能:关于重大经营合同预中标的提示性公告",
+        "summary": "迦南智能(300880)：迦南智能:关于重大经营合同预中标的提示性公告",
+        "publishedAt": "2026-12-28",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300880/AN202612281833213111.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "迦南智能(300880)"
+        ],
+        "importance": 1,
+        "noticeType": "重大合同"
+      },
+      {
+        "title": "快意电梯:投资者关系活动记录表",
+        "summary": "快意电梯(002774)：快意电梯:投资者关系活动记录表",
+        "publishedAt": "2026-12-28",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002774/AN202612281833213108.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "快意电梯(002774)"
         ],
         "importance": 1,
         "noticeType": "调研活动"
       },
       {
-        "title": "华海诚科:江苏华海诚科新材料股份有限公司2026年12月投资者关系活动记录表",
-        "summary": "华海诚科(688535)：华海诚科:江苏华海诚科新材料股份有限公司2026年12月投资者关系活动记录表",
-        "publishedAt": "2026-12-25",
+        "title": "东方铁塔:关于项目中标的公告",
+        "summary": "东方铁塔(002545)：东方铁塔:关于项目中标的公告",
+        "publishedAt": "2026-12-28",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688535/AN202612251833144545.html",
+        "url": "https://data.eastmoney.com/notices/detail/002545/AN202612281833213109.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "华海诚科(688535)"
+          "东方铁塔(002545)"
         ],
         "importance": 1,
-        "noticeType": "调研活动"
+        "noticeType": "重大合同"
       },
       {
-        "title": "3-2法律意见书(注册稿)(上海雅创电子集团股份有限公司)",
-        "summary": "雅创电子(301099)：3-2法律意见书(注册稿)(上海雅创电子集团股份有限公司)",
-        "publishedAt": "2026-12-25",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301099/AN202612251833139444.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "雅创电子(301099)"
-        ],
-        "importance": 1,
-        "noticeType": "创业板重大资产重组法律意见书注册稿"
-      },
-      {
-        "title": "拓尔思:2026年12月24日投资者关系活动记录表",
-        "summary": "拓尔思(300229)：拓尔思:2026年12月24日投资者关系活动记录表",
-        "publishedAt": "2026-12-25",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300229/AN202612251833153216.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "拓尔思(300229)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "九目化学:关于向不特定合格投资者公开发行股票并在北京证券交易所上市所涉代码变更相关事宜的提示性公告",
-        "summary": "九目化学(920313)：九目化学:关于向不特定合格投资者公开发行股票并在北京证券交易所上市所涉代码变更相关事宜的提示性公告",
-        "publishedAt": "2026-12-25",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920313/AN202612251833152529.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "九目化学(920313)"
-        ],
-        "importance": 1,
-        "noticeType": "其他"
-      },
-      {
-        "title": "同宇新材:投资者关系活动记录表",
-        "summary": "同宇新材(301630)：同宇新材:投资者关系活动记录表",
-        "publishedAt": "2026-12-25",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301630/AN202612251833152485.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "同宇新材(301630)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "全国粮食和物资储备工作会议召开 抓好粮食保供稳价 提升流通质效",
-        "summary": "【全国粮食和物资储备工作会议召开 抓好粮食保供稳价 提升流通质效】12月24日至25日，全国粮食和物资储备工作会议在北京召开。会议总结2026年粮食和物资储备工作，分析当前形势，部署2027年重点任务。会议指出，2026年，全国粮食和物资储备系统扎实推进粮食和物资储备工作，粮食市场运行保持平稳、粮食流通质效进一步提升，储备实力不断壮大、保障作用有效发挥，制…",
-        "publishedAt": "2026-12-26 01:59:09",
+        "title": "两部门：“十五五”时期 “人工智能+”赋能教育教学多场景应用更加广泛",
+        "summary": "【两部门：“十五五”时期 “人工智能+”赋能教育教学多场景应用更加广泛】教育部、财政部发布关于进一步推进义务教育薄弱环节改善与能力提升工作的意见。意见指出，“十五五”时期，义务教育学校办学条件进一步改善，学校标准化建设全覆盖，按要求达到基本办学条件底线标准；学生寄宿需求基本得到满足，学校教学生活条件持续优化；适应学龄人口结构性变化的资源配置机制更加健全，城…",
+        "publishedAt": "2026-12-28 15:08:09",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612263964695769.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "社保基金境内投资管理办法实施在即 券商迎社保基金托管业务新机遇",
-        "summary": "【社保基金境内投资管理办法实施在即 券商迎社保基金托管业务新机遇】财政部、人力资源社会保障部发布的《全国社会保障基金境内投资管理办法》（以下简称《办法》）将于2027年1月1日正式施行。其中，《办法》将全国社会保障基金（以下简称“社保基金”）托管人范围由商业银行扩大至商业银行以及其他金融机构，为符合条件的券商等非银金融机构参与社保基金托管业务打开了制度空间。",
-        "publishedAt": "2026-12-26 01:34:22",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612263964697494.html",
+        "url": "https://finance.eastmoney.com/a/202612283965568275.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
-          "金融"
+          "AI算力"
         ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "本周机构重点聚焦半导体产业链 中际旭创成调研“团宠”",
-        "summary": "【本周机构重点聚焦半导体产业链 中际旭创成调研“团宠”】本周（12月21日—25日）共有125家A股上市公司接受机构投资者调研。从赚钱效应看，超三成机构调研公司周内实现正收益，其中，恒锋工具涨39.59%；天融信8天4板，本周累计涨23.47%；麦加芯彩涨11.9%。",
-        "publishedAt": "2026-12-26 01:13:40",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612263964695040.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
+        "title": "中国12月28日上期所每日仓单变动-铜(吨)",
+        "summary": "中国12月28日上期所每日仓单变动-铜(吨)；公布 nan，预期 nan，前值 0.0。",
+        "publishedAt": "2026-12-28 15:10",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [
-          "半导体"
+          "有色稀土"
         ],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "东吴证券给予Anthropic“增持”评级",
-        "summary": "东吴证券给予Anthropic“增持”评级。",
-        "publishedAt": "2026-12-26 00:53:45",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612263964694449.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
+        "title": "中国12月28日上期所每日仓单变动-原油(桶)",
+        "summary": "中国12月28日上期所每日仓单变动-原油(桶)；公布 nan，预期 nan，前值 0.0。",
+        "publishedAt": "2026-12-28 15:10",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [
-          "金融"
+          "能源"
         ],
         "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "存储芯片“小巨人”驰拓科技获超10亿C轮融资 中国移动链长基金、中国船舶集团投了",
-        "summary": "【存储芯片“小巨人”驰拓科技获超10亿C轮融资 中国移动链长基金、中国船舶集团投了】近日，浙江驰拓科技有限公司（下称“驰拓科技”）获超10亿元C轮融资。本轮投资方包括中国移动链长基金、中国船舶集团、浙江产投集团、珠海科技产业集团、临安科投集团、中信金石、富浙基金等，老股东中国诚通混改基金再度加码，募集资金将用于产品开发及新一代技术研发。",
-        "publishedAt": "2026-12-26 00:50:26",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612253964684761.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "半导体"
-        ],
-        "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       }
     ]
@@ -125863,7 +125874,7 @@
     }
   ],
   "reports": {
-    "active": "post-market",
+    "active": "pre-market",
     "marketLevel": "冰",
     "emotionCycle": "退潮/冰点",
     "positionRule": {
@@ -125876,15 +125887,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-26 03:20:36",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 7 条；主题映射集中在 金融、有色稀土、能源。",
+        "generatedAt": "2026-12-28 15:14:45",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 12 条，风险 4 条；主题映射集中在 有色稀土、AI算力、能源。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为冰，总仓位按0%-25%控制。",
               "主线候选：银行；首看 银行 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、有色稀土、能源；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：有色稀土、AI算力、能源；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -125980,7 +125991,7 @@
               "今日炸板 15 只，追高前先看前排封单和回封质量。",
               "今日跌停 66 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 机器人概念，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：*ST数源:关于控股子公司拟与关联方签署《物业服务合同》暨关联交易的公告；凯大催化:关于公司收到中国证券监督管理委员会立案告知书暨风险提示的公告。",
+              "新闻/公告风险：华峰测控:华峰测控关于可转债投资者适当性要求的风险提示性公告；涉非法经营犯罪、上市公司退市等 最高法发布指导性案例。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
