@@ -1,8 +1,8 @@
 {
   "meta": {
-    "tradeDate": "2026-12-28",
-    "phase": "盘后复盘",
-    "generatedAt": "2026-12-28 20:28:36",
+    "tradeDate": "2026-12-29",
+    "phase": "盘中快照",
+    "generatedAt": "2026-12-29 02:13:19",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -114653,7 +114653,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "冰",
@@ -114824,160 +114825,135 @@
     ]
   },
   "newsBrief": {
-    "tradeDate": "2026-12-28",
-    "generatedAt": "2026-12-28 20:29:44",
+    "tradeDate": "2026-12-29",
+    "generatedAt": "2026-12-29 02:14:17",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 13 条，风险 5 条；主题映射集中在 金融、有色稀土、军工。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 5 条；主题映射集中在 金融、有色稀土、能源。",
     "themes": [
       {
         "name": "金融",
-        "score": 21,
+        "score": 12,
         "isFocusBoard": false
       },
       {
         "name": "有色稀土",
-        "score": 7,
-        "isFocusBoard": false
-      },
-      {
-        "name": "军工",
-        "score": 3,
+        "score": 12,
         "isFocusBoard": false
       },
       {
         "name": "能源",
-        "score": 3,
+        "score": 5,
+        "isFocusBoard": false
+      },
+      {
+        "name": "军工",
+        "score": 4,
+        "isFocusBoard": false
+      },
+      {
+        "name": "AI算力",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "半导体",
+        "score": 2,
         "isFocusBoard": false
       },
       {
         "name": "机器人",
         "score": 2,
         "isFocusBoard": false
-      },
-      {
-        "name": "新能源",
-        "score": 2,
-        "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "华蓝集团:关于董事股份减持计划期限届满未减持的公告",
-        "summary": "华蓝集团(301027)：华蓝集团:关于董事股份减持计划期限届满未减持的公告",
-        "publishedAt": "2026-12-28",
+        "title": "*ST利源:关于公司股票存在可能因股价低于面值被终止上市的第七次风险提示公告",
+        "summary": "*ST利源(002501)：*ST利源:关于公司股票存在可能因股价低于面值被终止上市的第七次风险提示公告",
+        "publishedAt": "2026-12-29",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301027/AN202612281833227630.html",
+        "url": "https://data.eastmoney.com/notices/detail/002501/AN202612291833245639.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "华蓝集团(301027)"
+          "*ST利源(002501)"
         ],
         "importance": 1,
-        "noticeType": "股东/实际控制人股份减持"
+        "noticeType": "终止上市风险提示"
       },
       {
-        "title": "科恒股份:关于控股子公司重大诉讼及前期诉讼、仲裁事项的进展公告",
-        "summary": "科恒股份(300340)：科恒股份:关于控股子公司重大诉讼及前期诉讼、仲裁事项的进展公告",
-        "publishedAt": "2026-12-28",
+        "title": "*ST利源:详式权益变动报告书",
+        "summary": "*ST利源(002501)：*ST利源:详式权益变动报告书",
+        "publishedAt": "2026-12-29",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300340/AN202612281833227626.html",
+        "url": "https://data.eastmoney.com/notices/detail/002501/AN202612291833245638.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "科恒股份(300340)"
+          "*ST利源(002501)"
         ],
         "importance": 1,
-        "noticeType": "诉讼仲裁"
+        "noticeType": "权益变动报告书"
       },
       {
-        "title": "科恒股份:关于股票交易异常波动的公告",
-        "summary": "科恒股份(300340)：科恒股份:关于股票交易异常波动的公告",
-        "publishedAt": "2026-12-28",
+        "title": "*ST利源:关于控股股东及其一致行动人增持计划进展暨权益变动触及1%及5%整数倍的公告",
+        "summary": "*ST利源(002501)：*ST利源:关于控股股东及其一致行动人增持计划进展暨权益变动触及1%及5%整数倍的公告",
+        "publishedAt": "2026-12-29",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300340/AN202612281833227631.html",
+        "url": "https://data.eastmoney.com/notices/detail/002501/AN202612291833245637.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "科恒股份(300340)"
+          "*ST利源(002501)"
+        ],
+        "importance": 1,
+        "noticeType": "权益变动报告书"
+      },
+      {
+        "title": "*ST利源:股票交易异常波动公告",
+        "summary": "*ST利源(002501)：*ST利源:股票交易异常波动公告",
+        "publishedAt": "2026-12-29",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002501/AN202612291833245640.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "*ST利源(002501)"
         ],
         "importance": 1,
         "noticeType": "股票交易异常波动"
       },
       {
-        "title": "*ST航图：预计年底前无法完成重整程序",
-        "summary": "【*ST航图：预计年底前无法完成重整程序】*ST航图发布风险提示公告，公司预计年底前无法完成重整程序。公司股票价格持续下跌可能触发回售情形，公司短期流动性依然紧张，还存在诉讼、票据逾期、多个银行账户被冻结等问题。若短期内无法妥善解决，公司可能无法兑付可转债回售款。根据《股票上市规则》的相关规定，若公司股票被终止上市，公司可转债也将同步终止上市。",
-        "publishedAt": "2026-12-28 20:25:38",
+        "title": "消费级现货跌价 存储市场呈现结构性分化",
+        "summary": "【消费级现货跌价 存储市场呈现结构性分化】进入12月，存储市场呈现“冰火两重天”态势。一方面，现货市场明显，在截至12月7日的一周内，作为基准的512Gb TLC NAND晶圆现货价下跌20.46%至10.069美元；另一方面，原厂的长约价仍在上涨，2026年四季度常规DRAM合约价环比仍上涨10%至15%。",
+        "publishedAt": "2026-12-29 01:44:34",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612283965842072.html",
+        "url": "https://finance.eastmoney.com/a/202612293966075648.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
         "themes": [
-          "金融"
+          "半导体"
         ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "ST能特：收到湖北证监局行政处罚决定书",
-        "summary": "【ST能特：收到湖北证监局行政处罚决定书】ST能特(002102.SZ)公告称，公司收到证监会湖北监管局《行政处罚决定书》，因2021年至2025年多期报告虚增收入，公司被责令改正、给予警告并处罚款1000万元。",
-        "publishedAt": "2026-12-28 20:17:37",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612283965836154.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "华立科技:关于2024年股票期权与限制性股票激励计划股票期权预留授予部分第一个行权期采用自主行权模式的提示性公告",
-        "summary": "华立科技(301011)：华立科技:关于2024年股票期权与限制性股票激励计划股票期权预留授予部分第一个行权期采用自主行权模式的提示性公告",
-        "publishedAt": "2026-12-28",
+        "title": "关于内蒙古超牌新材料股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
+        "summary": "超牌新材(A26256)：关于内蒙古超牌新材料股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
+        "publishedAt": "2026-12-29",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301011/AN202612281833228077.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "华立科技(301011)"
-        ],
-        "importance": 1,
-        "noticeType": "股权激励进展公告"
-      },
-      {
-        "title": "华立科技:关于2024年股票期权与限制性股票激励计划股票期权首次授予部分第二个行权期采用自主行权模式的提示性公告",
-        "summary": "华立科技(301011)：华立科技:关于2024年股票期权与限制性股票激励计划股票期权首次授予部分第二个行权期采用自主行权模式的提示性公告",
-        "publishedAt": "2026-12-28",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301011/AN202612281833228078.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "华立科技(301011)"
-        ],
-        "importance": 1,
-        "noticeType": "股权激励进展公告"
-      },
-      {
-        "title": "汇隆新材:关于回购公司股份方案的公告",
-        "summary": "汇隆新材(301057)：汇隆新材:关于回购公司股份方案的公告",
-        "publishedAt": "2026-12-28",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301057/AN202612281833227998.html",
+        "url": "https://data.eastmoney.com/notices/detail/A26256/AN202612291833245424.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
@@ -114985,17 +114961,17 @@
           "金融"
         ],
         "tickers": [
-          "汇隆新材(301057)"
+          "超牌新材(A26256)"
         ],
         "importance": 1,
-        "noticeType": "回购预案"
+        "noticeType": "辅导工作总结报告"
       },
       {
-        "title": "汇隆新材:2026-057:回购股份报告书",
-        "summary": "汇隆新材(301057)：汇隆新材:2026-057:回购股份报告书",
-        "publishedAt": "2026-12-28",
+        "title": "关于北京天圣华信息技术股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
+        "summary": "天圣华(A26273)：关于北京天圣华信息技术股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
+        "publishedAt": "2026-12-29",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301057/AN202612281833228004.html",
+        "url": "https://data.eastmoney.com/notices/detail/A26273/AN202612291833245426.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
@@ -115003,17 +114979,17 @@
           "金融"
         ],
         "tickers": [
-          "汇隆新材(301057)"
+          "天圣华(A26273)"
         ],
         "importance": 1,
-        "noticeType": "回购报告书"
+        "noticeType": "辅导工作总结报告"
       },
       {
-        "title": "方盛股份:关于以集中竞价交易方式回购股份方案暨取得金融机构股票回购专项贷款承诺函的公告",
-        "summary": "方盛股份(920662)：方盛股份:关于以集中竞价交易方式回购股份方案暨取得金融机构股票回购专项贷款承诺函的公告",
-        "publishedAt": "2026-12-28",
+        "title": "关于北京雷石天地电子技术股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
+        "summary": "雷石股份(A26263)：关于北京雷石天地电子技术股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
+        "publishedAt": "2026-12-29",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920662/AN202612281833227968.html",
+        "url": "https://data.eastmoney.com/notices/detail/A26263/AN202612291833245422.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
@@ -115021,133 +114997,167 @@
           "金融"
         ],
         "tickers": [
-          "方盛股份(920662)"
+          "雷石股份(A26263)"
         ],
         "importance": 1,
-        "noticeType": "借贷"
+        "noticeType": "辅导工作总结报告"
       },
       {
-        "title": "丹娜生物:对外投资公告",
-        "summary": "丹娜生物(920009)：丹娜生物:对外投资公告",
-        "publishedAt": "2026-12-28",
+        "title": "关于江苏牛牌机械电子股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
+        "summary": "牛牌机电(A25108)：关于江苏牛牌机械电子股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导工作完成报告",
+        "publishedAt": "2026-12-29",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920009/AN202612281833227902.html",
+        "url": "https://data.eastmoney.com/notices/detail/A25108/AN202612291833245427.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "牛牌机电(A25108)"
+        ],
+        "importance": 1,
+        "noticeType": "辅导工作总结报告"
+      },
+      {
+        "title": "新五丰:湖南新五丰股份有限公司拟转让合伙人权益涉及的湖南新五丰一期产业投资基金企业(有限合伙)合伙人全部权益价值资产评估报告(中威正信评报字(2026)第9033号)",
+        "summary": "新五丰(600975)：新五丰:湖南新五丰股份有限公司拟转让合伙人权益涉及的湖南新五丰一期产业投资基金企业(有限合伙)合伙人全部权益价值资产评估报告(中威正信评报字(2026)第9033号)",
+        "publishedAt": "2026-12-29",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600975/AN202612281833241827.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "丹娜生物(920009)"
+          "新五丰(600975)"
         ],
         "importance": 1,
-        "noticeType": "对外项目投资"
+        "noticeType": "其他"
       },
       {
-        "title": "美德乐:关于使用闲置自有资金进行现金管理的进展公告",
-        "summary": "美德乐(920119)：美德乐:关于使用闲置自有资金进行现金管理的进展公告",
-        "publishedAt": "2026-12-28",
+        "title": "新五丰:湖南新五丰一期产业投资基金企业(有限合伙)审计报告(上会师报字(2026)第17883号)",
+        "summary": "新五丰(600975)：新五丰:湖南新五丰一期产业投资基金企业(有限合伙)审计报告(上会师报字(2026)第17883号)",
+        "publishedAt": "2026-12-29",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920119/AN202612281833227787.html",
+        "url": "https://data.eastmoney.com/notices/detail/600975/AN202612281833241832.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "美德乐(920119)"
+          "新五丰(600975)"
         ],
         "importance": 1,
-        "noticeType": "投资理财"
+        "noticeType": "审计报告"
       },
       {
-        "title": "并行科技:2026年第二期股权激励计划股票期权授予公告",
-        "summary": "并行科技(920493)：并行科技:2026年第二期股权激励计划股票期权授予公告",
-        "publishedAt": "2026-12-28",
+        "title": "新五丰:湖南新五丰股份有限公司子公司拟转让合伙人权益涉及的常德现代农业产业投资基金企业(有限合伙)合伙人全部权益价值资产评估报告(中威正信评报字(2026)第9034号)",
+        "summary": "新五丰(600975)：新五丰:湖南新五丰股份有限公司子公司拟转让合伙人权益涉及的常德现代农业产业投资基金企业(有限合伙)合伙人全部权益价值资产评估报告(中威正信评报字(2026)第9034号)",
+        "publishedAt": "2026-12-29",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920493/AN202612281833227525.html",
+        "url": "https://data.eastmoney.com/notices/detail/600975/AN202612281833241826.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "并行科技(920493)"
+          "新五丰(600975)"
         ],
         "importance": 1,
-        "noticeType": "股权激励进展公告"
+        "noticeType": "其他"
       },
       {
-        "title": "并行科技:2026年第二期股权激励计划授予激励对象名单(授予日)",
-        "summary": "并行科技(920493)：并行科技:2026年第二期股权激励计划授予激励对象名单(授予日)",
-        "publishedAt": "2026-12-28",
+        "title": "新五丰:湖南新五丰股份有限公司关于公司及全资子公司出售产业投资基金份额暨关联交易的公告",
+        "summary": "新五丰(600975)：新五丰:湖南新五丰股份有限公司关于公司及全资子公司出售产业投资基金份额暨关联交易的公告",
+        "publishedAt": "2026-12-29",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920493/AN202612281833227524.html",
+        "url": "https://data.eastmoney.com/notices/detail/600975/AN202612281833241828.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "并行科技(920493)"
+          "新五丰(600975)"
         ],
         "importance": 1,
-        "noticeType": "股权激励对象名单"
+        "noticeType": "关联交易"
       },
       {
-        "title": "华统股份：控股股东拟增持9000万元至1.8亿元",
-        "summary": "【华统股份：控股股东拟增持9000万元至1.8亿元】华统股份(002840.SZ)公告称，公司控股股东华统集团计划自公告披露之日起6个月内，通过集中竞价或大宗交易方式增持公司股份，增持金额不低于9000万元且不超过1.8亿元。",
-        "publishedAt": "2026-12-28 20:19:52",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612283965838842.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
+        "title": "美国截至12月23日美联储资产负债表(万亿美元)",
+        "summary": "美国截至12月23日美联储资产负债表(万亿美元)；公布 nan，预期 nan，前值 6.8。",
+        "publishedAt": "2026-12-29 05:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "全聚德：拟2200万元-4200万元回购公司股份",
-        "summary": "【全聚德：拟2200万元-4200万元回购公司股份】全聚德12月28日公告，拟以集中竞价交易方式回购公司股份，回购总金额不低于2200万元且不超过4200万元。回购价格不超过13.35元/股。回购股份将用于实施股权激励计划。回购期限为自董事会审议通过回购股份方案之日起12个月内。",
-        "publishedAt": "2026-12-28 20:16:17",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612283965834263.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
+        "title": "美国12月28日iShares黄金持仓-每日更新(吨)",
+        "summary": "美国12月28日iShares黄金持仓-每日更新(吨)；公布 nan，预期 nan，前值 459.05。",
+        "publishedAt": "2026-12-29 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [
-          "金融"
+          "有色稀土"
         ],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "中材科技：子公司拟34.1亿元投建年产3000万米特种纤维布项目",
-        "summary": "【中材科技：子公司拟34.1亿元投建年产3000万米特种纤维布项目】中材科技(002080.SZ)公告称，公司全资子公司泰山玻璃纤维有限公司拟在山东省泰安市投资34.1亿元建设年产3000万米特种纤维布项目，项目建设期15个月，资金来源为自有资金12.32亿元及银行贷款。",
-        "publishedAt": "2026-12-28 20:14:16",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612283965832968.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
+        "title": "美国12月28日SPDR黄金持仓-每日更新(吨)",
+        "summary": "美国12月28日SPDR黄金持仓-每日更新(吨)；公布 nan，预期 nan，前值 1036.93。",
+        "publishedAt": "2026-12-29 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [
-          "金融"
+          "有色稀土"
         ],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "ST云动：控股股东云内集团拟增持3000万元至5000万元",
-        "summary": "【ST云动：控股股东云内集团拟增持3000万元至5000万元】ST云动(000903.SZ)公告称，公司控股股东云南云内动力集团有限公司基于对公司未来持续稳定发展的信心，计划自公告披露之日起6个月内以集中竞价方式增持公司股份，增持金额不低于3000万元、不高于5000万元。",
-        "publishedAt": "2026-12-28 20:13:17",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612283965832581.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
+        "title": "美国12月24日COMEX黄金库存-每日更新(百盎司)",
+        "summary": "美国12月24日COMEX黄金库存-每日更新(百盎司)；公布 nan，预期 nan，前值 218993.69。",
+        "publishedAt": "2026-12-29 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月28日iShares白银持仓-每日更新(吨)",
+        "summary": "美国12月28日iShares白银持仓-每日更新(吨)；公布 nan，预期 nan，前值 15688.76。",
+        "publishedAt": "2026-12-29 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       }
     ]
@@ -115267,7 +115277,7 @@
     }
   ],
   "reports": {
-    "active": "post-market",
+    "active": "noon",
     "marketLevel": "冰",
     "emotionCycle": "退潮/冰点",
     "positionRule": {
@@ -115280,15 +115290,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-28 20:29:44",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 13 条，风险 5 条；主题映射集中在 金融、有色稀土、军工。",
+        "generatedAt": "2026-12-29 02:14:17",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 5 条；主题映射集中在 金融、有色稀土、能源。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为冰，总仓位按0%-25%控制。",
               "主线候选：元件、通信设备、军工装备；首看 元件 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、有色稀土、军工；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、有色稀土、能源；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -115319,7 +115329,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-28 20:28:36",
+        "generatedAt": "2026-12-29 02:13:19",
         "summary": "上午情绪分 0，涨停 44 家，跌停 46 家，炸板 16 家，连板 6 家，最高 3 板。",
         "sections": [
           {
@@ -115358,7 +115368,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-28 20:28:36",
+        "generatedAt": "2026-12-29 02:13:19",
         "summary": "市场温度 冰，情绪周期偏退潮/冰点。亏钱效应占优，先防守再进攻",
         "sections": [
           {
@@ -115384,7 +115394,7 @@
               "今日炸板 16 只，追高前先看前排封单和回封质量。",
               "今日跌停 46 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 人工智能，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：华蓝集团:关于董事股份减持计划期限届满未减持的公告；科恒股份:关于控股子公司重大诉讼及前期诉讼、仲裁事项的进展公告。",
+              "新闻/公告风险：*ST利源:关于公司股票存在可能因股价低于面值被终止上市的第七次风险提示公告；*ST利源:详式权益变动报告书。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
