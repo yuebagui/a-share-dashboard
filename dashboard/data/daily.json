@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-29",
     "phase": "盘中快照",
-    "generatedAt": "2026-12-29 02:49:33",
+    "generatedAt": "2026-12-29 07:16:52",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -1545,7 +1545,7 @@
       "tags": [
         "家电零部"
       ],
-      "reason": "连续跌停 1，封单 2138.5万，开板 11 次"
+      "reason": "连续跌停 1，封单 2138.5万，开板 12 次"
     },
     {
       "code": "002005",
@@ -114653,7 +114653,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "冰",
@@ -114825,43 +114826,43 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-29",
-    "generatedAt": "2026-12-29 02:50:28",
+    "generatedAt": "2026-12-29 07:17:50",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 6 条；主题映射集中在 金融、有色稀土、能源。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 5 条；主题映射集中在 金融、有色稀土、AI算力。",
     "themes": [
       {
         "name": "金融",
-        "score": 15,
+        "score": 16,
         "isFocusBoard": false
       },
       {
         "name": "有色稀土",
+        "score": 14,
+        "isFocusBoard": false
+      },
+      {
+        "name": "AI算力",
         "score": 12,
         "isFocusBoard": false
       },
       {
         "name": "能源",
-        "score": 5,
+        "score": 6,
         "isFocusBoard": false
       },
       {
-        "name": "军工",
-        "score": 4,
-        "isFocusBoard": false
-      },
-      {
-        "name": "AI算力",
-        "score": 2,
+        "name": "新能源",
+        "score": 3,
         "isFocusBoard": false
       },
       {
         "name": "半导体",
-        "score": 2,
+        "score": 3,
         "isFocusBoard": false
       },
       {
-        "name": "机器人",
+        "name": "医药",
         "score": 2,
         "isFocusBoard": false
       }
@@ -114932,32 +114933,16 @@
         "noticeType": "股票交易异常波动"
       },
       {
-        "title": "美国联邦航空局：延长古巴相关空域飞行限制",
-        "summary": "【美国联邦航空局：延长古巴相关空域飞行限制】美国联邦航空局28日宣布，由于美军在古巴首都哈瓦那“持续军事活动”带来飞行安全风险，将相关空域的飞行限制延长至美东时间29日9时。",
-        "publishedAt": "2026-12-29 02:31:42",
+        "title": "688076，12月30日摘帽",
+        "summary": "【688076，12月30日摘帽】历经一年多的风险警示期，ST诺泰（688076）即将要摘掉“ST”的帽子。12月28日晚间，ST诺泰公告称，上交所已同意公司撤销其他风险警示。公司股票将于12月29日停牌一天，并于12月30日起复牌交易并撤销其他风险警示，证券简称由“ST诺泰”变更为“诺泰生物”。",
+        "publishedAt": "2026-12-29 07:05:02",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612293966088230.html",
+        "url": "https://finance.eastmoney.com/a/202612293966128539.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
         "themes": [
-          "军工"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "消费级现货跌价 存储市场呈现结构性分化",
-        "summary": "【消费级现货跌价 存储市场呈现结构性分化】进入12月，存储市场呈现“冰火两重天”态势。一方面，现货市场明显，在截至12月7日的一周内，作为基准的512Gb TLC NAND晶圆现货价下跌20.46%至10.069美元；另一方面，原厂的长约价仍在上涨，2026年四季度常规DRAM合约价环比仍上涨10%至15%。",
-        "publishedAt": "2026-12-29 01:44:34",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612293966075648.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [
-          "半导体"
+          "金融"
         ],
         "tickers": [],
         "importance": 1,
@@ -115100,16 +115085,50 @@
         "noticeType": "关联交易"
       },
       {
-        "title": "美联储周一隔夜逆回购协议（RRP）使用规模为8.5亿美元",
-        "summary": "美联储周一隔夜逆回购协议（RRP）使用规模为8.5亿美元。",
-        "publishedAt": "2026-12-29 02:23:55",
+        "title": "求解算电协同方程式：规划、储能与市场机制联动破局",
+        "summary": "【求解算电协同方程式：规划、储能与市场机制联动破局】算力建设周期通常以月计，电力工程建设则以年计。在指数级膨胀的智算需求与线性推进的电力基建之间，这条时间鸿沟，正成为当下算电协同最突出的矛盾。2026年，算电协同从政策概念、单点试点加速迈向规模化实践。",
+        "publishedAt": "2026-12-29 07:10:19",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612293966082332.html",
+        "url": "https://finance.eastmoney.com/a/202612293966136310.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
         "themes": [
-          "金融"
+          "AI算力",
+          "新能源",
+          "能源"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "芯片供应商瑶芯微香港IPO公开发售部分获约3371倍认购",
+        "summary": "【芯片供应商瑶芯微香港IPO公开发售部分获约3371倍认购】根据港交所周一晚间披露的文件，瑶芯微香港IPO面向散户投资者的公开发售部分获约3371倍认购。国际发售部分获2.55倍认购。瑶芯微香港IPO发行价定为每股26.4港元，公司发行约1890万股股份，股票将于12月29日开始交易。",
+        "publishedAt": "2026-12-29 07:09:53",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612293966137543.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [
+          "半导体"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "国产GPU龙头摩尔线程拟发四款GPU新品 前三季度营收增逾3倍",
+        "summary": "【国产GPU龙头摩尔线程拟发四款GPU新品 前三季度营收增逾3倍】12月28日盘后，摩尔线程-U（SH688795，股价320.11元）发布《关于发布新产品的自愿性披露公告》，称公司拟在2026摩尔线程MUSA开发者大会发布应用于AI（人工智能）大模型训练、推理等场景的新产品，包括MTTS6000、MTTT1000及相关AI基础设施产品，以及MTTS180…",
+        "publishedAt": "2026-12-29 06:03:57",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612283966026246.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [
+          "AI算力"
         ],
         "tickers": [],
         "importance": 1,
@@ -115132,22 +115151,6 @@
       {
         "title": "美国12月28日iShares黄金持仓-每日更新(吨)",
         "summary": "美国12月28日iShares黄金持仓-每日更新(吨)；公布 nan，预期 nan，前值 459.05。",
-        "publishedAt": "2026-12-29 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月28日SPDR黄金持仓-每日更新(吨)",
-        "summary": "美国12月28日SPDR黄金持仓-每日更新(吨)；公布 nan，预期 nan，前值 1036.93。",
         "publishedAt": "2026-12-29 06:30",
         "source": "百度财经日历",
         "url": "",
@@ -115291,15 +115294,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-29 02:50:28",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 6 条；主题映射集中在 金融、有色稀土、能源。",
+        "generatedAt": "2026-12-29 07:17:50",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 5 条；主题映射集中在 金融、有色稀土、AI算力。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为冰，总仓位按0%-25%控制。",
               "主线候选：元件、通信设备、军工装备；首看 元件 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、有色稀土、能源；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、有色稀土、AI算力；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -115330,7 +115333,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-29 02:49:33",
+        "generatedAt": "2026-12-29 07:16:52",
         "summary": "上午情绪分 0，涨停 44 家，跌停 46 家，炸板 16 家，连板 6 家，最高 3 板。",
         "sections": [
           {
@@ -115369,7 +115372,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-29 02:49:33",
+        "generatedAt": "2026-12-29 07:16:52",
         "summary": "市场温度 冰，情绪周期偏退潮/冰点。亏钱效应占优，先防守再进攻",
         "sections": [
           {
