@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-29",
     "phase": "盘中快照",
-    "generatedAt": "2026-12-29 02:13:19",
+    "generatedAt": "2026-12-29 02:49:33",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -111805,7 +111805,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "冰",
@@ -111977,14 +111978,14 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-29",
-    "generatedAt": "2026-12-29 02:14:17",
+    "generatedAt": "2026-12-29 02:50:28",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 5 条；主题映射集中在 金融、有色稀土、能源。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 6 条；主题映射集中在 金融、有色稀土、能源。",
     "themes": [
       {
         "name": "金融",
-        "score": 12,
+        "score": 15,
         "isFocusBoard": false
       },
       {
@@ -112082,6 +112083,22 @@
         ],
         "importance": 1,
         "noticeType": "股票交易异常波动"
+      },
+      {
+        "title": "美国联邦航空局：延长古巴相关空域飞行限制",
+        "summary": "【美国联邦航空局：延长古巴相关空域飞行限制】美国联邦航空局28日宣布，由于美军在古巴首都哈瓦那“持续军事活动”带来飞行安全风险，将相关空域的飞行限制延长至美东时间29日9时。",
+        "publishedAt": "2026-12-29 02:31:42",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612293966088230.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "军工"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
       },
       {
         "title": "消费级现货跌价 存储市场呈现结构性分化",
@@ -112236,6 +112253,22 @@
         "noticeType": "关联交易"
       },
       {
+        "title": "美联储周一隔夜逆回购协议（RRP）使用规模为8.5亿美元",
+        "summary": "美联储周一隔夜逆回购协议（RRP）使用规模为8.5亿美元。",
+        "publishedAt": "2026-12-29 02:23:55",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612293966082332.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
         "title": "美国截至12月23日美联储资产负债表(万亿美元)",
         "summary": "美国截至12月23日美联储资产负债表(万亿美元)；公布 nan，预期 nan，前值 6.8。",
         "publishedAt": "2026-12-29 05:30",
@@ -112277,36 +112310,6 @@
         "themes": [
           "有色稀土"
         ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月24日COMEX黄金库存-每日更新(百盎司)",
-        "summary": "美国12月24日COMEX黄金库存-每日更新(百盎司)；公布 nan，预期 nan，前值 218993.69。",
-        "publishedAt": "2026-12-29 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月28日iShares白银持仓-每日更新(吨)",
-        "summary": "美国12月28日iShares白银持仓-每日更新(吨)；公布 nan，预期 nan，前值 15688.76。",
-        "publishedAt": "2026-12-29 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
         "tickers": [],
         "importance": 2,
         "noticeType": ""
@@ -112441,8 +112444,8 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-29 02:14:17",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 8 条，风险 5 条；主题映射集中在 金融、有色稀土、能源。",
+        "generatedAt": "2026-12-29 02:50:28",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 6 条；主题映射集中在 金融、有色稀土、能源。",
         "sections": [
           {
             "title": "今日先看",
@@ -112480,7 +112483,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-29 02:13:19",
+        "generatedAt": "2026-12-29 02:49:33",
         "summary": "上午情绪分 0，涨停 44 家，跌停 46 家，炸板 16 家，连板 6 家，最高 3 板。",
         "sections": [
           {
@@ -112519,7 +112522,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-29 02:13:19",
+        "generatedAt": "2026-12-29 02:49:33",
         "summary": "市场温度 冰，情绪周期偏退潮/冰点。亏钱效应占优，先防守再进攻",
         "sections": [
           {
