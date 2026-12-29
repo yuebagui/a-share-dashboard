@@ -1,12 +1,10 @@
 {
   "meta": {
-    "tradeDate": "2026-12-29",
-    "phase": "盘后复盘",
-    "generatedAt": "2026-12-29 23:59:37",
+    "tradeDate": "2026-12-30",
+    "phase": "盘中快照",
+    "generatedAt": "2026-12-30 00:21:07",
     "source": "akshare: eastmoney/ths public data",
-    "errors": [
-      "limit-downs: HTTPSConnectionPool(host='push2ex.eastmoney.com', port=443): Max retries exceeded with url: /getTopicDTPool?ut=7eea3edcaed734bea9cbfc24409ed989&dpt=wz.ztzt&Pageindex=0&pagesize=10000&sort=fund%3Aasc&date=20261229 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
-    ]
+    "errors": []
   },
   "indices": [
     {
@@ -55,10 +53,10 @@
     "note": "沪市+深市；创业板、科创板已包含在对应市场，不重复累计。"
   },
   "emotion": {
-    "score": 100,
-    "tag": "强势",
-    "title": "赚钱效应强，围绕主线前排做确认",
-    "brief": "涨停 60 家，跌停 0 家，炸板 15 家，连板 7 家，最高 4 板。",
+    "score": 71,
+    "tag": "中等偏强",
+    "title": "题材活跃，等分歧后的承接",
+    "brief": "涨停 60 家，跌停 15 家，炸板 15 家，连板 7 家，最高 4 板。",
     "factors": [
       {
         "label": "涨停家数",
@@ -67,7 +65,7 @@
       },
       {
         "label": "跌停家数",
-        "value": "0",
+        "value": "15",
         "valueClass": "down"
       },
       {
@@ -84,7 +82,7 @@
   },
   "temperature": {
     "limitUp": 60,
-    "limitDown": 0,
+    "limitDown": 15,
     "failRate": 20,
     "maxLadder": 4
   },
@@ -1645,10 +1643,147 @@
   ],
   "risks": [
     "今日炸板 15 只，追高前先看前排封单和回封质量。",
+    "今日跌停 15 只，负反馈未完全消失，后排题材容错率下降。",
     "概念资金最活跃为 5G，若明日资金转负，相关后排股要防冲高回落。",
     "板块资金是短线情绪线索，不替代公告、财报和订单验证。"
   ],
-  "limitDowns": [],
+  "limitDowns": [
+    {
+      "code": "000029",
+      "name": "深深房Ａ",
+      "changePct": "-9.99",
+      "tags": [
+        "房地产开"
+      ],
+      "reason": "连续跌停 2，封单 829.8万，开板 0 次"
+    },
+    {
+      "code": "002314",
+      "name": "南山控股",
+      "changePct": "-10.07",
+      "tags": [
+        "房地产开"
+      ],
+      "reason": "连续跌停 1，封单 1093.3万，开板 1 次"
+    },
+    {
+      "code": "600518",
+      "name": "康美药业",
+      "changePct": "-9.65",
+      "tags": [
+        "中药Ⅱ"
+      ],
+      "reason": "连续跌停 1，封单 2266.0万，开板 0 次"
+    },
+    {
+      "code": "603458",
+      "name": "勘设股份",
+      "changePct": "-9.99",
+      "tags": [
+        "工程咨询"
+      ],
+      "reason": "连续跌停 2，封单 4611.6万，开板 0 次"
+    },
+    {
+      "code": "000980",
+      "name": "众泰汽车",
+      "changePct": "-10.34",
+      "tags": [
+        "乘用车"
+      ],
+      "reason": "连续跌停 1，封单 5709.6万，开板 1 次"
+    },
+    {
+      "code": "000926",
+      "name": "福星股份",
+      "changePct": "-8.89",
+      "tags": [
+        "房地产开"
+      ],
+      "reason": "连续跌停 9，封单 6574.6万，开板 0 次"
+    },
+    {
+      "code": "002269",
+      "name": "美邦服饰",
+      "changePct": "-10.00",
+      "tags": [
+        "服装家纺"
+      ],
+      "reason": "连续跌停 8，封单 9580.9万，开板 0 次"
+    },
+    {
+      "code": "000564",
+      "name": "供销大集",
+      "changePct": "-10.34",
+      "tags": [
+        "一般零售"
+      ],
+      "reason": "连续跌停 1，封单 1.2亿，开板 1 次"
+    },
+    {
+      "code": "002681",
+      "name": "奋达科技",
+      "changePct": "-10.05",
+      "tags": [
+        "消费电子"
+      ],
+      "reason": "连续跌停 3，封单 1.5亿，开板 0 次"
+    },
+    {
+      "code": "002405",
+      "name": "四维图新",
+      "changePct": "-10.04",
+      "tags": [
+        "软件开发"
+      ],
+      "reason": "连续跌停 1，封单 1.6亿，开板 0 次"
+    },
+    {
+      "code": "002146",
+      "name": "荣盛发展",
+      "changePct": "-10.81",
+      "tags": [
+        "房地产开"
+      ],
+      "reason": "连续跌停 8，封单 1.9亿，开板 0 次"
+    },
+    {
+      "code": "600606",
+      "name": "绿地控股",
+      "changePct": "-9.46",
+      "tags": [
+        "房地产开"
+      ],
+      "reason": "连续跌停 2，封单 2.4亿，开板 0 次"
+    },
+    {
+      "code": "600567",
+      "name": "山鹰国际",
+      "changePct": "-10.64",
+      "tags": [
+        "造纸"
+      ],
+      "reason": "连续跌停 6，封单 2.9亿，开板 0 次"
+    },
+    {
+      "code": "600157",
+      "name": "永泰能源",
+      "changePct": "-10.38",
+      "tags": [
+        "电力"
+      ],
+      "reason": "连续跌停 1，封单 2.9亿，开板 1 次"
+    },
+    {
+      "code": "002607",
+      "name": "中公教育",
+      "changePct": "-9.78",
+      "tags": [
+        "教育"
+      ],
+      "reason": "连续跌停 5，封单 4.9亿，开板 0 次"
+    }
+  ],
   "watchPlan": [
     {
       "title": "最强概念",
@@ -1668,7 +1803,7 @@
     "generatedAt": "2026-12-29 03:16:03",
     "scoreThreshold": 60,
     "universe": "沪深主板+创业板，排除ST/退市/数据不足",
-    "marketLevel": "强",
+    "marketLevel": "中",
     "summary": [
       {
         "title": "沪深主板",
@@ -114497,11 +114632,11 @@
     "source": "full-universe technical scan"
   },
   "executionPlan": {
-    "marketLevel": "强",
-    "emotionScore": 100,
-    "totalPosition": "75%-100%",
-    "singlePosition": "不超过50%",
-    "stance": "可主动围绕主线前排做确认，但后排只看不追。",
+    "marketLevel": "中",
+    "emotionScore": 71,
+    "totalPosition": "50%-75%",
+    "singlePosition": "不超过35%",
+    "stance": "只做主线核心和容量确认，等待分歧后的承接。",
     "focusThemes": [
       "网络安全",
       "信创",
@@ -114657,25 +114792,27 @@
     ]
   },
   "newsBrief": {
-    "tradeDate": "2026-12-29",
-    "generatedAt": "2026-12-30 00:01:20",
+    "tradeDate": "2026-12-30",
+    "generatedAt": "2026-12-30 00:22:18",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
-    "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 13 条，风险 3 条；主题映射集中在 有色稀土、金融、能源。",
+    "errors": [
+      "macro-calendar: Failed to obtain Baidu cookies: Network request failed: Failed to perform, curl: (28) Connection timed out after 10000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+    ],
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 10 条；主题映射集中在 金融、AI算力、有色稀土。",
     "themes": [
       {
-        "name": "有色稀土",
-        "score": 14,
-        "isFocusBoard": false
-      },
-      {
         "name": "金融",
-        "score": 6,
+        "score": 10,
         "isFocusBoard": false
       },
       {
-        "name": "能源",
+        "name": "AI算力",
         "score": 3,
+        "isFocusBoard": false
+      },
+      {
+        "name": "有色稀土",
+        "score": 2,
         "isFocusBoard": false
       },
       {
@@ -114686,171 +114823,175 @@
     ],
     "items": [
       {
-        "title": "*ST利源:关于公司股票存在可能因股价低于面值被终止上市的第七次风险提示公告",
-        "summary": "*ST利源(002501)：*ST利源:关于公司股票存在可能因股价低于面值被终止上市的第七次风险提示公告",
-        "publishedAt": "2026-12-29",
+        "title": "*ST华幸:华夏幸福基业股份有限公司详式权益变动报告书(杭州骋风而今)",
+        "summary": "*ST华幸(600340)：*ST华幸:华夏幸福基业股份有限公司详式权益变动报告书(杭州骋风而今)",
+        "publishedAt": "2026-12-30",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002501/AN202612291833245639.html",
+        "url": "https://data.eastmoney.com/notices/detail/600340/AN202612291833327160.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "*ST利源(002501)"
+          "*ST华幸(600340)"
         ],
         "importance": 1,
-        "noticeType": "终止上市风险提示"
+        "noticeType": "权益变动报告书"
       },
       {
-        "title": "深交所:ST汇洲_监管函",
-        "summary": "汇洲智能(002122)：深交所:ST汇洲_监管函",
-        "publishedAt": "2026-12-29",
+        "title": "*ST华幸:华夏幸福基业股份有限公司关于股东权益变动暨控股股东及实际控制人拟发生变更的提示性公告",
+        "summary": "*ST华幸(600340)：*ST华幸:华夏幸福基业股份有限公司关于股东权益变动暨控股股东及实际控制人拟发生变更的提示性公告",
+        "publishedAt": "2026-12-30",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002122/AN202612291833326162.html",
+        "url": "https://data.eastmoney.com/notices/detail/600340/AN202612291833327162.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "汇洲智能(002122)"
+          "*ST华幸(600340)"
         ],
         "importance": 1,
-        "noticeType": "深交所股票监管函"
+        "noticeType": "权益变动报告书"
       },
       {
-        "title": "*ST康乐:关于公司股票存在可能因市值低于3亿元被终止上市的风险提示公告",
-        "summary": "*ST康乐(920575)：*ST康乐:关于公司股票存在可能因市值低于3亿元被终止上市的风险提示公告",
-        "publishedAt": "2026-12-29",
+        "title": "*ST华幸:华夏幸福基业股份有限公司简式权益变动报告书(平安人寿)",
+        "summary": "*ST华幸(600340)：*ST华幸:华夏幸福基业股份有限公司简式权益变动报告书(平安人寿)",
+        "publishedAt": "2026-12-30",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920575/AN202612291833324921.html",
+        "url": "https://data.eastmoney.com/notices/detail/600340/AN202612291833327159.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "*ST康乐(920575)"
+          "*ST华幸(600340)"
         ],
         "importance": 1,
-        "noticeType": "终止上市风险提示"
+        "noticeType": "权益变动报告书"
       },
       {
-        "title": "中化国际:投资者关系活动记录表(2026年12月25日)",
-        "summary": "中化国际(600500)：中化国际:投资者关系活动记录表(2026年12月25日)",
-        "publishedAt": "2026-12-29",
+        "title": "*ST华幸:中天国富证券有限公司关于华夏幸福基业股份有限公司详式权益变动报告书之财务顾问核查意见",
+        "summary": "*ST华幸(600340)：*ST华幸:中天国富证券有限公司关于华夏幸福基业股份有限公司详式权益变动报告书之财务顾问核查意见",
+        "publishedAt": "2026-12-30",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600500/AN202612291833309475.html",
+        "url": "https://data.eastmoney.com/notices/detail/600340/AN202612291833327158.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
         "tickers": [
-          "中化国际(600500)"
+          "*ST华幸(600340)"
         ],
         "importance": 1,
-        "noticeType": "调研活动"
+        "noticeType": "保荐/核查意见"
       },
       {
-        "title": "迦南智能:关于重大经营合同中标的公告",
-        "summary": "迦南智能(300880)：迦南智能:关于重大经营合同中标的公告",
-        "publishedAt": "2026-12-29",
+        "title": "*ST华幸:华夏幸福基业股份有限公司简式权益变动报告书(华夏控股)",
+        "summary": "*ST华幸(600340)：*ST华幸:华夏幸福基业股份有限公司简式权益变动报告书(华夏控股)",
+        "publishedAt": "2026-12-30",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300880/AN202612291833307388.html",
+        "url": "https://data.eastmoney.com/notices/detail/600340/AN202612291833327161.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
-        "impact": "催化",
+        "impact": "风险",
         "themes": [],
         "tickers": [
-          "迦南智能(300880)"
+          "*ST华幸(600340)"
         ],
         "importance": 1,
-        "noticeType": "重大合同"
+        "noticeType": "权益变动报告书"
       },
       {
-        "title": "国电南自:投资者关系活动记录表20261229",
-        "summary": "国电南自(600268)：国电南自:投资者关系活动记录表20261229",
-        "publishedAt": "2026-12-29",
+        "title": "兰石重装:兰石集团关于对兰石重装股票异常波动的问询函的回函",
+        "summary": "兰石重装(603169)：兰石重装:兰石集团关于对兰石重装股票异常波动的问询函的回函",
+        "publishedAt": "2026-12-30",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600268/AN202612291833306331.html",
+        "url": "https://data.eastmoney.com/notices/detail/603169/AN202612291833326347.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
-        "impact": "催化",
+        "impact": "风险",
         "themes": [],
         "tickers": [
-          "国电南自(600268)"
+          "兰石重装(603169)"
         ],
         "importance": 1,
-        "noticeType": "调研活动"
+        "noticeType": "回复问询函公告"
       },
       {
-        "title": "中力股份:浙江中力机械股份有限公司投资者关系活动记录表-2026-010",
-        "summary": "中力股份(603194)：中力股份:浙江中力机械股份有限公司投资者关系活动记录表-2026-010",
-        "publishedAt": "2026-12-29",
+        "title": "兰石重装:兰石重装股票交易异常波动公告",
+        "summary": "兰石重装(603169)：兰石重装:兰石重装股票交易异常波动公告",
+        "publishedAt": "2026-12-30",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603194/AN202612291833304482.html",
+        "url": "https://data.eastmoney.com/notices/detail/603169/AN202612291833326346.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
-        "impact": "催化",
+        "impact": "风险",
         "themes": [],
         "tickers": [
-          "中力股份(603194)"
+          "兰石重装(603169)"
         ],
         "importance": 1,
-        "noticeType": "调研活动"
+        "noticeType": "股票交易异常波动"
       },
       {
-        "title": "雅戈尔:2026年12月25日投资者关系活动记录表_001",
-        "summary": "雅戈尔(600177)：雅戈尔:2026年12月25日投资者关系活动记录表_001",
-        "publishedAt": "2026-12-29",
+        "title": "兰石重装:甘肃国投关于对《兰石重装股票交易异常波动问询函》的回函",
+        "summary": "兰石重装(603169)：兰石重装:甘肃国投关于对《兰石重装股票交易异常波动问询函》的回函",
+        "publishedAt": "2026-12-30",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600177/AN202612291833304478.html",
+        "url": "https://data.eastmoney.com/notices/detail/603169/AN202612291833326345.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
-        "impact": "催化",
+        "impact": "风险",
         "themes": [],
         "tickers": [
-          "雅戈尔(600177)"
+          "兰石重装(603169)"
         ],
         "importance": 1,
-        "noticeType": "调研活动"
+        "noticeType": "回复问询函公告"
       },
       {
-        "title": "路斯股份:与私募基金合作投资的进展公告",
-        "summary": "路斯股份(920419)：路斯股份:与私募基金合作投资的进展公告",
-        "publishedAt": "2026-12-29",
+        "title": "兰州黄河:关于最近五年被证券监管部门和交易所采取处罚或监管措施及整改情况的公告",
+        "summary": "兰州黄河(000929)：兰州黄河:关于最近五年被证券监管部门和交易所采取处罚或监管措施及整改情况的公告",
+        "publishedAt": "2026-12-30",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920419/AN202612291833325936.html",
+        "url": "https://data.eastmoney.com/notices/detail/000929/AN202612291833325350.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
         "tickers": [
-          "路斯股份(920419)"
+          "兰州黄河(000929)"
         ],
         "importance": 1,
-        "noticeType": "投资设立公司"
+        "noticeType": "处罚"
       },
       {
-        "title": "苏文电能:关于部分募投项目延期的公告",
-        "summary": "苏文电能(300982)：苏文电能:关于部分募投项目延期的公告",
-        "publishedAt": "2026-12-29",
+        "title": "兰州黄河:关于认购对象及其一致行动人承诺特定期间不减持公司股票的公告",
+        "summary": "兰州黄河(000929)：兰州黄河:关于认购对象及其一致行动人承诺特定期间不减持公司股票的公告",
+        "publishedAt": "2026-12-30",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300982/AN202612291833324465.html",
+        "url": "https://data.eastmoney.com/notices/detail/000929/AN202612291833325330.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
-        "impact": "催化",
+        "impact": "风险",
         "themes": [],
         "tickers": [
-          "苏文电能(300982)"
+          "兰州黄河(000929)"
         ],
         "importance": 1,
-        "noticeType": "变更募集资金投资项目"
+        "noticeType": "其他"
       },
       {
-        "title": "苏文电能:关于增加回购股份资金总额暨调整回购方案的公告",
-        "summary": "苏文电能(300982)：苏文电能:关于增加回购股份资金总额暨调整回购方案的公告",
-        "publishedAt": "2026-12-29",
+        "title": "辽港股份:辽宁港口股份有限公司关于以集中竞价交易方式回购公司股份方案的公告",
+        "summary": "辽港股份(601880)：辽港股份:辽宁港口股份有限公司关于以集中竞价交易方式回购公司股份方案的公告",
+        "publishedAt": "2026-12-30",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300982/AN202612291833324464.html",
+        "url": "https://data.eastmoney.com/notices/detail/601880/AN202612291833326736.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
@@ -114858,26 +114999,42 @@
           "金融"
         ],
         "tickers": [
-          "苏文电能(300982)"
+          "辽港股份(601880)"
         ],
         "importance": 1,
-        "noticeType": "回购方案修订"
+        "noticeType": "回购预案"
       },
       {
-        "title": "苏文电能:关于作废处理2021年限制性股票激励计划部分限制性股票",
-        "summary": "苏文电能(300982)：苏文电能:关于作废处理2021年限制性股票激励计划部分限制性股票",
-        "publishedAt": "2026-12-29",
+        "title": "兰州黄河:关于本次向特定对象发行股票不存在直接或通过利益相关方向参与认购的投资者提供财务资助或补偿的公告",
+        "summary": "兰州黄河(000929)：兰州黄河:关于本次向特定对象发行股票不存在直接或通过利益相关方向参与认购的投资者提供财务资助或补偿的公告",
+        "publishedAt": "2026-12-30",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300982/AN202612291833324466.html",
+        "url": "https://data.eastmoney.com/notices/detail/000929/AN202612291833325329.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "苏文电能(300982)"
+          "兰州黄河(000929)"
         ],
         "importance": 1,
-        "noticeType": "股权激励计划"
+        "noticeType": "获得补贴（资助）"
+      },
+      {
+        "title": "我国原创身份认证技术纳入国际标准",
+        "summary": "【我国原创身份认证技术纳入国际标准】用户登录时输入私有口令和PBC（基于私有口令的凭证）密文文件，便可生成不可伪造的认证令牌供服务器密码机验证，使得用户端不需要使用防篡改硬件来保护秘密凭证，实现身份认证技术的创造性突破。从中国科学院软件研究所获悉，这项由中国科学院软件研究所团队自主研发的AUTHKEY软件强认证技术近日纳入ISO/IEC国际标准。",
+        "publishedAt": "2026-12-30 00:14:28",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612303967251447.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "催化",
+        "themes": [
+          "AI算力"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
       },
       {
         "title": "人大常委会｜财政预算事项备案审查工作取得新进展",
@@ -114924,47 +115081,31 @@
         "noticeType": ""
       },
       {
-        "title": "润农节水：控股股东拟增持2500万至5000万元",
-        "summary": "【润农节水：控股股东拟增持2500万至5000万元】润农节水公告，控股股东湖北省乡村振兴投资集团有限公司于2026年12月29日通过集中竞价方式首次增持公司股份26.80万股，增持比例0.10%，增持金额约107.13万元。控股股东计划自公告披露之日起6个月内，以自有资金增持公司股份，增持金额不低于2500万元、不超过5000万元。",
-        "publishedAt": "2026-12-29 23:37:46",
+        "title": "英国首相：不支持美国对古巴军事行动",
+        "summary": "【英国首相：不支持美国对古巴军事行动】英国首相伯纳姆29日表示，美国对古巴发动军事打击缺乏正当理由，英国不能支持这一行动。",
+        "publishedAt": "2026-12-30 00:14:09",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612293967236733.html",
+        "url": "https://finance.eastmoney.com/a/202612303967251352.html",
         "category": "market",
         "credibility": "公开快讯",
-        "impact": "催化",
+        "impact": "中性",
         "themes": [],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "美国截至12月23日美联储资产负债表(万亿美元)",
-        "summary": "美国截至12月23日美联储资产负债表(万亿美元)；公布 6.81，预期 nan，前值 6.8。",
-        "publishedAt": "2026-12-29 05:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
+        "title": "SpaceX：LunarLink将为地月之间提供通信服务",
+        "summary": "【SpaceX消息：正在开发LunarLink以连接未来的探索者和自我发展的城市】SpaceX消息，正在开发LunarLink以连接未来的探索者和自我发展的城市；LunarLink将为地球与月球之间提供通信骨干，实现月球表面任意地点及地月空间的互联互通。",
+        "publishedAt": "2026-12-30 00:04:21",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612303967246916.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "中性",
         "themes": [],
         "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月28日iShares黄金持仓-每日更新(吨)",
-        "summary": "美国12月28日iShares黄金持仓-每日更新(吨)；公布 456.81，预期 nan，前值 459.05。",
-        "publishedAt": "2026-12-29 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [],
-        "importance": 2,
+        "importance": 1,
         "noticeType": ""
       }
     ]
@@ -115077,12 +115218,12 @@
     }
   ],
   "reports": {
-    "active": "post-market",
-    "marketLevel": "强",
+    "active": "noon",
+    "marketLevel": "中",
     "emotionCycle": "发酵",
     "positionRule": {
-      "total": "75%-100%",
-      "single": "不超过50%"
+      "total": "50%-75%",
+      "single": "不超过35%"
     },
     "disclaimer": "免责声明：本页面内容仅为个人/团队交易复盘、数据整理与策略研究记录，不构成任何投资建议、收益承诺或买卖依据。市场有风险，交易需独立判断并自行承担风险。",
     "items": [
@@ -115090,15 +115231,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-30 00:01:20",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 13 条，风险 3 条；主题映射集中在 有色稀土、金融、能源。",
+        "generatedAt": "2026-12-30 00:22:18",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 10 条；主题映射集中在 金融、AI算力、有色稀土。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
-              "市场温度参考为强，总仓位按75%-100%控制。",
+              "市场温度参考为中，总仓位按50%-75%控制。",
               "主线候选：网络安全、信创、5G；首看 网络安全 的前排承接和中军量能。",
-              "新闻/公告映射主题：有色稀土、金融、能源；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、AI算力、有色稀土；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -115129,13 +115270,13 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-29 23:59:37",
-        "summary": "上午情绪分 100，涨停 60 家，跌停 0 家，炸板 15 家，连板 7 家，最高 4 板。",
+        "generatedAt": "2026-12-30 00:21:07",
+        "summary": "上午情绪分 71，涨停 60 家，跌停 15 家，炸板 15 家，连板 7 家，最高 4 板。",
         "sections": [
           {
             "title": "上午盘面",
             "items": [
-              "涨停 60 家，跌停 0 家，炸板率 20%，最高连板 4 板。",
+              "涨停 60 家，跌停 15 家，炸板率 20%，最高连板 4 板。",
               "主线候选：网络安全、信创、5G；首看 网络安全 的前排承接和中军量能。",
               "弱势方向：电池、光伏设备、工业金属，相关后排不做反包幻想。"
             ]
@@ -115144,7 +115285,7 @@
             "title": "午后执行",
             "items": [
               "午后可围绕主线核心做确认，优先等分歧承接。",
-              "单票仓位上限参考 不超过50%，不在一致加速时追后排。",
+              "单票仓位上限参考 不超过35%，不在一致加速时追后排。",
               "若炸板和跌停继续扩大，停止开新仓，只观察核心承接。"
             ]
           }
@@ -115168,15 +115309,15 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-29 23:59:37",
-        "summary": "市场温度 强，情绪周期偏发酵。赚钱效应强，围绕主线前排做确认",
+        "generatedAt": "2026-12-30 00:21:07",
+        "summary": "市场温度 中，情绪周期偏发酵。题材活跃，等分歧后的承接",
         "sections": [
           {
             "title": "市场温度",
             "items": [
-              "情绪分 100，涨停 60，跌停 0，炸板 15。",
-              "连板高度 4 板，当前仓位纪律：总仓位 75%-100%，单票 不超过50%。",
-              "今日负反馈：跌停 0 只，炸板 15 只。"
+              "情绪分 71，涨停 60，跌停 15，炸板 15。",
+              "连板高度 4 板，当前仓位纪律：总仓位 50%-75%，单票 不超过35%。",
+              "今日负反馈：跌停 15 只，炸板 15 只。"
             ]
           },
           {
@@ -115185,16 +115326,16 @@
               "主线候选：网络安全、信创、5G；首看 网络安全 的前排承接和中军量能。",
               "连板前排：天融信4板、欣贺股份2板、兰石重装2板、日发精机2板、通鼎互联2板。只看换手承接和板块带动，不追一致后排。",
               "明日候选观察：沪深主板 >60：南 京 港、恒林股份；创业板 >60：光威复材、新强联。",
-              "明日执行首看：南 京 港(首看)、恒林股份(首看)、光威复材(首看)、新强联(首看)；总仓位上限 75%-100%。"
+              "明日执行首看：南 京 港(首看)、恒林股份(首看)、光威复材(首看)、新强联(首看)；总仓位上限 50%-75%。"
             ]
           },
           {
             "title": "风险与纪律",
             "items": [
               "今日炸板 15 只，追高前先看前排封单和回封质量。",
+              "今日跌停 15 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 5G，若明日资金转负，相关后排股要防冲高回落。",
-              "板块资金是短线情绪线索，不替代公告、财报和订单验证。",
-              "新闻/公告风险：*ST利源:关于公司股票存在可能因股价低于面值被终止上市的第七次风险提示公告；深交所:ST汇洲_监管函。",
+              "新闻/公告风险：*ST华幸:华夏幸福基业股份有限公司详式权益变动报告书(杭州骋风而今)；*ST华幸:华夏幸福基业股份有限公司关于股东权益变动暨控股股东及实际控制人拟发生变更的提示性公告。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
