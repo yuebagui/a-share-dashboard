@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-30",
     "phase": "盘中快照",
-    "generatedAt": "2026-12-30 00:21:07",
+    "generatedAt": "2026-12-30 04:41:49",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -109194,7 +109194,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "中",
@@ -109358,30 +109359,33 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-30",
-    "generatedAt": "2026-12-30 00:22:18",
+    "generatedAt": "2026-12-30 04:42:37",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
-    "errors": [
-      "macro-calendar: Failed to obtain Baidu cookies: Network request failed: Failed to perform, curl: (28) Connection timed out after 10000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
-    ],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 10 条；主题映射集中在 金融、AI算力、有色稀土。",
+    "errors": [],
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 2 条，风险 14 条；主题映射集中在 有色稀土、能源、金融。",
     "themes": [
       {
-        "name": "金融",
-        "score": 10,
-        "isFocusBoard": false
-      },
-      {
-        "name": "AI算力",
-        "score": 3,
-        "isFocusBoard": false
-      },
-      {
         "name": "有色稀土",
-        "score": 2,
+        "score": 14,
+        "isFocusBoard": false
+      },
+      {
+        "name": "能源",
+        "score": 12,
+        "isFocusBoard": false
+      },
+      {
+        "name": "金融",
+        "score": 7,
         "isFocusBoard": false
       },
       {
         "name": "军工",
+        "score": 4,
+        "isFocusBoard": false
+      },
+      {
+        "name": "AI算力",
         "score": 2,
         "isFocusBoard": false
       }
@@ -109552,6 +109556,68 @@
         "noticeType": "其他"
       },
       {
+        "title": "国际油价29日下跌",
+        "summary": "【国际油价29日下跌】截至当天收盘，纽约商品交易所2月交货的轻质原油期货价格下跌96美分，收于每桶78.93美元，跌幅为1.2%；2月交货的伦敦布伦特原油期货价格下跌78美分，收于每桶89.37美元，跌幅为0.87%。",
+        "publishedAt": "2026-12-30 04:30:03",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612303967277938.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "能源"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "中国代表当场驳斥美方造谣抹黑",
+        "summary": "【中国代表当场驳斥美方造谣抹黑】当地时间12月29日，联合国安理会就美国对古巴发动军事打击举行紧急会议。面对美国代表的无端指责，中国常驻联合国代表傅聪当场追加发言予以驳斥！傅聪大使强调，美方关于中国利用古巴开展情报活动的说法毫无事实依据，纯属无稽之谈。造谣抹黑不能成为美方对古巴军事打击、制裁封锁的理由。",
+        "publishedAt": "2026-12-30 03:42:03",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612303967275695.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "WTI原油期货结算价为每桶78.93美元 下跌0.96美元 跌幅1.20%",
+        "summary": "WTI原油期货结算价为每桶78.93美元，下跌0.96美元，跌幅1.20%。布伦特原油期货结算价为每桶89.37美元，下跌0.78美元，跌幅0.87%。",
+        "publishedAt": "2026-12-30 03:34:59",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612303967273563.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "能源"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "LME金属期货收盘多数下跌",
+        "summary": "【LME金属期货收盘多数下跌】LME金属期货收盘多数下跌，LME期铜跌1.02%，报11882美元/吨。LME期铝跌1.18%，报2552美元/吨。LME期锌跌0.76%，报3633美元/吨。LME期铅涨0.24%，报1890.50美元/吨。LME期镍跌1.61%，报14640美元/吨。LME期锡跌7.29%，报38886美元/吨。",
+        "publishedAt": "2026-12-30 02:52:56",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612303967271431.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
         "title": "辽港股份:辽宁港口股份有限公司关于以集中竞价交易方式回购公司股份方案的公告",
         "summary": "辽港股份(601880)：辽港股份:辽宁港口股份有限公司关于以集中竞价交易方式回购公司股份方案的公告",
         "publishedAt": "2026-12-30",
@@ -109586,91 +109652,33 @@
         "noticeType": "获得补贴（资助）"
       },
       {
-        "title": "我国原创身份认证技术纳入国际标准",
-        "summary": "【我国原创身份认证技术纳入国际标准】用户登录时输入私有口令和PBC（基于私有口令的凭证）密文文件，便可生成不可伪造的认证令牌供服务器密码机验证，使得用户端不需要使用防篡改硬件来保护秘密凭证，实现身份认证技术的创造性突破。从中国科学院软件研究所获悉，这项由中国科学院软件研究所团队自主研发的AUTHKEY软件强认证技术近日纳入ISO/IEC国际标准。",
-        "publishedAt": "2026-12-30 00:14:28",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612303967251447.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
+        "title": "美国截至12月25日当周API汽油库存变动(万桶)",
+        "summary": "美国截至12月25日当周API汽油库存变动(万桶)；公布 nan，预期 nan，前值 405.6。",
+        "publishedAt": "2026-12-30 05:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国截至12月25日当周API原油库存变动(万桶)",
+        "summary": "美国截至12月25日当周API原油库存变动(万桶)；公布 nan，预期 nan，前值 248.4。",
+        "publishedAt": "2026-12-30 05:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [
-          "AI算力"
+          "能源"
         ],
         "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "人大常委会｜财政预算事项备案审查工作取得新进展",
-        "summary": "【人大常委会｜财政预算事项备案审查工作取得新进展】全国人大常委会预算工作委员会关于2026年财政预算事项备案审查工作情况的报告于12月29日提请全国人大常委会会议审议。根据报告，2026年，预算工委持续推动改进备案工作，努力提高备案的及时性和覆盖面，不断提高审查工作质量，推动改进预算管理、完善财税制度和政策措施，备案审查工作取得新进展新成效。",
-        "publishedAt": "2026-12-29 23:47:40",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612293967241653.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "广咨国际：客户主要为政府部门、国有企事业单位及各类社会投资者",
-        "summary": "【广咨国际：客户主要为政府部门、国有企事业单位及各类社会投资者】广咨国际发布投资者关系活动记录表，公司客户主要为政府部门、国有企事业单位及各类社会投资者，覆盖面较广。根据公司2025年年度报告，公司前五名客户合计销售金额4,529.10万元，占年度销售总额的7.72%，其中最大单一客户销售占比2.86%，不存在对单一客户的重大依赖。",
-        "publishedAt": "2026-12-29 23:40:28",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612293967237887.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "骏创科技：拟500万至1000万元回购股份",
-        "summary": "【骏创科技：拟500万至1000万元回购股份】骏创科技公告，公司拟以竞价方式回购股份，回购资金总额不低于500万元（含），不超过1000万元（含），回购价格不超过26.00元/股。本次回购股份拟用于实施员工持股计划或股权激励，回购期限为自董事会审议通过回购方案之日起不超过6个月。",
-        "publishedAt": "2026-12-29 23:40:22",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612293967237977.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "英国首相：不支持美国对古巴军事行动",
-        "summary": "【英国首相：不支持美国对古巴军事行动】英国首相伯纳姆29日表示，美国对古巴发动军事打击缺乏正当理由，英国不能支持这一行动。",
-        "publishedAt": "2026-12-30 00:14:09",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612303967251352.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "SpaceX：LunarLink将为地月之间提供通信服务",
-        "summary": "【SpaceX消息：正在开发LunarLink以连接未来的探索者和自我发展的城市】SpaceX消息，正在开发LunarLink以连接未来的探索者和自我发展的城市；LunarLink将为地球与月球之间提供通信骨干，实现月球表面任意地点及地月空间的互联互通。",
-        "publishedAt": "2026-12-30 00:04:21",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612303967246916.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       }
     ]
@@ -109796,15 +109804,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-30 00:22:18",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 10 条；主题映射集中在 金融、AI算力、有色稀土。",
+        "generatedAt": "2026-12-30 04:42:37",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 2 条，风险 14 条；主题映射集中在 有色稀土、能源、金融。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "主线候选：网络安全、信创、5G；首看 网络安全 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、AI算力、有色稀土；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：有色稀土、能源、金融；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -109835,7 +109843,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-30 00:21:07",
+        "generatedAt": "2026-12-30 04:41:49",
         "summary": "上午情绪分 71，涨停 60 家，跌停 15 家，炸板 15 家，连板 7 家，最高 4 板。",
         "sections": [
           {
@@ -109874,7 +109882,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-30 00:21:07",
+        "generatedAt": "2026-12-30 04:41:49",
         "summary": "市场温度 中，情绪周期偏发酵。题材活跃，等分歧后的承接",
         "sections": [
           {
