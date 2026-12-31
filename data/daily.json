@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2026-12-31",
     "phase": "盘后复盘",
-    "generatedAt": "2026-12-31 19:35:43",
+    "generatedAt": "2026-12-31 23:47:25",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -111623,7 +111623,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "中",
@@ -111787,287 +111788,315 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-31",
-    "generatedAt": "2026-12-31 19:37:13",
+    "generatedAt": "2026-12-31 23:48:56",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 0 条，风险 18 条；主题映射集中在 有色稀土、金融、AI算力。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 8 条；主题映射集中在 金融、有色稀土、能源。",
     "themes": [
       {
-        "name": "有色稀土",
-        "score": 11,
-        "isFocusBoard": false
-      },
-      {
         "name": "金融",
-        "score": 10,
+        "score": 16,
         "isFocusBoard": false
       },
       {
-        "name": "AI算力",
-        "score": 7,
+        "name": "有色稀土",
+        "score": 14,
         "isFocusBoard": false
       },
       {
         "name": "能源",
-        "score": 6,
+        "score": 7,
         "isFocusBoard": false
       },
       {
         "name": "军工",
+        "score": 4,
+        "isFocusBoard": false
+      },
+      {
+        "name": "新能源",
+        "score": 3,
+        "isFocusBoard": false
+      },
+      {
+        "name": "低空经济",
         "score": 2,
         "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "ST南都:2026年半年度报告(更正后)",
-        "summary": "ST南都(300068)：ST南都:2026年半年度报告(更正后)",
+        "title": "ST亚光:关于部分逾期借款达成展期及清偿安排暨债务逾期进展公告",
+        "summary": "ST亚光(300123)：ST亚光:关于部分逾期借款达成展期及清偿安排暨债务逾期进展公告",
         "publishedAt": "2026-12-31",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300068/AN202612311833524878.html",
+        "url": "https://data.eastmoney.com/notices/detail/300123/AN202612311833526866.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "ST南都(300068)"
+          "ST亚光(300123)"
         ],
         "importance": 1,
-        "noticeType": "半年度报告全文"
+        "noticeType": "借贷"
       },
       {
-        "title": "ST南都:关于前期会计差错更正及追溯调整的公告",
-        "summary": "ST南都(300068)：ST南都:关于前期会计差错更正及追溯调整的公告",
+        "title": "*ST易录:关于公司重整计划执行完毕的公告",
+        "summary": "*ST易录(300212)：*ST易录:关于公司重整计划执行完毕的公告",
         "publishedAt": "2026-12-31",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300068/AN202612311833524875.html",
+        "url": "https://data.eastmoney.com/notices/detail/300212/AN202612311833524723.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "ST南都(300068)"
+          "*ST易录(300212)"
         ],
         "importance": 1,
-        "noticeType": "会计差错更正公告"
+        "noticeType": "其他"
       },
       {
-        "title": "ST南都:2022年年度报告(更正后)",
-        "summary": "ST南都(300068)：ST南都:2022年年度报告(更正后)",
+        "title": "ST天山:中信证券股份有限公司关于天山材料股份有限公司及相关当事人收到《行政处罚决定书》的临时受托管理事务报告",
+        "summary": "ST天山(000877)：ST天山:中信证券股份有限公司关于天山材料股份有限公司及相关当事人收到《行政处罚决定书》的临时受托管理事务报告",
         "publishedAt": "2026-12-31",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300068/AN202612311833524872.html",
+        "url": "https://data.eastmoney.com/notices/detail/000877/AN202612311833524431.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "ST天山(000877)"
+        ],
+        "importance": 1,
+        "noticeType": "处罚"
+      },
+      {
+        "title": "关于宁波中百股份有限公司筹划重大资产重组事项的问询函",
+        "summary": "宁波中百(600857)：关于宁波中百股份有限公司筹划重大资产重组事项的问询函",
+        "publishedAt": "2026-12-31",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600857/AN202612311833522969.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "ST南都(300068)"
+          "宁波中百(600857)"
         ],
         "importance": 1,
-        "noticeType": "年度报告全文"
+        "noticeType": "问询函"
       },
       {
-        "title": "ST南都:2023年年度报告(更正后)",
-        "summary": "ST南都(300068)：ST南都:2023年年度报告(更正后)",
-        "publishedAt": "2026-12-31",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300068/AN202612311833524877.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST南都(300068)"
-        ],
-        "importance": 1,
-        "noticeType": "年度报告全文"
-      },
-      {
-        "title": "ST南都:信永中和会计师事务所(特殊普通合伙)关于公司前期差错更正专项说明的鉴证报告",
-        "summary": "ST南都(300068)：ST南都:信永中和会计师事务所(特殊普通合伙)关于公司前期差错更正专项说明的鉴证报告",
-        "publishedAt": "2026-12-31",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300068/AN202612311833524874.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST南都(300068)"
-        ],
-        "importance": 1,
-        "noticeType": "专项说明/独立意见"
-      },
-      {
-        "title": "ST南都:关于公司诉讼事项的进展公告",
-        "summary": "ST南都(300068)：ST南都:关于公司诉讼事项的进展公告",
-        "publishedAt": "2026-12-31",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300068/AN202612311833524870.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST南都(300068)"
-        ],
-        "importance": 1,
-        "noticeType": "诉讼仲裁"
-      },
-      {
-        "title": "ST南都:2025年年度报告(更正后)",
-        "summary": "ST南都(300068)：ST南都:2025年年度报告(更正后)",
-        "publishedAt": "2026-12-31",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300068/AN202612311833524871.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST南都(300068)"
-        ],
-        "importance": 1,
-        "noticeType": "年度报告全文"
-      },
-      {
-        "title": "ST路通:无锡路通视信网络股份有限公司关于公司股票被实施其他风险警示相关事项的进展公告",
-        "summary": "ST路通(300555)：ST路通:无锡路通视信网络股份有限公司关于公司股票被实施其他风险警示相关事项的进展公告",
-        "publishedAt": "2026-12-31",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300555/AN202612311833524808.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST路通(300555)"
-        ],
-        "importance": 1,
-        "noticeType": "其它风险提示公告"
-      },
-      {
-        "title": "ST南都:2026年第一季度报告(更正后)",
-        "summary": "ST南都(300068)：ST南都:2026年第一季度报告(更正后)",
-        "publishedAt": "2026-12-31",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300068/AN202612311833524806.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST南都(300068)"
-        ],
-        "importance": 1,
-        "noticeType": "一季度报告全文"
-      },
-      {
-        "title": "ST豆神:2026年第三次临时股东会决议公告",
-        "summary": "ST豆神(300010)：ST豆神:2026年第三次临时股东会决议公告",
-        "publishedAt": "2026-12-31",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300010/AN202612311833524809.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST豆神(300010)"
-        ],
-        "importance": 1,
-        "noticeType": "股东大会决议公告"
-      },
-      {
-        "title": "ST豆神:北京声驰律师事务所关于豆神教育科技(北京)股份有限公司2026年第三次临时股东会的法律意见书",
-        "summary": "ST豆神(300010)：ST豆神:北京声驰律师事务所关于豆神教育科技(北京)股份有限公司2026年第三次临时股东会的法律意见书",
-        "publishedAt": "2026-12-31",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300010/AN202612311833524810.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST豆神(300010)"
-        ],
-        "importance": 1,
-        "noticeType": "法律意见书"
-      },
-      {
-        "title": "ST南都:2024年年度报告(更正后)",
-        "summary": "ST南都(300068)：ST南都:2024年年度报告(更正后)",
-        "publishedAt": "2026-12-31",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300068/AN202612311833524802.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "ST南都(300068)"
-        ],
-        "importance": 1,
-        "noticeType": "年度报告全文"
-      },
-      {
-        "title": "金融监管总局：综合考虑战略规划、考核评价、管理资产质量、投资业绩稳定性等因素 引导保险资管公司发挥“长钱长投”作用",
-        "summary": "【金融监管总局：综合考虑战略规划、考核评价、管理资产质量、投资业绩稳定性等因素 引导保险资管公司发挥“长钱长投”作用】引导稳健经营、资负联动。综合考虑战略规划、考核评价、管理资产质量、投资业绩稳定性等因素，引导保险资管公司发挥“长钱长投”作用。重视保险资管公司参与保险资产负债管理工作，推动实现保险“资产端”和“负债端”的良性互动。",
-        "publishedAt": "2026-12-31 19:20:11",
+        "title": "美股三大指数集体下跌 纳指跌超1% 加密货币概念股走高 国际油价大涨",
+        "summary": "【美股三大指数集体下跌 纳指跌超1% 加密货币概念股走高 国际油价大涨】美东时间周四，美股三大指数集体下跌，截至发稿，道琼斯指数跌0.91%，纳斯达克综合指数跌1.16%，标普500指数跌0.97%。",
+        "publishedAt": "2026-12-31 23:45:36",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612313969350046.html",
+        "url": "https://finance.eastmoney.com/a/202612313969517236.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "美国白宫经济顾问哈塞特谈网络安全问题时表示正尽可能密切地关注事态发展",
+        "summary": "【美国白宫经济顾问哈塞特谈网络安全问题时表示正尽可能密切地关注事态发展】美国白宫经济顾问哈塞特谈网络安全问题时表示，正尽可能密切地关注事态发展；建议转向后量子加密技术。目前的风险似乎低于MYTHOS最初构成威胁时的水平。",
+        "publishedAt": "2026-12-31 23:17:16",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612313969567368.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "标普1500航空公司指数下跌近4%",
+        "summary": "标普1500航空公司指数下跌近4%。",
+        "publishedAt": "2026-12-31 22:40:30",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612313969537933.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
         "themes": [
-          "金融"
+          "军工"
         ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "上期所：铜品种波动较大 提示投资者做好风险防范工作",
-        "summary": "【上期所：铜品种波动较大 提示投资者做好风险防范工作】上海期货交易所发布关于做好市场风险控制工作的通知，近期国际形势复杂多变，铜品种波动较大，请各有关单位采取相应措施，提示投资者做好风险防范工作，理性投资，共同维护市场平稳运行。",
-        "publishedAt": "2026-12-31 19:15:00",
+        "title": "Anthropic股价下跌超3%",
+        "summary": "【Anthropic股价下跌超3%】Anthropic股价下跌超3%，报148.55美元/股，总市值报1.99万亿美元。",
+        "publishedAt": "2026-12-31 22:38:05",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612313969349221.html",
+        "url": "https://finance.eastmoney.com/a/202612313969537130.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "厦门钨业:投资者活动记录表2026-投关-006",
+        "summary": "厦门钨业(600549)：厦门钨业:投资者活动记录表2026-投关-006",
+        "publishedAt": "2026-12-31",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600549/AN202612311833520439.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
         "themes": [
           "有色稀土"
         ],
-        "tickers": [],
+        "tickers": [
+          "厦门钨业(600549)"
+        ],
         "importance": 1,
-        "noticeType": ""
+        "noticeType": "调研活动"
       },
       {
-        "title": "上海约谈10家重点网约车和聚合平台 要求节日期间交通保障有力有序",
-        "summary": "【上海约谈10家重点网约车和聚合平台 要求节日期间交通保障有力有序】12月31日上午，市交通委会同市公安局、市市场监管局等部门，约谈滴滴、享道、T3、曹操、高德等10家重点网约车、聚合平台。会上，市交通委通报了近期运行情况，市公安局、市市场监管局分别通报了交通管理、价格监管等有关情况。",
-        "publishedAt": "2026-12-31 19:14:00",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612313969347030.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
+        "title": "节能风电:IR-2026-004投资者关系活动记录表",
+        "summary": "节能风电(601016)：节能风电:IR-2026-004投资者关系活动记录表",
+        "publishedAt": "2026-12-31",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/601016/AN202612311833514994.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "新能源"
+        ],
+        "tickers": [
+          "节能风电(601016)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "北路智控:关于股份回购完成结果暨股份变动的公告",
+        "summary": "北路智控(301195)：北路智控:关于股份回购完成结果暨股份变动的公告",
+        "publishedAt": "2026-12-31",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/301195/AN202612311833525228.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "北路智控(301195)"
+        ],
+        "importance": 1,
+        "noticeType": "股本变动"
+      },
+      {
+        "title": "龙竹科技:回购股份注销完成暨股份变动公告",
+        "summary": "龙竹科技(920445)：龙竹科技:回购股份注销完成暨股份变动公告",
+        "publishedAt": "2026-12-31",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920445/AN202612311833524910.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "龙竹科技(920445)"
+        ],
+        "importance": 1,
+        "noticeType": "股本变动"
+      },
+      {
+        "title": "珠江股份:广州珠江发展集团股份有限公司投资者关系活动记录表【2026年第三季度业绩说明会】",
+        "summary": "珠江股份(600684)：珠江股份:广州珠江发展集团股份有限公司投资者关系活动记录表【2026年第三季度业绩说明会】",
+        "publishedAt": "2026-12-31",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600684/AN202612311833508709.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
         "themes": [],
-        "tickers": [],
+        "tickers": [
+          "珠江股份(600684)"
+        ],
         "importance": 1,
-        "noticeType": ""
+        "noticeType": "调研活动"
       },
       {
-        "title": "境外AI攻击从企业蔓延至个人 信用卡“猜号撞库”风险抬头",
-        "summary": "【境外AI攻击从企业蔓延至个人 信用卡“猜号撞库”风险抬头】2026年9月末以来，一场借助AI工具的网络攻击潮从境外兴起，韩国、新加坡、拉丁美洲的金融机构接连中招。直到12月，这把火才烧进中国内地，多家机构的银企直联业务端口遭到入侵，这成为这场全球攻击潮的首个中国内地案例。值得追问的是，目前国内明面上被“点名”的还只是对公账户。但在境外，攻击潮已经把个人信…",
-        "publishedAt": "2026-12-31 19:12:00",
+        "title": "复旦微电:投资者关系记录表-2026年12月",
+        "summary": "复旦微电(688385)：复旦微电:投资者关系记录表-2026年12月",
+        "publishedAt": "2026-12-31",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688385/AN202612311833508704.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "复旦微电(688385)"
+        ],
+        "importance": 1,
+        "noticeType": "调研活动"
+      },
+      {
+        "title": "星辉环材:关于股份回购实施完成暨股份变动的公告",
+        "summary": "星辉环材(300834)：星辉环材:关于股份回购实施完成暨股份变动的公告",
+        "publishedAt": "2026-12-31",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/300834/AN202612311833522410.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "星辉环材(300834)"
+        ],
+        "importance": 1,
+        "noticeType": "股本变动"
+      },
+      {
+        "title": "三维装备:关于公司募投项目延期的公告",
+        "summary": "三维装备(920834)：三维装备:关于公司募投项目延期的公告",
+        "publishedAt": "2026-12-31",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/920834/AN202612311833521770.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "三维装备(920834)"
+        ],
+        "importance": 1,
+        "noticeType": "变更募集资金投资项目"
+      },
+      {
+        "title": "央行：本次中国人民银行法修改健全了货币政策和宏观审慎政策双支柱调控框架",
+        "summary": "【央行：本次中国人民银行法修改健全了货币政策和宏观审慎政策双支柱调控框架】央行网站发文称，本次中国人民银行法修改，系统总结金融改革发展稳定实践经验，深刻把握新时代金融发展规律和中央银行使命任务，主要从以下方面完善中央银行制度：",
+        "publishedAt": "2026-12-31 23:35:12",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612313969345967.html",
+        "url": "https://finance.eastmoney.com/a/202612313969575688.html",
         "category": "market",
         "credibility": "公开快讯",
-        "impact": "风险",
+        "impact": "催化",
         "themes": [
-          "AI算力",
           "金融"
         ],
         "tickers": [],
@@ -112075,33 +112104,15 @@
         "noticeType": ""
       },
       {
-        "title": "保险资管评级实施分类监管 6级机构必要时研究启动风险处置或市场退出",
-        "summary": "【保险资管评级实施分类监管 6级机构必要时研究启动风险处置或市场退出】金融监管总局印发《保险资产管理公司监管评级办法》（2026年11月17日印发），自印发之日起施行，原《保险资产管理公司监管评级暂行办法》（银保监办发〔2021〕5号）同时废止。办法明确差异化监管措施：1级机构以非现场监管为主，可优先支持开展创新试点业务；5级机构全面限制高风险等级业务开展…",
-        "publishedAt": "2026-12-31 19:06:02",
+        "title": "印度将原棉进口关税豁免政策延长至2027年6月底",
+        "summary": "印度将原棉进口关税豁免政策延长至2027年6月底。",
+        "publishedAt": "2026-12-31 22:48:17",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612313969340347.html",
+        "url": "https://finance.eastmoney.com/a/202612313969550145.html",
         "category": "market",
         "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "上交所：本周对*ST航图等退市风险警示股票进行重点监控",
-        "summary": "【上交所：本周对*ST航图等退市风险警示股票进行重点监控】2026年12月28日至2026年12月31日，上交所对79起拉抬打压、虚假申报等证券异常交易行为采取了自律监管措施，对*ST航图等退市风险警示股票进行重点监控，对16起上市公司重大事项等进行专项核查，向证监会上报涉嫌违法违规案件线索1起。",
-        "publishedAt": "2026-12-31 19:06:00",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612313969338421.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [
-          "金融"
-        ],
+        "impact": "催化",
+        "themes": [],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
@@ -112250,15 +112261,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-31 19:37:13",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 0 条，风险 18 条；主题映射集中在 有色稀土、金融、AI算力。",
+        "generatedAt": "2026-12-31 23:48:56",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 8 条；主题映射集中在 金融、有色稀土、能源。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "主线候选：AI智能体、人工智能、DeepSeek概念；首看 AI智能体 的前排承接和中军量能。",
-              "新闻/公告映射主题：有色稀土、金融、AI算力；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：金融、有色稀土、能源；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -112289,7 +112300,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-31 19:35:43",
+        "generatedAt": "2026-12-31 23:47:25",
         "summary": "上午情绪分 75，涨停 77 家，跌停 16 家，炸板 18 家，连板 7 家，最高 3 板。",
         "sections": [
           {
@@ -112328,7 +112339,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-31 19:35:43",
+        "generatedAt": "2026-12-31 23:47:25",
         "summary": "市场温度 中，情绪周期偏发酵。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
@@ -112354,7 +112365,7 @@
               "今日炸板 18 只，追高前先看前排封单和回封质量。",
               "今日跌停 16 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 人工智能，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：ST南都:2026年半年度报告(更正后)；ST南都:关于前期会计差错更正及追溯调整的公告。",
+              "新闻/公告风险：ST亚光:关于部分逾期借款达成展期及清偿安排暨债务逾期进展公告；*ST易录:关于公司重整计划执行完毕的公告。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
