@@ -1,10 +1,12 @@
 {
   "meta": {
     "tradeDate": "2026-12-31",
-    "phase": "盘中快照",
+    "phase": "盘前简报",
     "generatedAt": "2026-12-31 04:15:50",
     "source": "akshare: eastmoney/ths public data",
-    "errors": []
+    "errors": [],
+    "marketGeneratedAt": "2026-12-31 04:15:50",
+    "lastNewsAt": "2026-12-31 15:06:23"
   },
   "indices": [
     {
@@ -86571,65 +86573,102 @@
   },
   "newsBrief": {
     "tradeDate": "2026-12-31",
-    "generatedAt": "2026-12-31 04:16:54",
+    "generatedAt": "2026-12-31 15:06:23",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 7 条；主题映射集中在 金融、能源、AI算力。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 7 条；主题映射集中在 有色稀土、能源、金融。",
     "themes": [
       {
-        "name": "金融",
-        "score": 10,
+        "name": "有色稀土",
+        "score": 11,
         "isFocusBoard": false
       },
       {
         "name": "能源",
-        "score": 10,
+        "score": 8,
         "isFocusBoard": false
       },
       {
-        "name": "AI算力",
-        "score": 4,
+        "name": "金融",
+        "score": 7,
         "isFocusBoard": false
       },
       {
-        "name": "军工",
+        "name": "新能源",
         "score": 4,
         "isFocusBoard": false
       },
       {
         "name": "半导体",
-        "score": 2,
+        "score": 3,
         "isFocusBoard": false
       },
       {
-        "name": "低空经济",
-        "score": 2,
+        "name": "AI算力",
+        "score": 3,
+        "isFocusBoard": false
+      },
+      {
+        "name": "机器人",
+        "score": 3,
         "isFocusBoard": false
       }
     ],
     "items": [
       {
-        "title": "华发股份:华发股份关于股票及可转换公司债券可能被终止上市的首次风险提示公告",
-        "summary": "华发股份(600325)：华发股份:华发股份关于股票及可转换公司债券可能被终止上市的首次风险提示公告",
+        "title": "发行人及中介机构关于审核中心意见落实函的回复(深圳智岩科技股份有限公司)",
+        "summary": "智岩科技(A26185)：发行人及中介机构关于审核中心意见落实函的回复(深圳智岩科技股份有限公司)",
         "publishedAt": "2026-12-31",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600325/AN202612301833411691.html",
+        "url": "https://data.eastmoney.com/notices/detail/A26185/AN202612311833506867.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "华发股份(600325)"
+          "智岩科技(A26185)"
         ],
         "importance": 1,
-        "noticeType": "终止上市风险提示"
+        "noticeType": "创业板IPO问询与回复"
       },
       {
-        "title": "广发证券:广发证券股份有限公司重大诉讼进展公告",
-        "summary": "广发证券(000776)：广发证券:广发证券股份有限公司重大诉讼进展公告",
+        "title": "发行人及中介机构关于审核中心意见落实函的回复(广东正扬传感科技股份有限公司)",
+        "summary": "正扬科技(A23176)：发行人及中介机构关于审核中心意见落实函的回复(广东正扬传感科技股份有限公司)",
         "publishedAt": "2026-12-31",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000776/AN202612301833411156.html",
+        "url": "https://data.eastmoney.com/notices/detail/A23176/AN202612311833506876.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "正扬科技(A23176)"
+        ],
+        "importance": 1,
+        "noticeType": "创业板IPO问询与回复"
+      },
+      {
+        "title": "发行人及中介机构回复意见(大连奥托股份有限公司)",
+        "summary": "奥托股份(A26165)：发行人及中介机构回复意见(大连奥托股份有限公司)",
+        "publishedAt": "2026-12-31",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/A26165/AN202612311833506871.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [
+          "奥托股份(A26165)"
+        ],
+        "importance": 1,
+        "noticeType": "创业板IPO问询与回复"
+      },
+      {
+        "title": "天津普林:关于收到中国证券监督管理委员会天津监管局行政监管措施决定书的公告",
+        "summary": "天津普林(002134)：天津普林:关于收到中国证券监督管理委员会天津监管局行政监管措施决定书的公告",
+        "publishedAt": "2026-12-31",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/002134/AN202612311833499372.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
@@ -86637,135 +86676,111 @@
           "金融"
         ],
         "tickers": [
-          "广发证券(000776)"
-        ],
-        "importance": 1,
-        "noticeType": "诉讼仲裁"
-      },
-      {
-        "title": "中金公司:中金公司关于诉讼进展的公告",
-        "summary": "中金公司(601995)：中金公司:中金公司关于诉讼进展的公告",
-        "publishedAt": "2026-12-31",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/601995/AN202612301833410288.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "中金公司(601995)"
-        ],
-        "importance": 1,
-        "noticeType": "诉讼仲裁"
-      },
-      {
-        "title": "永泰能源:永泰能源集团股份有限公司关于股票交易异常波动公告",
-        "summary": "永泰能源(600157)：永泰能源:永泰能源集团股份有限公司关于股票交易异常波动公告",
-        "publishedAt": "2026-12-31",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600157/AN202612301833409070.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [
-          "能源"
-        ],
-        "tickers": [
-          "永泰能源(600157)"
-        ],
-        "importance": 1,
-        "noticeType": "股票交易异常波动"
-      },
-      {
-        "title": "*ST亚士:亚士创能关于债务豁免事项的公告",
-        "summary": "*ST亚士(603378)：*ST亚士:亚士创能关于债务豁免事项的公告",
-        "publishedAt": "2026-12-31",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603378/AN202612301833404523.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [
-          "*ST亚士(603378)"
+          "天津普林(002134)"
         ],
         "importance": 1,
         "noticeType": "其他"
       },
       {
-        "title": "小方制药:上海小方制药股份有限公司重大诉讼、仲裁披露管理制度",
-        "summary": "小方制药(603207)：小方制药:上海小方制药股份有限公司重大诉讼、仲裁披露管理制度",
+        "title": "深水海纳:关于控股股东、实际控制人部分股份解除质押的公告",
+        "summary": "深水海纳(300961)：深水海纳:关于控股股东、实际控制人部分股份解除质押的公告",
         "publishedAt": "2026-12-31",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603207/AN202612301833404340.html",
+        "url": "https://data.eastmoney.com/notices/detail/300961/AN202612311833499378.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "小方制药(603207)"
+          "深水海纳(300961)"
         ],
         "importance": 1,
-        "noticeType": "诉讼仲裁"
+        "noticeType": "股份质押、冻结"
       },
       {
-        "title": "WTI原油期货结算价为每桶76.36美元 下跌2.57美元 跌幅3.26%",
-        "summary": "WTI原油期货结算价为每桶76.36美元，下跌2.57美元，跌幅3.26%。",
-        "publishedAt": "2026-12-31 03:36:36",
+        "title": "严打检验检测违法行为 最高罚款20万元",
+        "summary": "【严打检验检测违法行为 最高罚款20万元】市场监管总局修订公布《检验检测机构监督管理办法》，自2027年2月1日起正式施行。《办法》加大惩戒力度，提高对出具虚假检验检测报告以及伪造检验检测报告、证书、标志等严重违法行为的罚款幅度，涉及公民生命健康安全且有危害后果的，按照规章设定罚款的最高权限，设定最高20万元的罚款；新增违反合同管理、样品管理、人员管理以及…",
+        "publishedAt": "2026-12-31 15:00:57",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612313968502645.html",
+        "url": "https://finance.eastmoney.com/a/202612313969145213.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "国内商品期货收盘 主力合约大面积飘红",
+        "summary": "国内商品期货收盘，主力合约大面积飘红。涨幅方面，瓶片涨停，涨幅6.02%，PTA涨停，涨幅6.01%，国际铜、沪铜涨超8%，LPG涨超7%，对二甲苯、短纤涨超5%，燃油涨近5%，沥青、聚乙烯涨超4%，沪锡涨近4%，聚乙烯月均、苯乙烯、聚丙烯、纯苯、乙二醇等涨超3%，低硫燃油、丙烯、沪镍、尿素、欧线集运等涨超2%，不锈钢、焦煤、氢氧化锂、沪锌、甲醇等涨超1%…",
+        "publishedAt": "2026-12-31 15:00:08",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202612313969144715.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
         "themes": [
-          "能源"
+          "有色稀土"
         ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "关于青岛海力威新材料科技股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导备案报告",
-        "summary": "海力威(A22380)：关于青岛海力威新材料科技股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导备案报告",
+        "title": "3-2法律意见书(申报稿)(山东胜利股份有限公司)",
+        "summary": "胜利股份(000407)：3-2法律意见书(申报稿)(山东胜利股份有限公司)",
         "publishedAt": "2026-12-31",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/A22380/AN202612311833413610.html",
+        "url": "https://data.eastmoney.com/notices/detail/000407/AN202612311833506877.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
-        "themes": [
-          "金融"
-        ],
+        "themes": [],
         "tickers": [
-          "海力威(A22380)"
+          "胜利股份(000407)"
         ],
         "importance": 1,
-        "noticeType": "辅导企业基本情况"
+        "noticeType": "深主板并购重组法律意见书"
       },
       {
-        "title": "永泰能源:永泰能源集团股份有限公司关于与晋中市公用基础设施投资控股(集团)有限公司签署合作协议的公告",
-        "summary": "永泰能源(600157)：永泰能源:永泰能源集团股份有限公司关于与晋中市公用基础设施投资控股(集团)有限公司签署合作协议的公告",
+        "title": "3-1独立财务顾问报告(申报稿)(山东胜利股份有限公司)",
+        "summary": "胜利股份(000407)：3-1独立财务顾问报告(申报稿)(山东胜利股份有限公司)",
         "publishedAt": "2026-12-31",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600157/AN202612301833409069.html",
+        "url": "https://data.eastmoney.com/notices/detail/000407/AN202612311833506878.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
-        "themes": [
-          "能源"
-        ],
+        "themes": [],
         "tickers": [
-          "永泰能源(600157)"
+          "胜利股份(000407)"
         ],
         "importance": 1,
-        "noticeType": "签订协议"
+        "noticeType": "深主板并购重组独立财务顾问报告"
       },
       {
-        "title": "永泰能源:永泰能源集团股份有限公司关于增加回购公司股份金额的公告",
-        "summary": "永泰能源(600157)：永泰能源:永泰能源集团股份有限公司关于增加回购公司股份金额的公告",
+        "title": "2-1重大资产重组报告书(申报稿)(山东胜利股份有限公司)",
+        "summary": "胜利股份(000407)：2-1重大资产重组报告书(申报稿)(山东胜利股份有限公司)",
         "publishedAt": "2026-12-31",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600157/AN202612301833409068.html",
+        "url": "https://data.eastmoney.com/notices/detail/000407/AN202612311833506870.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "胜利股份(000407)"
+        ],
+        "importance": 1,
+        "noticeType": "深主板并购重组报告书申报稿"
+      },
+      {
+        "title": "永泰能源:永泰能源集团股份有限公司关于已回购股份拟注销事宜的提示性公告",
+        "summary": "永泰能源(600157)：永泰能源:永泰能源集团股份有限公司关于已回购股份拟注销事宜的提示性公告",
+        "publishedAt": "2026-12-31",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600157/AN202612311833501788.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
@@ -86777,127 +86792,116 @@
           "永泰能源(600157)"
         ],
         "importance": 1,
-        "noticeType": "其他"
+        "noticeType": "回购进展情况"
       },
       {
-        "title": "哈尔斯:关于控股股东一致行动人及部分高级管理人员增持公司股份计划期限届满暨实施完成的公告",
-        "summary": "哈尔斯(002615)：哈尔斯:关于控股股东一致行动人及部分高级管理人员增持公司股份计划期限届满暨实施完成的公告",
+        "title": "凌钢股份:凌源钢铁股份有限公司董事、高管增持股份计划公告",
+        "summary": "凌钢股份(600231)：凌钢股份:凌源钢铁股份有限公司董事、高管增持股份计划公告",
         "publishedAt": "2026-12-31",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002615/AN202612301833405007.html",
+        "url": "https://data.eastmoney.com/notices/detail/600231/AN202612311833501787.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "哈尔斯(002615)"
+          "凌钢股份(600231)"
         ],
         "importance": 1,
         "noticeType": "股东/实际控制人股份增持"
       },
       {
-        "title": "哈尔斯:北京市竞天公诚律师事务所关于浙江哈尔斯真空器皿股份有限公司控股股东一致行动人增持公司股份的法律意见书",
-        "summary": "哈尔斯(002615)：哈尔斯:北京市竞天公诚律师事务所关于浙江哈尔斯真空器皿股份有限公司控股股东一致行动人增持公司股份的法律意见书",
+        "title": "快意电梯:投资者关系活动记录表",
+        "summary": "快意电梯(002774)：快意电梯:投资者关系活动记录表",
         "publishedAt": "2026-12-31",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/002615/AN202612301833405008.html",
+        "url": "https://data.eastmoney.com/notices/detail/002774/AN202612311833499371.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "哈尔斯(002615)"
+          "快意电梯(002774)"
         ],
         "importance": 1,
-        "noticeType": "法律意见书"
+        "noticeType": "调研活动"
       },
       {
-        "title": "小方制药:上海小方制药股份有限公司投资者关系管理制度",
-        "summary": "小方制药(603207)：小方制药:上海小方制药股份有限公司投资者关系管理制度",
+        "title": "金太阳:投资者关系活动记录表",
+        "summary": "金太阳(300606)：金太阳:投资者关系活动记录表",
         "publishedAt": "2026-12-31",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/603207/AN202612301833404341.html",
+        "url": "https://data.eastmoney.com/notices/detail/300606/AN202612311833499380.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "小方制药(603207)"
+          "金太阳(300606)"
         ],
         "importance": 1,
-        "noticeType": "管理办法/制度"
+        "noticeType": "调研活动"
       },
       {
-        "title": "刚果（金）埃博拉确诊病例逾1.4万例",
-        "summary": "【刚果（金）埃博拉确诊病例逾1.4万例】世界卫生组织12月30日发布的数据显示，刚果（金）本轮埃博拉疫情确诊病例已超过1.4万例，死亡7184例，疫情波及8个省份，病死率约50%。世界卫生组织表示，南基伍、北乌班吉、南乌班吉和下韦莱4个省份已达到42天无新增病例的门槛，有望宣布疫情结束。",
-        "publishedAt": "2026-12-31 04:14:48",
+        "title": "机构：2026年全球显示面板营收规模预计下滑2.5%",
+        "summary": "【机构：2026年全球显示面板营收规模预计下滑2.5%】CINNO Research最新发布的全球显示面板行业月度研究报告显示，2026年显示市场整体先扬后抑，存储芯片及零部件涨价拖累2026年下半年的需求动能，导致2026年全球显示面板市场交出了一份略显平淡的成绩单：出货面积同比仅增长约0.3%，但同期产能增长1.5%、实际投产面积增长2.7%，企业营收…",
+        "publishedAt": "2026-12-31 15:01:45",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612313968504435.html",
+        "url": "https://finance.eastmoney.com/a/202612313969146553.html",
         "category": "market",
         "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "美元指数30日上涨",
-        "summary": "【美元指数30日上涨】衡量美元对六种主要货币的美元指数当天上涨0.18%，在汇市尾市收于106.999。截至纽约汇市尾市，1欧元兑换1.0597美元，低于前一交易日的1.0624美元；1英镑兑换1.2699美元，低于前一交易日的1.2729美元。1美元兑换162.39日元，低于前一交易日的162.75日元；1美元兑换0.8690瑞士法郎，高于前一交易日的0…",
-        "publishedAt": "2026-12-31 04:14:06",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612313968504357.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "A股2026 告别极致分化 结构归于均衡",
-        "summary": "【A股2026 告别极致分化 结构归于均衡】东方财富证券首席策略官陈果将2027年中国股市策略主题定为“蓄力新均衡”，核心思路是以合理预期收益率为锚，从把握景气胜率转换至布局估值赔率。他认为：站在中期维度，AI产业趋势没有发生改变，AI应用赛道方兴未艾；价值风格与内需方向的潜在机会在增加，自由现金流稳定的资产与各行业拥有竞争壁垒的蓝筹具备重估机会。",
-        "publishedAt": "2026-12-31 03:51:14",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612313968497013.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
+        "impact": "催化",
         "themes": [
-          "AI算力",
-          "金融"
+          "半导体"
         ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "俄称库尔斯克州遭袭已致18死40伤",
-        "summary": "【俄称库尔斯克州遭袭已致18死40伤】当地时间12月30日，俄罗斯边境州库尔斯克州州长欣施泰因称，该州利戈夫市遭乌军袭击造成的死亡人数升至18人，另有40人受伤。截至目前，乌军对此暂无回应。",
-        "publishedAt": "2026-12-31 03:17:51",
+        "title": "英伟达拟向三星电机投资67.45亿美元，扩大基板产能",
+        "summary": "【英伟达拟向三星电机投资67.45亿美元，扩大基板产能】据报道，英伟达计划于明年投资扩大三星电机位于世宗市和釜山市的基板生产产能。英伟达计划向世宗工厂投资约7万亿韩元，向釜山工厂投资约2万亿韩元，合计约9万亿韩元（约合67.45亿美元），双方预计将于明年1月签署协议。",
+        "publishedAt": "2026-12-31 14:54:57",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612313968502335.html",
+        "url": "https://finance.eastmoney.com/a/202612313969141580.html",
         "category": "market",
         "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
+        "impact": "催化",
+        "themes": [
+          "AI算力"
+        ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "恒指期货夜盘收跌0.74% 报22599点 低水125点",
-        "summary": "恒指期货夜盘收跌0.74%，报22599点，低水125点。",
-        "publishedAt": "2026-12-31 03:08:26",
+        "title": "人形机器人租赁价格“跳水”：日租金从万元跌至300 有人“每月亏”",
+        "summary": "【人形机器人租赁价格“跳水”：日租金从万元跌至300 有人“每月亏”】临近元旦，吴涛所在的公司突然连续接到多笔机器人租赁订单，但对方给出的价格，却让他心凉了半截，“（租金）勉强够本。”实际上，这一年内他们的业务常常在亏损边缘挣扎。“当时是看好这个行业，一下子买了几十台机器人。结果现在，每个月都在亏损。”2026年春天才进入人形机器人租赁行业的吴涛在这个冬天…",
+        "publishedAt": "2026-12-31 14:47:09",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612313968500569.html",
+        "url": "https://finance.eastmoney.com/a/202612313969111335.html",
         "category": "market",
         "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
+        "impact": "催化",
+        "themes": [
+          "机器人"
+        ],
         "tickers": [],
         "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "美国截至1月1日当周石油钻井总数(口)",
+        "summary": "美国截至1月1日当周石油钻井总数(口)；公布 477.0，预期 nan，前值 477.0。",
+        "publishedAt": "2026-12-31 02:00",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
+        "tickers": [],
+        "importance": 2,
         "noticeType": ""
       }
     ]
@@ -87031,7 +87035,7 @@
     }
   ],
   "reports": {
-    "active": "noon",
+    "active": "pre-market",
     "marketLevel": "冰",
     "emotionCycle": "退潮/冰点",
     "positionRule": {
@@ -87044,15 +87048,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-31 04:16:54",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 6 条，风险 7 条；主题映射集中在 金融、能源、AI算力。",
+        "generatedAt": "2026-12-31 15:06:23",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 7 条；主题映射集中在 有色稀土、能源、金融。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为冰，总仓位按0%-25%控制。",
               "主线候选：同花顺中特估100、同花顺漂亮100、高股息精选；首看 同花顺中特估100 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、能源、AI算力；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：有色稀土、能源、金融；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -87148,7 +87152,7 @@
               "今日炸板 18 只，追高前先看前排封单和回封质量。",
               "今日跌停 47 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 芯片概念，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：华发股份:华发股份关于股票及可转换公司债券可能被终止上市的首次风险提示公告；广发证券:广发证券股份有限公司重大诉讼进展公告。",
+              "新闻/公告风险：发行人及中介机构关于审核中心意见落实函的回复(深圳智岩科技股份有限公司)；发行人及中介机构关于审核中心意见落实函的回复(广东正扬传感科技股份有限公司)。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
