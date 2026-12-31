@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2027-01-01",
     "phase": "盘中快照",
-    "generatedAt": "2027-01-01 00:10:47",
+    "generatedAt": "2027-01-01 04:28:37",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -111658,7 +111658,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "中",
@@ -111822,10 +111823,10 @@
   },
   "newsBrief": {
     "tradeDate": "2027-01-01",
-    "generatedAt": "2027-01-01 00:11:56",
+    "generatedAt": "2027-01-01 04:29:20",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 5 条；主题映射集中在 半导体、有色稀土、金融。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 8 条；主题映射集中在 半导体、有色稀土、金融。",
     "themes": [
       {
         "name": "半导体",
@@ -111834,7 +111835,7 @@
       },
       {
         "name": "有色稀土",
-        "score": 9,
+        "score": 11,
         "isFocusBoard": false
       },
       {
@@ -111843,13 +111844,18 @@
         "isFocusBoard": false
       },
       {
-        "name": "能源",
-        "score": 4,
+        "name": "AI算力",
+        "score": 6,
         "isFocusBoard": false
       },
       {
         "name": "军工",
-        "score": 2,
+        "score": 4,
+        "isFocusBoard": false
+      },
+      {
+        "name": "能源",
+        "score": 4,
         "isFocusBoard": false
       },
       {
@@ -111908,9 +111914,57 @@
         "noticeType": "股票交易异常波动"
       },
       {
-        "title": "美股三大指数集体下跌 纳指跌超1% 加密货币概念股走高 国际油价大涨",
-        "summary": "【美股三大指数集体下跌 纳指跌超1% 加密货币概念股走高 国际油价大涨】美东时间周四，美股三大指数集体下跌，截至发稿，道琼斯指数跌0.91%，纳斯达克综合指数跌1.16%，标普500指数跌0.97%。",
-        "publishedAt": "2026-12-31 23:45:36",
+        "title": "哈塞特：AI网络安全风险已较此前下降 美国政府正大规模加固网络防线",
+        "summary": "【哈塞特：AI网络安全风险已较此前下降 美国政府正大规模加固网络防线】面对人工智能(AI)技术突破引发的网络安全担忧，美国白宫国家经济委员会主任凯文·哈塞特表示，过去几周美国政府已经采取大规模行动应对潜在威胁，目前网络安全风险较最初发现问题时有所下降。与此同时，美国国家安全局(NSA)最新发布的警告却显示，传统加密体系仍面临严峻挑战，企业需要加快升级安全基…",
+        "publishedAt": "2027-01-01 04:03:41",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202701013969610538.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "AI算力"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "伦敦股市31日上涨",
+        "summary": "【伦敦股市31日上涨】英国伦敦股市《金融时报》100种股票平均价格指数12月31日报收于10960.29点，较前一交易日上涨11.66点，涨幅为0.11%。欧洲其他两大主要股指方面，法国巴黎股市CAC40指数报收于8377.92点，较前一交易日下跌27.09点，跌幅为0.32%；德国法兰克福股市31日休市。",
+        "publishedAt": "2027-01-01 03:55:40",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202701013969610361.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "美国天然气期货2026年累计下跌约27% 创2023年以来最差年度表现",
+        "summary": "美国天然气期货2026年累计下跌约27%，创2023年以来最差年度表现。",
+        "publishedAt": "2027-01-01 03:37:14",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202701013969609865.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "能源"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "美股三大指数集体下跌 纳指跌超1% 国际油价大涨",
+        "summary": "【美股三大指数集体下跌 纳指跌超1% 国际油价大涨】美东时间周四，美股三大指数集体下跌，截至发稿，道琼斯指数跌1.13%，纳斯达克综合指数跌1.38%，标普500指数跌1.22%。",
+        "publishedAt": "2027-01-01 03:17:11",
         "source": "东方财富7x24",
         "url": "https://finance.eastmoney.com/a/202612313969517236.html",
         "category": "market",
@@ -111922,18 +111976,38 @@
         "noticeType": ""
       },
       {
-        "title": "美国白宫经济顾问哈塞特谈网络安全问题时表示正尽可能密切地关注事态发展",
-        "summary": "【美国白宫经济顾问哈塞特谈网络安全问题时表示正尽可能密切地关注事态发展】美国白宫经济顾问哈塞特谈网络安全问题时表示，正尽可能密切地关注事态发展；建议转向后量子加密技术。目前的风险似乎低于MYTHOS最初构成威胁时的水平。",
-        "publishedAt": "2026-12-31 23:17:16",
+        "title": "贵金属2026年料录得大跌",
+        "summary": "【贵金属2026年料录得大跌】临近收盘，现货黄金2026年预计下跌超16%，为2013年以来最差年度表现。现货白银2026年预计下跌超40%，据LSEG可追溯至1983年的数据，为有记录以来最差年度表现。现货铂金2026年预计下跌29%，为2008年以来最差年度；现货钯金2026年预计下跌超40%，同为2008年以来最差年度。",
+        "publishedAt": "2027-01-01 02:42:32",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612313969567368.html",
+        "url": "https://finance.eastmoney.com/a/202701013969607028.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "风险",
-        "themes": [],
+        "themes": [
+          "有色稀土"
+        ],
         "tickers": [],
         "importance": 1,
         "noticeType": ""
+      },
+      {
+        "title": "关于深圳市大成精密设备股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导备案报告",
+        "summary": "大成精密(A22416)：关于深圳市大成精密设备股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导备案报告",
+        "publishedAt": "2027-01-01",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/A22416/AN202701011833534223.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "大成精密(A22416)"
+        ],
+        "importance": 1,
+        "noticeType": "辅导企业基本情况"
       },
       {
         "title": "新宙邦:关于向2026年限制性股票激励计划激励对象授予限制性股票的公告",
@@ -112074,69 +112148,9 @@
         "noticeType": "募集资金使用情况报告"
       },
       {
-        "title": "恒生电子:恒生电子股份有限公司关于与关联人共同投资暨关联交易的进展公告",
-        "summary": "恒生电子(600570)：恒生电子:恒生电子股份有限公司关于与关联人共同投资暨关联交易的进展公告",
-        "publishedAt": "2027-01-01",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600570/AN202612311833525065.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "恒生电子(600570)"
-        ],
-        "importance": 1,
-        "noticeType": "对外项目投资"
-      },
-      {
-        "title": "央行：本次中国人民银行法修改健全了货币政策和宏观审慎政策双支柱调控框架",
-        "summary": "【央行：本次中国人民银行法修改健全了货币政策和宏观审慎政策双支柱调控框架】央行网站发文称，本次中国人民银行法修改，系统总结金融改革发展稳定实践经验，深刻把握新时代金融发展规律和中央银行使命任务，主要从以下方面完善中央银行制度：",
-        "publishedAt": "2026-12-31 23:35:12",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612313969575688.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "印度将原棉进口关税豁免政策延长至2027年6月底",
-        "summary": "印度将原棉进口关税豁免政策延长至2027年6月底。",
-        "publishedAt": "2026-12-31 22:48:17",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612313969550145.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
         "title": "美国截至12月30日美联储资产负债表(万亿美元)",
         "summary": "美国截至12月30日美联储资产负债表(万亿美元)；公布 nan，预期 nan，前值 6.8。",
         "publishedAt": "2027-01-01 05:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
-        "tickers": [],
-        "importance": 2,
-        "noticeType": ""
-      },
-      {
-        "title": "美国12月31日iShares白银持仓-每日更新(吨)",
-        "summary": "美国12月31日iShares白银持仓-每日更新(吨)；公布 nan，预期 nan，前值 15688.76。",
-        "publishedAt": "2027-01-01 06:30",
         "source": "百度财经日历",
         "url": "",
         "category": "macro",
@@ -112291,8 +112305,8 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2027-01-01 00:11:56",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 5 条；主题映射集中在 半导体、有色稀土、金融。",
+        "generatedAt": "2027-01-01 04:29:20",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 8 条；主题映射集中在 半导体、有色稀土、金融。",
         "sections": [
           {
             "title": "今日先看",
@@ -112330,7 +112344,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2027-01-01 00:10:47",
+        "generatedAt": "2027-01-01 04:28:37",
         "summary": "上午情绪分 75，涨停 77 家，跌停 16 家，炸板 18 家，连板 7 家，最高 3 板。",
         "sections": [
           {
@@ -112369,7 +112383,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2027-01-01 00:10:47",
+        "generatedAt": "2027-01-01 04:28:37",
         "summary": "市场温度 中，情绪周期偏发酵。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
