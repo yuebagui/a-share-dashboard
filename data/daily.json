@@ -1,8 +1,8 @@
 {
   "meta": {
-    "tradeDate": "2026-12-31",
-    "phase": "盘后复盘",
-    "generatedAt": "2026-12-31 23:47:25",
+    "tradeDate": "2027-01-01",
+    "phase": "盘中快照",
+    "generatedAt": "2027-01-01 00:10:47",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -110015,7 +110015,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "中",
@@ -110178,35 +110179,35 @@
     ]
   },
   "newsBrief": {
-    "tradeDate": "2026-12-31",
-    "generatedAt": "2026-12-31 23:48:56",
+    "tradeDate": "2027-01-01",
+    "generatedAt": "2027-01-01 00:11:56",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 8 条；主题映射集中在 金融、有色稀土、能源。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 5 条；主题映射集中在 半导体、有色稀土、金融。",
     "themes": [
       {
-        "name": "金融",
-        "score": 16,
+        "name": "半导体",
+        "score": 12,
         "isFocusBoard": false
       },
       {
         "name": "有色稀土",
-        "score": 14,
+        "score": 9,
+        "isFocusBoard": false
+      },
+      {
+        "name": "金融",
+        "score": 8,
         "isFocusBoard": false
       },
       {
         "name": "能源",
-        "score": 7,
-        "isFocusBoard": false
-      },
-      {
-        "name": "军工",
         "score": 4,
         "isFocusBoard": false
       },
       {
-        "name": "新能源",
-        "score": 3,
+        "name": "军工",
+        "score": 2,
         "isFocusBoard": false
       },
       {
@@ -110217,70 +110218,52 @@
     ],
     "items": [
       {
-        "title": "ST亚光:关于部分逾期借款达成展期及清偿安排暨债务逾期进展公告",
-        "summary": "ST亚光(300123)：ST亚光:关于部分逾期借款达成展期及清偿安排暨债务逾期进展公告",
-        "publishedAt": "2026-12-31",
+        "title": "山鹰国际:关于控股股东部分股份被冻结的公告",
+        "summary": "山鹰国际(600567)：山鹰国际:关于控股股东部分股份被冻结的公告",
+        "publishedAt": "2027-01-01",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300123/AN202612311833526866.html",
+        "url": "https://data.eastmoney.com/notices/detail/600567/AN202612311833532296.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "ST亚光(300123)"
+          "山鹰国际(600567)"
         ],
         "importance": 1,
-        "noticeType": "借贷"
+        "noticeType": "股份质押、冻结"
       },
       {
-        "title": "*ST易录:关于公司重整计划执行完毕的公告",
-        "summary": "*ST易录(300212)：*ST易录:关于公司重整计划执行完毕的公告",
-        "publishedAt": "2026-12-31",
+        "title": "山鹰国际:关于收到公司终止上市相关事项的监管工作函的公告",
+        "summary": "山鹰国际(600567)：山鹰国际:关于收到公司终止上市相关事项的监管工作函的公告",
+        "publishedAt": "2027-01-01",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300212/AN202612311833524723.html",
+        "url": "https://data.eastmoney.com/notices/detail/600567/AN202612311833532294.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "*ST易录(300212)"
+          "山鹰国际(600567)"
         ],
         "importance": 1,
-        "noticeType": "其他"
+        "noticeType": "终止上市"
       },
       {
-        "title": "ST天山:中信证券股份有限公司关于天山材料股份有限公司及相关当事人收到《行政处罚决定书》的临时受托管理事务报告",
-        "summary": "ST天山(000877)：ST天山:中信证券股份有限公司关于天山材料股份有限公司及相关当事人收到《行政处罚决定书》的临时受托管理事务报告",
-        "publishedAt": "2026-12-31",
+        "title": "山鹰国际:关于股票交易严重异常波动的公告",
+        "summary": "山鹰国际(600567)：山鹰国际:关于股票交易严重异常波动的公告",
+        "publishedAt": "2027-01-01",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/000877/AN202612311833524431.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "风险",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "ST天山(000877)"
-        ],
-        "importance": 1,
-        "noticeType": "处罚"
-      },
-      {
-        "title": "关于宁波中百股份有限公司筹划重大资产重组事项的问询函",
-        "summary": "宁波中百(600857)：关于宁波中百股份有限公司筹划重大资产重组事项的问询函",
-        "publishedAt": "2026-12-31",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600857/AN202612311833522969.html",
+        "url": "https://data.eastmoney.com/notices/detail/600567/AN202612311833532292.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "风险",
         "themes": [],
         "tickers": [
-          "宁波中百(600857)"
+          "山鹰国际(600567)"
         ],
         "importance": 1,
-        "noticeType": "问询函"
+        "noticeType": "股票交易异常波动"
       },
       {
         "title": "美股三大指数集体下跌 纳指跌超1% 加密货币概念股走高 国际油价大涨",
@@ -110311,172 +110294,158 @@
         "noticeType": ""
       },
       {
-        "title": "标普1500航空公司指数下跌近4%",
-        "summary": "标普1500航空公司指数下跌近4%。",
-        "publishedAt": "2026-12-31 22:40:30",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612313969537933.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [
-          "军工"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "Anthropic股价下跌超3%",
-        "summary": "【Anthropic股价下跌超3%】Anthropic股价下跌超3%，报148.55美元/股，总市值报1.99万亿美元。",
-        "publishedAt": "2026-12-31 22:38:05",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202612313969537130.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "厦门钨业:投资者活动记录表2026-投关-006",
-        "summary": "厦门钨业(600549)：厦门钨业:投资者活动记录表2026-投关-006",
-        "publishedAt": "2026-12-31",
+        "title": "新宙邦:关于向2026年限制性股票激励计划激励对象授予限制性股票的公告",
+        "summary": "新宙邦(300037)：新宙邦:关于向2026年限制性股票激励计划激励对象授予限制性股票的公告",
+        "publishedAt": "2027-01-01",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600549/AN202612311833520439.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "有色稀土"
-        ],
-        "tickers": [
-          "厦门钨业(600549)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "节能风电:IR-2026-004投资者关系活动记录表",
-        "summary": "节能风电(601016)：节能风电:IR-2026-004投资者关系活动记录表",
-        "publishedAt": "2026-12-31",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/601016/AN202612311833514994.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "新能源"
-        ],
-        "tickers": [
-          "节能风电(601016)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "北路智控:关于股份回购完成结果暨股份变动的公告",
-        "summary": "北路智控(301195)：北路智控:关于股份回购完成结果暨股份变动的公告",
-        "publishedAt": "2026-12-31",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/301195/AN202612311833525228.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "北路智控(301195)"
-        ],
-        "importance": 1,
-        "noticeType": "股本变动"
-      },
-      {
-        "title": "龙竹科技:回购股份注销完成暨股份变动公告",
-        "summary": "龙竹科技(920445)：龙竹科技:回购股份注销完成暨股份变动公告",
-        "publishedAt": "2026-12-31",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920445/AN202612311833524910.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "龙竹科技(920445)"
-        ],
-        "importance": 1,
-        "noticeType": "股本变动"
-      },
-      {
-        "title": "珠江股份:广州珠江发展集团股份有限公司投资者关系活动记录表【2026年第三季度业绩说明会】",
-        "summary": "珠江股份(600684)：珠江股份:广州珠江发展集团股份有限公司投资者关系活动记录表【2026年第三季度业绩说明会】",
-        "publishedAt": "2026-12-31",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/600684/AN202612311833508709.html",
+        "url": "https://data.eastmoney.com/notices/detail/300037/AN202612311833527571.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "珠江股份(600684)"
+          "新宙邦(300037)"
         ],
         "importance": 1,
-        "noticeType": "调研活动"
+        "noticeType": "股权激励进展公告"
       },
       {
-        "title": "复旦微电:投资者关系记录表-2026年12月",
-        "summary": "复旦微电(688385)：复旦微电:投资者关系记录表-2026年12月",
-        "publishedAt": "2026-12-31",
+        "title": "永和股份:浙江永和制冷股份有限公司关于部分募投项目子项目调整的公告",
+        "summary": "永和股份(605020)：永和股份:浙江永和制冷股份有限公司关于部分募投项目子项目调整的公告",
+        "publishedAt": "2027-01-01",
         "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/688385/AN202612311833508704.html",
+        "url": "https://data.eastmoney.com/notices/detail/605020/AN202612311833527077.html",
         "category": "notice",
         "credibility": "公告/交易所数据",
         "impact": "催化",
         "themes": [],
         "tickers": [
-          "复旦微电(688385)"
-        ],
-        "importance": 1,
-        "noticeType": "调研活动"
-      },
-      {
-        "title": "星辉环材:关于股份回购实施完成暨股份变动的公告",
-        "summary": "星辉环材(300834)：星辉环材:关于股份回购实施完成暨股份变动的公告",
-        "publishedAt": "2026-12-31",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/300834/AN202612311833522410.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [
-          "金融"
-        ],
-        "tickers": [
-          "星辉环材(300834)"
-        ],
-        "importance": 1,
-        "noticeType": "股本变动"
-      },
-      {
-        "title": "三维装备:关于公司募投项目延期的公告",
-        "summary": "三维装备(920834)：三维装备:关于公司募投项目延期的公告",
-        "publishedAt": "2026-12-31",
-        "source": "东方财富公告",
-        "url": "https://data.eastmoney.com/notices/detail/920834/AN202612311833521770.html",
-        "category": "notice",
-        "credibility": "公告/交易所数据",
-        "impact": "催化",
-        "themes": [],
-        "tickers": [
-          "三维装备(920834)"
+          "永和股份(605020)"
         ],
         "importance": 1,
         "noticeType": "变更募集资金投资项目"
+      },
+      {
+        "title": "屹唐股份:北京屹唐半导体科技股份有限公司限制性股票激励计划(草案)摘要公告",
+        "summary": "屹唐股份(688729)：屹唐股份:北京屹唐半导体科技股份有限公司限制性股票激励计划(草案)摘要公告",
+        "publishedAt": "2027-01-01",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688729/AN202612311833526924.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "半导体"
+        ],
+        "tickers": [
+          "屹唐股份(688729)"
+        ],
+        "importance": 1,
+        "noticeType": "股权激励计划摘要"
+      },
+      {
+        "title": "屹唐股份:北京屹唐半导体科技股份有限公司限制性股票激励计划(草案)",
+        "summary": "屹唐股份(688729)：屹唐股份:北京屹唐半导体科技股份有限公司限制性股票激励计划(草案)",
+        "publishedAt": "2027-01-01",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688729/AN202612311833526923.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "半导体"
+        ],
+        "tickers": [
+          "屹唐股份(688729)"
+        ],
+        "importance": 1,
+        "noticeType": "股权激励计划"
+      },
+      {
+        "title": "屹唐股份:北京屹唐半导体科技股份有限公司限制性股票激励计划激励对象名单",
+        "summary": "屹唐股份(688729)：屹唐股份:北京屹唐半导体科技股份有限公司限制性股票激励计划激励对象名单",
+        "publishedAt": "2027-01-01",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688729/AN202612311833526917.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "半导体"
+        ],
+        "tickers": [
+          "屹唐股份(688729)"
+        ],
+        "importance": 1,
+        "noticeType": "股权激励对象名单"
+      },
+      {
+        "title": "屹唐股份:北京屹唐半导体科技股份有限公司限制性股票激励计划授予方案",
+        "summary": "屹唐股份(688729)：屹唐股份:北京屹唐半导体科技股份有限公司限制性股票激励计划授予方案",
+        "publishedAt": "2027-01-01",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/688729/AN202612311833526914.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "半导体"
+        ],
+        "tickers": [
+          "屹唐股份(688729)"
+        ],
+        "importance": 1,
+        "noticeType": "股权激励进展公告"
+      },
+      {
+        "title": "新炬网络:中国国际金融股份有限公司关于上海新炬网络信息技术股份有限公司募集资金投资项目结项并将节余资金永久补充流动资金的核查意见",
+        "summary": "新炬网络(605398)：新炬网络:中国国际金融股份有限公司关于上海新炬网络信息技术股份有限公司募集资金投资项目结项并将节余资金永久补充流动资金的核查意见",
+        "publishedAt": "2027-01-01",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/605398/AN202612311833525210.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [
+          "金融"
+        ],
+        "tickers": [
+          "新炬网络(605398)"
+        ],
+        "importance": 1,
+        "noticeType": "保荐/核查意见"
+      },
+      {
+        "title": "新炬网络:上海新炬网络信息技术股份有限公司关于募集资金投资项目结项并将节余资金永久补充流动资金的公告",
+        "summary": "新炬网络(605398)：新炬网络:上海新炬网络信息技术股份有限公司关于募集资金投资项目结项并将节余资金永久补充流动资金的公告",
+        "publishedAt": "2027-01-01",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/605398/AN202612311833525211.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "新炬网络(605398)"
+        ],
+        "importance": 1,
+        "noticeType": "募集资金使用情况报告"
+      },
+      {
+        "title": "恒生电子:恒生电子股份有限公司关于与关联人共同投资暨关联交易的进展公告",
+        "summary": "恒生电子(600570)：恒生电子:恒生电子股份有限公司关于与关联人共同投资暨关联交易的进展公告",
+        "publishedAt": "2027-01-01",
+        "source": "东方财富公告",
+        "url": "https://data.eastmoney.com/notices/detail/600570/AN202612311833525065.html",
+        "category": "notice",
+        "credibility": "公告/交易所数据",
+        "impact": "催化",
+        "themes": [],
+        "tickers": [
+          "恒生电子(600570)"
+        ],
+        "importance": 1,
+        "noticeType": "对外项目投资"
       },
       {
         "title": "央行：本次中国人民银行法修改健全了货币政策和宏观审慎政策双支柱调控框架",
@@ -110506,6 +110475,34 @@
         "themes": [],
         "tickers": [],
         "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "美国截至12月30日美联储资产负债表(万亿美元)",
+        "summary": "美国截至12月30日美联储资产负债表(万亿美元)；公布 nan，预期 nan，前值 6.8。",
+        "publishedAt": "2027-01-01 05:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月31日iShares白银持仓-每日更新(吨)",
+        "summary": "美国12月31日iShares白银持仓-每日更新(吨)；公布 nan，预期 nan，前值 15688.76。",
+        "publishedAt": "2027-01-01 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
+        "tickers": [],
+        "importance": 2,
         "noticeType": ""
       }
     ]
@@ -110639,7 +110636,7 @@
     }
   ],
   "reports": {
-    "active": "post-market",
+    "active": "noon",
     "marketLevel": "中",
     "emotionCycle": "发酵",
     "positionRule": {
@@ -110652,15 +110649,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2026-12-31 23:48:56",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 8 条；主题映射集中在 金融、有色稀土、能源。",
+        "generatedAt": "2027-01-01 00:11:56",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 11 条，风险 5 条；主题映射集中在 半导体、有色稀土、金融。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "主线候选：AI智能体、人工智能、DeepSeek概念；首看 AI智能体 的前排承接和中军量能。",
-              "新闻/公告映射主题：金融、有色稀土、能源；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：半导体、有色稀土、金融；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -110691,7 +110688,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2026-12-31 23:47:25",
+        "generatedAt": "2027-01-01 00:10:47",
         "summary": "上午情绪分 75，涨停 77 家，跌停 16 家，炸板 18 家，连板 7 家，最高 3 板。",
         "sections": [
           {
@@ -110730,7 +110727,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2026-12-31 23:47:25",
+        "generatedAt": "2027-01-01 00:10:47",
         "summary": "市场温度 中，情绪周期偏发酵。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
@@ -110756,7 +110753,7 @@
               "今日炸板 18 只，追高前先看前排封单和回封质量。",
               "今日跌停 16 只，负反馈未完全消失，后排题材容错率下降。",
               "概念资金最活跃为 人工智能，若明日资金转负，相关后排股要防冲高回落。",
-              "新闻/公告风险：ST亚光:关于部分逾期借款达成展期及清偿安排暨债务逾期进展公告；*ST易录:关于公司重整计划执行完毕的公告。",
+              "新闻/公告风险：山鹰国际:关于控股股东部分股份被冻结的公告；山鹰国际:关于收到公司终止上市相关事项的监管工作函的公告。",
               "任何买卖计划都必须同时写清买点、止损、仓位和失效条件。"
             ]
           }
