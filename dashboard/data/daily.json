@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2027-01-01",
     "phase": "盘后复盘",
-    "generatedAt": "2027-01-01 19:51:54",
+    "generatedAt": "2027-01-01 23:57:16",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -111823,14 +111823,19 @@
   },
   "newsBrief": {
     "tradeDate": "2027-01-01",
-    "generatedAt": "2027-01-01 19:52:46",
+    "generatedAt": "2027-01-01 23:58:31",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
     "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 5 条；主题映射集中在 半导体、有色稀土、汽车链。",
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 3 条；主题映射集中在 半导体、金融、有色稀土。",
     "themes": [
       {
         "name": "半导体",
         "score": 12,
+        "isFocusBoard": false
+      },
+      {
+        "name": "金融",
+        "score": 10,
         "isFocusBoard": false
       },
       {
@@ -111840,32 +111845,7 @@
       },
       {
         "name": "汽车链",
-        "score": 6,
-        "isFocusBoard": false
-      },
-      {
-        "name": "金融",
-        "score": 6,
-        "isFocusBoard": false
-      },
-      {
-        "name": "军工",
         "score": 4,
-        "isFocusBoard": false
-      },
-      {
-        "name": "低空经济",
-        "score": 4,
-        "isFocusBoard": false
-      },
-      {
-        "name": "能源",
-        "score": 2,
-        "isFocusBoard": false
-      },
-      {
-        "name": "AI算力",
-        "score": 2,
         "isFocusBoard": false
       }
     ],
@@ -111917,36 +111897,6 @@
         ],
         "importance": 1,
         "noticeType": "股票交易异常波动"
-      },
-      {
-        "title": "2027年1月全国自然灾害风险形势发布 部分地区阶段性雪灾风险高",
-        "summary": "【2027年1月全国自然灾害风险形势发布，部分地区阶段性雪灾风险高】1月1日，据“应急管理部”公众号消息，国家防灾减灾救灾委员会办公室、应急管理部发布2027年1月全国自然灾害风险形势。",
-        "publishedAt": "2027-01-01 19:03:38",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202701013969869495.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "2027年1月全国自然灾害风险形势发布",
-        "summary": "【2027年1月全国自然灾害风险形势发布】近日，国家防灾减灾救灾委员会办公室、应急管理部会同自然资源部、水利部、农业农村部、中国气象局、国家能源局、国家林草局等部门召开会商会，对2027年1月全国自然灾害风险形势进行会商研判。",
-        "publishedAt": "2027-01-01 18:58:00",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202701013969868192.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "风险",
-        "themes": [
-          "能源"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
       },
       {
         "title": "关于深圳市大成精密设备股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导备案报告",
@@ -112105,11 +112055,11 @@
         "noticeType": "募集资金使用情况报告"
       },
       {
-        "title": "比亚迪：2026年销售超460万辆",
-        "summary": "【比亚迪：2026年销售超460万辆】1月1日，比亚迪品牌及公关处总经理李云飞表示，比亚迪2026年销售超460万辆，海外年销量首次突破180万辆，同比增长76.5%。",
-        "publishedAt": "2027-01-01 17:35:05",
+        "title": "秘鲁通胀超出所有市场预期",
+        "summary": "【秘鲁通胀超出所有市场预期】秘鲁首都利马通胀加速幅度超出预期，达到2023年以来最高水平。2026年利马消费者价格累计上涨7.46%，高于调查中全部8位经济学家的预期。此前，秘鲁央行货币政策委员会于12月意外决定将基准利率维持在4.50%不变。秘鲁央行下一次货币政策会议定于1月14日举行。",
+        "publishedAt": "2027-01-01 22:56:39",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202701013969860189.html",
+        "url": "https://finance.eastmoney.com/a/202701013969895419.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
@@ -112149,6 +112099,38 @@
       {
         "title": "美国12月30日COMEX黄金库存-每日更新(百盎司)",
         "summary": "美国12月30日COMEX黄金库存-每日更新(百盎司)；公布 216991.01，预期 nan，前值 217486.45。",
+        "publishedAt": "2027-01-01 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月31日SPDR黄金持仓-每日更新(吨)",
+        "summary": "美国12月31日SPDR黄金持仓-每日更新(吨)；公布 1034.36，预期 nan，前值 1036.93。",
+        "publishedAt": "2027-01-01 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
+        "tickers": [],
+        "importance": 2,
+        "noticeType": ""
+      },
+      {
+        "title": "美国12月31日iShares黄金持仓-每日更新(吨)",
+        "summary": "美国12月31日iShares黄金持仓-每日更新(吨)；公布 457.03，预期 nan，前值 459.05。",
         "publishedAt": "2027-01-01 06:30",
         "source": "百度财经日历",
         "url": "",
@@ -112306,15 +112288,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2027-01-01 19:52:46",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 5 条；主题映射集中在 半导体、有色稀土、汽车链。",
+        "generatedAt": "2027-01-01 23:58:31",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 3 条；主题映射集中在 半导体、金融、有色稀土。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "主线候选：AI智能体、人工智能、DeepSeek概念；首看 AI智能体 的前排承接和中军量能。",
-              "新闻/公告映射主题：半导体、有色稀土、汽车链；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：半导体、金融、有色稀土；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -112345,7 +112327,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2027-01-01 19:51:54",
+        "generatedAt": "2027-01-01 23:57:16",
         "summary": "上午情绪分 75，涨停 77 家，跌停 16 家，炸板 18 家，连板 7 家，最高 3 板。",
         "sections": [
           {
@@ -112384,7 +112366,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2027-01-01 19:51:54",
+        "generatedAt": "2027-01-01 23:57:16",
         "summary": "市场温度 中，情绪周期偏发酵。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
