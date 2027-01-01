@@ -1,12 +1,10 @@
 {
   "meta": {
     "tradeDate": "2027-01-01",
-    "phase": "盘前简报",
-    "generatedAt": "2027-01-01 04:33:26",
+    "phase": "盘后复盘",
+    "generatedAt": "2027-01-01 19:38:59",
     "source": "akshare: eastmoney/ths public data",
-    "errors": [],
-    "marketGeneratedAt": "2027-01-01 04:33:26",
-    "lastNewsAt": "2027-01-01 15:29:07"
+    "errors": []
   },
   "indices": [
     {
@@ -111825,39 +111823,36 @@
   },
   "newsBrief": {
     "tradeDate": "2027-01-01",
-    "generatedAt": "2027-01-01 15:29:07",
+    "generatedAt": "2027-01-01 19:41:00",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
-    "errors": [],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 13 条，风险 3 条；主题映射集中在 半导体、AI算力、金融。",
+    "errors": [
+      "macro-calendar: Failed to obtain Baidu cookies: Network request failed: Failed to perform, curl: (28) Connection timed out after 10000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+    ],
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 5 条；主题映射集中在 半导体、汽车链、金融。",
     "themes": [
       {
         "name": "半导体",
-        "score": 18,
+        "score": 12,
         "isFocusBoard": false
       },
       {
-        "name": "AI算力",
-        "score": 10,
+        "name": "汽车链",
+        "score": 6,
         "isFocusBoard": false
       },
       {
         "name": "金融",
-        "score": 9,
+        "score": 6,
         "isFocusBoard": false
       },
       {
-        "name": "有色稀土",
-        "score": 9,
+        "name": "军工",
+        "score": 4,
         "isFocusBoard": false
       },
       {
-        "name": "医药",
-        "score": 5,
-        "isFocusBoard": false
-      },
-      {
-        "name": "新能源",
-        "score": 2,
+        "name": "低空经济",
+        "score": 4,
         "isFocusBoard": false
       },
       {
@@ -111866,7 +111861,7 @@
         "isFocusBoard": false
       },
       {
-        "name": "军工",
+        "name": "AI算力",
         "score": 2,
         "isFocusBoard": false
       }
@@ -111919,6 +111914,36 @@
         ],
         "importance": 1,
         "noticeType": "股票交易异常波动"
+      },
+      {
+        "title": "2027年1月全国自然灾害风险形势发布 部分地区阶段性雪灾风险高",
+        "summary": "【2027年1月全国自然灾害风险形势发布，部分地区阶段性雪灾风险高】1月1日，据“应急管理部”公众号消息，国家防灾减灾救灾委员会办公室、应急管理部发布2027年1月全国自然灾害风险形势。",
+        "publishedAt": "2027-01-01 19:03:38",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202701013969869495.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "2027年1月全国自然灾害风险形势发布",
+        "summary": "【2027年1月全国自然灾害风险形势发布】近日，国家防灾减灾救灾委员会办公室、应急管理部会同自然资源部、水利部、农业农村部、中国气象局、国家能源局、国家林草局等部门召开会商会，对2027年1月全国自然灾害风险形势进行会商研判。",
+        "publishedAt": "2027-01-01 18:58:00",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202701013969868192.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [
+          "能源"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
       },
       {
         "title": "关于深圳市大成精密设备股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导备案报告",
@@ -112077,97 +112102,66 @@
         "noticeType": "募集资金使用情况报告"
       },
       {
-        "title": "2027首个“生娃红包”：无痛分娩全国报销 生育保险扩围",
-        "summary": "【2027首个“生娃红包”：无痛分娩全国报销 生育保险扩围】新年伊始，从“生得起”到“少受痛”，医保生育保障正在把过去散落在各地的政策试点，变成更具稳定性的制度安排。2027年1月1日，我国首部医保领域专门法律《中华人民共和国医疗保障法》正式施行，推进扩大生育保险覆盖范围，未就业配偶可享受生育医疗费待遇等政策明确写入法律条文。",
-        "publishedAt": "2027-01-01 14:59:25",
+        "title": "比亚迪：2026年销售超460万辆",
+        "summary": "【比亚迪：2026年销售超460万辆】1月1日，比亚迪品牌及公关处总经理李云飞表示，比亚迪2026年销售超460万辆，海外年销量首次突破180万辆，同比增长76.5%。",
+        "publishedAt": "2027-01-01 17:35:05",
         "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202701013969840412.html",
+        "url": "https://finance.eastmoney.com/a/202701013969860189.html",
         "category": "market",
         "credibility": "公开快讯",
         "impact": "催化",
-        "themes": [
-          "医药",
-          "金融"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "韩国12月芯片出口暴增258.5%创历史新高",
-        "summary": "【韩国12月芯片出口暴增258.5%创历史新高】韩国产业通商资源部最新数据显示，受全球AI数据中心建设及下游补库需求强劲拉动，韩国12月半导体出口额同比暴增258.5%至744.5亿美元，创单月历史新高，占当月总出口额的52.7%；全年芯片出口额达5342亿美元，同比增长约208%。同期，AI服务器带动计算机出口飙升421.9%，相关钢铁与机械出口亦同步走…",
-        "publishedAt": "2027-01-01 14:59:12",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202701013969841069.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "半导体",
-          "AI算力"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "飞捷科思完成股改",
-        "summary": "【飞捷科思完成股改】记者获悉，物理AI底层技术公司飞捷科思智能科技（上海）有限公司已完成股份制改造，名称正式变更为飞捷科思智能科技（上海）股份有限公司；同期，该公司完成数亿元A2轮融资，由优势未来、嘉荣基金、踊跃资本、国沃资本、亚昌投资、硅港资本、银盛泰资本等机构参与。据披露，本轮募集资金将主要用于核心技术研发、产业合作拓展与商业化应用推进。",
-        "publishedAt": "2027-01-01 14:37:34",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202701013969837379.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "AI算力"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "券商1月金股出炉 涉及消费、半导体等领域",
-        "summary": "【券商1月金股出炉 涉及消费、半导体等领域】截至发稿，10余家券商公布了1月月度投资组合，涉及消费、工业、半导体等多个领域。据不完全统计，在各家券商的“金股”名单中，美的集团最受机构青睐，入围了4家券商的推荐名单，北方华创、中航沈飞、恒立液压均获得3家券商推荐。",
-        "publishedAt": "2027-01-01 13:56:15",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202701013969833392.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
-        "themes": [
-          "半导体"
-        ],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "美国截至12月30日美联储资产负债表(万亿美元)",
-        "summary": "美国截至12月30日美联储资产负债表(万亿美元)；公布 6.75，预期 nan，前值 6.8。",
-        "publishedAt": "2027-01-01 05:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
         "themes": [],
         "tickers": [],
-        "importance": 2,
+        "importance": 1,
         "noticeType": ""
       },
       {
-        "title": "美国12月31日iShares白银持仓-每日更新(吨)",
-        "summary": "美国12月31日iShares白银持仓-每日更新(吨)；公布 15702.79，预期 nan，前值 15688.76。",
-        "publishedAt": "2027-01-01 06:30",
-        "source": "百度财经日历",
-        "url": "",
-        "category": "macro",
-        "credibility": "财经日历",
-        "impact": "宏观关注",
-        "themes": [],
+        "title": "乐道汽车将于二季度推出全新战略产品",
+        "summary": "【乐道汽车将于二季度推出全新战略产品】1月1日，蔚来创始人、董事长、CEO李斌宣布，乐道汽车将于今年二季度推出全新战略产品，定位智能双舱中大型SUV，瞄准家庭油转电市场。",
+        "publishedAt": "2027-01-01 19:12:00",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202701013969870963.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "中性",
+        "themes": [
+          "汽车链"
+        ],
         "tickers": [],
-        "importance": 2,
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "俄国防部：停火期间乌军违规超4000次",
+        "summary": "【俄国防部：停火期间乌军违规超4000次】当地时间2027年1月1日午间，俄罗斯国防部通报称，2026年12月31日0时01分新年停火实施起至2027年1月1日通报时，乌方共违反停火制度4007次，包括实施导弹袭击1次，使用无人机3840架，投弹431次，炮击162次，以及向俄军阵地发起攻击4次。",
+        "publishedAt": "2027-01-01 19:02:04",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202701013969869316.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "中性",
+        "themes": [
+          "军工",
+          "低空经济"
+        ],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
+      },
+      {
+        "title": "伊朗否认向古巴提供无人机和进攻性武器",
+        "summary": "【伊朗否认向古巴提供无人机和进攻性武器】伊朗外交部发言人巴加埃2026年12月31日接受伊朗伊斯兰共和国广播电视台采访时，否认有关伊朗向古巴提供无人机和进攻性武器的说法，称相关指控“完全是谎言”。",
+        "publishedAt": "2027-01-01 19:00:15",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202701013969868256.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "中性",
+        "themes": [
+          "低空经济"
+        ],
+        "tickers": [],
+        "importance": 1,
         "noticeType": ""
       }
     ]
@@ -112301,7 +112295,7 @@
     }
   ],
   "reports": {
-    "active": "pre-market",
+    "active": "post-market",
     "marketLevel": "中",
     "emotionCycle": "发酵",
     "positionRule": {
@@ -112314,15 +112308,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2027-01-01 15:29:07",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 13 条，风险 3 条；主题映射集中在 半导体、AI算力、金融。",
+        "generatedAt": "2027-01-01 19:41:00",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 5 条；主题映射集中在 半导体、汽车链、金融。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "主线候选：AI智能体、人工智能、DeepSeek概念；首看 AI智能体 的前排承接和中军量能。",
-              "新闻/公告映射主题：半导体、AI算力、金融；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：半导体、汽车链、金融；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -112353,7 +112347,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2027-01-01 04:33:26",
+        "generatedAt": "2027-01-01 19:38:59",
         "summary": "上午情绪分 75，涨停 77 家，跌停 16 家，炸板 18 家，连板 7 家，最高 3 板。",
         "sections": [
           {
@@ -112392,7 +112386,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2027-01-01 04:33:26",
+        "generatedAt": "2027-01-01 19:38:59",
         "summary": "市场温度 中，情绪周期偏发酵。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
