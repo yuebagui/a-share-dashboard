@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2027-01-01",
     "phase": "盘后复盘",
-    "generatedAt": "2027-01-01 19:38:59",
+    "generatedAt": "2027-01-01 19:51:54",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -111823,16 +111823,19 @@
   },
   "newsBrief": {
     "tradeDate": "2027-01-01",
-    "generatedAt": "2027-01-01 19:41:00",
+    "generatedAt": "2027-01-01 19:52:46",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
-    "errors": [
-      "macro-calendar: Failed to obtain Baidu cookies: Network request failed: Failed to perform, curl: (28) Connection timed out after 10000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
-    ],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 5 条；主题映射集中在 半导体、汽车链、金融。",
+    "errors": [],
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 5 条；主题映射集中在 半导体、有色稀土、汽车链。",
     "themes": [
       {
         "name": "半导体",
         "score": 12,
+        "isFocusBoard": false
+      },
+      {
+        "name": "有色稀土",
+        "score": 9,
         "isFocusBoard": false
       },
       {
@@ -112116,52 +112119,47 @@
         "noticeType": ""
       },
       {
-        "title": "乐道汽车将于二季度推出全新战略产品",
-        "summary": "【乐道汽车将于二季度推出全新战略产品】1月1日，蔚来创始人、董事长、CEO李斌宣布，乐道汽车将于今年二季度推出全新战略产品，定位智能双舱中大型SUV，瞄准家庭油转电市场。",
-        "publishedAt": "2027-01-01 19:12:00",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202701013969870963.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [
-          "汽车链"
-        ],
+        "title": "美国截至12月30日美联储资产负债表(万亿美元)",
+        "summary": "美国截至12月30日美联储资产负债表(万亿美元)；公布 6.75，预期 nan，前值 6.8。",
+        "publishedAt": "2027-01-01 05:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "俄国防部：停火期间乌军违规超4000次",
-        "summary": "【俄国防部：停火期间乌军违规超4000次】当地时间2027年1月1日午间，俄罗斯国防部通报称，2026年12月31日0时01分新年停火实施起至2027年1月1日通报时，乌方共违反停火制度4007次，包括实施导弹袭击1次，使用无人机3840架，投弹431次，炮击162次，以及向俄军阵地发起攻击4次。",
-        "publishedAt": "2027-01-01 19:02:04",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202701013969869316.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [
-          "军工",
-          "低空经济"
-        ],
+        "title": "美国12月31日iShares白银持仓-每日更新(吨)",
+        "summary": "美国12月31日iShares白银持仓-每日更新(吨)；公布 15702.79，预期 nan，前值 15688.76。",
+        "publishedAt": "2027-01-01 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "伊朗否认向古巴提供无人机和进攻性武器",
-        "summary": "【伊朗否认向古巴提供无人机和进攻性武器】伊朗外交部发言人巴加埃2026年12月31日接受伊朗伊斯兰共和国广播电视台采访时，否认有关伊朗向古巴提供无人机和进攻性武器的说法，称相关指控“完全是谎言”。",
-        "publishedAt": "2027-01-01 19:00:15",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202701013969868256.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
+        "title": "美国12月30日COMEX黄金库存-每日更新(百盎司)",
+        "summary": "美国12月30日COMEX黄金库存-每日更新(百盎司)；公布 216991.01，预期 nan，前值 217486.45。",
+        "publishedAt": "2027-01-01 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [
-          "低空经济"
+          "有色稀土"
         ],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       }
     ]
@@ -112308,15 +112306,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2027-01-01 19:41:00",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 5 条；主题映射集中在 半导体、汽车链、金融。",
+        "generatedAt": "2027-01-01 19:52:46",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 5 条；主题映射集中在 半导体、有色稀土、汽车链。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "主线候选：AI智能体、人工智能、DeepSeek概念；首看 AI智能体 的前排承接和中军量能。",
-              "新闻/公告映射主题：半导体、汽车链、金融；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：半导体、有色稀土、汽车链；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -112347,7 +112345,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2027-01-01 19:38:59",
+        "generatedAt": "2027-01-01 19:51:54",
         "summary": "上午情绪分 75，涨停 77 家，跌停 16 家，炸板 18 家，连板 7 家，最高 3 板。",
         "sections": [
           {
@@ -112386,7 +112384,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2027-01-01 19:38:59",
+        "generatedAt": "2027-01-01 19:51:54",
         "summary": "市场温度 中，情绪周期偏发酵。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
