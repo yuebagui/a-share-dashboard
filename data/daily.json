@@ -2,7 +2,7 @@
   "meta": {
     "tradeDate": "2027-01-01",
     "phase": "盘后复盘",
-    "generatedAt": "2027-01-02 00:06:49",
+    "generatedAt": "2027-01-02 04:45:31",
     "source": "akshare: eastmoney/ths public data",
     "errors": []
   },
@@ -111658,7 +111658,8 @@
           }
         ]
       }
-    ]
+    ],
+    "source": "full-universe technical scan"
   },
   "executionPlan": {
     "marketLevel": "中",
@@ -111822,12 +111823,10 @@
   },
   "newsBrief": {
     "tradeDate": "2027-01-01",
-    "generatedAt": "2027-01-02 00:07:52",
+    "generatedAt": "2027-01-02 04:46:21",
     "source": "akshare: eastmoney/sina/baidu/eastmoney notices",
-    "errors": [
-      "macro-calendar: Failed to obtain Baidu cookies: Network request failed: Failed to perform, curl: (28) Connection timed out after 10000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
-    ],
-    "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 3 条；主题映射集中在 半导体、金融、汽车链。",
+    "errors": [],
+    "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 4 条；主题映射集中在 半导体、有色稀土、金融。",
     "themes": [
       {
         "name": "半导体",
@@ -111835,13 +111834,38 @@
         "isFocusBoard": false
       },
       {
-        "name": "金融",
-        "score": 10,
+        "name": "有色稀土",
+        "score": 9,
         "isFocusBoard": false
       },
       {
-        "name": "汽车链",
+        "name": "金融",
+        "score": 8,
+        "isFocusBoard": false
+      },
+      {
+        "name": "机器人",
         "score": 4,
+        "isFocusBoard": false
+      },
+      {
+        "name": "军工",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "低空经济",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "医药",
+        "score": 2,
+        "isFocusBoard": false
+      },
+      {
+        "name": "AI算力",
+        "score": 2,
         "isFocusBoard": false
       }
     ],
@@ -111893,6 +111917,20 @@
         ],
         "importance": 1,
         "noticeType": "股票交易异常波动"
+      },
+      {
+        "title": "秘鲁宣布多地进入紧急状态 应对厄尔尼诺引发的灾害",
+        "summary": "【秘鲁宣布多地进入紧急状态 应对厄尔尼诺引发的灾害】据秘鲁媒体1月1日报道，秘鲁政府宣布22个省及卡亚俄直辖区的1296个区市进入为期60天的紧急状态，以应对厄尔尼诺现象引发的强降雨及相关灾害风险。",
+        "publishedAt": "2027-01-02 02:20:35",
+        "source": "东方财富7x24",
+        "url": "https://finance.eastmoney.com/a/202701023969902490.html",
+        "category": "market",
+        "credibility": "公开快讯",
+        "impact": "风险",
+        "themes": [],
+        "tickers": [],
+        "importance": 1,
+        "noticeType": ""
       },
       {
         "title": "关于深圳市大成精密设备股份有限公司向不特定合格投资者公开发行股票并在北京证券交易所上市辅导备案报告",
@@ -112051,89 +112089,79 @@
         "noticeType": "募集资金使用情况报告"
       },
       {
-        "title": "秘鲁通胀超出所有市场预期",
-        "summary": "【秘鲁通胀超出所有市场预期】秘鲁首都利马通胀加速幅度超出预期，达到2023年以来最高水平。2026年利马消费者价格累计上涨7.46%，高于调查中全部8位经济学家的预期。此前，秘鲁央行货币政策委员会于12月意外决定将基准利率维持在4.50%不变。秘鲁央行下一次货币政策会议定于1月14日举行。",
-        "publishedAt": "2027-01-01 22:56:39",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202701013969895419.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "催化",
+        "title": "美国截至12月30日美联储资产负债表(万亿美元)",
+        "summary": "美国截至12月30日美联储资产负债表(万亿美元)；公布 6.75，预期 nan，前值 6.8。",
+        "publishedAt": "2027-01-01 05:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "车企2026年“成绩单”重磅出炉！车圈刷屏了",
-        "summary": "【车企2026年“成绩单”重磅出炉！车圈刷屏了】1月1日，微博科技热搜一度被车企霸榜。比亚迪、零跑均官宣完成2026年销量目标，兑现了年初许下的承诺，并分别蝉联车企销冠、造车新势力销冠。",
-        "publishedAt": "2027-01-01 23:50:41",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202701013969897261.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
+        "title": "美国12月31日iShares白银持仓-每日更新(吨)",
+        "summary": "美国12月31日iShares白银持仓-每日更新(吨)；公布 15702.79，预期 nan，前值 15688.76。",
+        "publishedAt": "2027-01-01 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "美国已有5个州因网络攻击宣布进入紧急状态",
-        "summary": "【美国已有5个州因网络攻击宣布进入紧急状态】美国弗吉尼亚州的社会保障系统相关网站遭遇网络攻击后，州政府2026年12月31日宣布进入为期45天的紧急状态。这是美国近期第5个因网络攻击而宣布进入紧急状态的州。",
-        "publishedAt": "2027-01-01 23:32:01",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202701013969894642.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
-        "tickers": [],
-        "importance": 1,
-        "noticeType": ""
-      },
-      {
-        "title": "香港高院驳回夏海钧剔除恒大清盘人起诉申请以及丁玉梅撤销资产冻结禁制令申请",
-        "summary": "【香港高院驳回夏海钧剔除恒大清盘人起诉申请以及丁玉梅撤销资产冻结禁制令申请】在2026年的最后一天，恒大前首席执行官夏海钧与许家印前妻丁玉梅，双双收到对其不利的庭前程序裁决。恒大进入清盘程序后，恒大清盘人曾对二人发起诉讼，向夏海钧追索2017年度至2020年度全部薪酬，并向丁玉梅追索其通过持股平台取得的分红约3.59亿美元。",
-        "publishedAt": "2027-01-01 23:12:54",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202701013969893677.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
+        "title": "美国12月30日COMEX黄金库存-每日更新(百盎司)",
+        "summary": "美国12月30日COMEX黄金库存-每日更新(百盎司)；公布 216991.01，预期 nan，前值 217486.45。",
+        "publishedAt": "2027-01-01 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
         "themes": [
-          "金融"
+          "有色稀土"
         ],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "印控克什米尔地区发生雪崩 至少13人死亡",
-        "summary": "【印控克什米尔地区发生雪崩 至少13人死亡】总台记者当地时间1月1日获悉，印控克什米尔地区近日发生另一起雪崩，造成至少13人死亡。目前，雪崩发生时间尚待查明。",
-        "publishedAt": "2027-01-01 22:50:53",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202701013969895192.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
+        "title": "美国12月31日SPDR黄金持仓-每日更新(吨)",
+        "summary": "美国12月31日SPDR黄金持仓-每日更新(吨)；公布 1034.36，预期 nan，前值 1036.93。",
+        "publishedAt": "2027-01-01 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       },
       {
-        "title": "米其林目前正遭遇网络安全事件",
-        "summary": "米其林目前正遭遇网络安全事件。公司表示，已采取防护措施，相关措施可能导致部分业务出现中断。",
-        "publishedAt": "2027-01-01 22:30:05",
-        "source": "东方财富7x24",
-        "url": "https://finance.eastmoney.com/a/202701013969893516.html",
-        "category": "market",
-        "credibility": "公开快讯",
-        "impact": "中性",
-        "themes": [],
+        "title": "美国12月31日iShares黄金持仓-每日更新(吨)",
+        "summary": "美国12月31日iShares黄金持仓-每日更新(吨)；公布 457.03，预期 nan，前值 459.05。",
+        "publishedAt": "2027-01-01 06:30",
+        "source": "百度财经日历",
+        "url": "",
+        "category": "macro",
+        "credibility": "财经日历",
+        "impact": "宏观关注",
+        "themes": [
+          "有色稀土"
+        ],
         "tickers": [],
-        "importance": 1,
+        "importance": 2,
         "noticeType": ""
       }
     ]
@@ -112280,15 +112308,15 @@
         "id": "pre-market",
         "title": "早间新闻与今日关注",
         "stage": "盘前",
-        "generatedAt": "2027-01-02 00:07:52",
-        "summary": "已抓取 18 条新闻/公告/日历事件，催化 10 条，风险 3 条；主题映射集中在 半导体、金融、汽车链。",
+        "generatedAt": "2027-01-02 04:46:21",
+        "summary": "已抓取 18 条新闻/公告/日历事件，催化 9 条，风险 4 条；主题映射集中在 半导体、有色稀土、金融。",
         "sections": [
           {
             "title": "今日先看",
             "items": [
               "市场温度参考为中，总仓位按50%-75%控制。",
               "主线候选：AI智能体、人工智能、DeepSeek概念；首看 AI智能体 的前排承接和中军量能。",
-              "新闻/公告映射主题：半导体、金融、汽车链；需要与板块资金、前排承接和成交额共同验证。"
+              "新闻/公告映射主题：半导体、有色稀土、金融；需要与板块资金、前排承接和成交额共同验证。"
             ]
           },
           {
@@ -112319,7 +112347,7 @@
         "id": "noon",
         "title": "午间复盘",
         "stage": "11:30",
-        "generatedAt": "2027-01-02 00:06:49",
+        "generatedAt": "2027-01-02 04:45:31",
         "summary": "上午情绪分 75，涨停 77 家，跌停 16 家，炸板 18 家，连板 7 家，最高 3 板。",
         "sections": [
           {
@@ -112358,7 +112386,7 @@
         "id": "post-market",
         "title": "盘后完整版复盘",
         "stage": "21:00",
-        "generatedAt": "2027-01-02 00:06:49",
+        "generatedAt": "2027-01-02 04:45:31",
         "summary": "市场温度 中，情绪周期偏发酵。赚钱效应强，围绕主线前排做确认",
         "sections": [
           {
